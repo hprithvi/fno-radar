@@ -16,7 +16,7 @@ FETCH = {"nse": sources.nse_rows, "mcx": sources.mcx_rows}
 
 
 def _dir(exchange: str):
-    d = config.ROOT / "data" / "oi" / exchange
+    d = config.data_dir() / "oi" / exchange
     d.mkdir(parents=True, exist_ok=True)
     return d
 

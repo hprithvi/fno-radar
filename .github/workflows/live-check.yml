@@ -2,8 +2,6 @@
 name: live-check
 on:
   workflow_dispatch:
-  push:
-    branches: [streamlit-test]
 jobs:
   live:
     runs-on: ubuntu-latest

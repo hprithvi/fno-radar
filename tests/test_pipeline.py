@@ -155,12 +155,18 @@ class Direction(unittest.TestCase):
 
 class EndToEnd(unittest.TestCase):
     def test_sample_build(self):
-        subprocess.run([sys.executable, str(ROOT / "run_all.py"), "--sample", "--as-of", "2026-09-26"], check=True, capture_output=True)
-        data = json.loads((ROOT / "data" / "items.json").read_text(encoding="utf-8"))
+        subprocess.run([sys.executable, str(ROOT / "run_all.py"), "--sample", "--daily", "--as-of", "2026-09-26"],
+                       check=True, capture_output=True)
+        out = ROOT / "sample_data"            # sample runs never write to data/
+        data = json.loads((out / "items.json").read_text(encoding="utf-8"))
         self.assertGreater(len(data["items"]), 20)
         self.assertEqual(len(data["sectors"]), 19)
-        html = (ROOT / "web" / "dashboard.html").read_text(encoding="utf-8")
-        self.assertNotIn("/*__RADAR_DATA__*/null", html)
+        status = json.loads((out / "status.json").read_text(encoding="utf-8"))
+        self.assertTrue(all(r["ok"] for r in status["datasets"]), status["datasets"])
+        oi = json.loads((out / "latest" / "oi.json").read_text(encoding="utf-8"))
+        self.assertIsNotNone(oi["IEX"]["latest"])
+        for ds in ("events", "options", "status"):
+            self.assertTrue(list((out / "history" / ds).glob("*.parquet")), ds)
 
 
 if __name__ == "__main__":

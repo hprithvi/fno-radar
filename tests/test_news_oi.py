@@ -1,13 +1,8 @@
-"""Offline tests for news ranking/summarising, OI parsing, and the local server in sample mode."""
+"""Offline tests for news ranking/summarising and OI parsing."""
 import csv
 import io
-import json
-import socket
-import subprocess
 import sys
-import time
 import unittest
-import urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -110,38 +105,6 @@ class OI(unittest.TestCase):
         self.assertTrue(o["synthetic"])
         self.assertEqual(o["exchange"], "MCX")
         self.assertEqual(len(o["history"]), 20)
-
-
-class Server(unittest.TestCase):
-    def test_sample_server(self):
-        subprocess.run([sys.executable, str(ROOT / "run_all.py"), "--sample", "--as-of", "2026-09-26"], check=True, capture_output=True)
-        with socket.socket() as s:
-            s.bind(("127.0.0.1", 0))
-            port = s.getsockname()[1]
-        proc = subprocess.Popen([sys.executable, str(ROOT / "serve.py"), "--sample", "--no-open", "--port", str(port)],
-                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        try:
-            base = f"http://127.0.0.1:{port}"
-            for _ in range(40):
-                try:
-                    health = json.load(urllib.request.urlopen(base + "/api/health"))
-                    break
-                except OSError:
-                    time.sleep(0.1)
-            self.assertTrue(health["sample"])
-            oi = json.load(urllib.request.urlopen(base + "/api/oi?symbol=IEX"))
-            self.assertEqual(oi["name"], "Indian Energy Exchange")
-            self.assertIsNotNone(oi["latest"])
-            item_id = json.loads((ROOT / "data" / "items.json").read_text())["items"][0]["id"]
-            news = json.load(urllib.request.urlopen(f"{base}/api/news?id={item_id}"))
-            self.assertTrue(news["sample"])
-            page = urllib.request.urlopen(base + "/").read()
-            self.assertIn(b"F&amp;O Regulatory Radar", page)
-            with self.assertRaises(urllib.error.HTTPError):
-                urllib.request.urlopen(base + "/../config/sources.yaml")
-        finally:
-            proc.terminate()
-            proc.wait()
 
 
 if __name__ == "__main__":

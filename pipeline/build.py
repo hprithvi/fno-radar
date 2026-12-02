@@ -1,4 +1,4 @@
-"""Normalise, classify, score, rank; write data/items.json and the self-contained web/dashboard.html."""
+"""Normalise, classify, score, rank; write <data dir>/items.json."""
 from __future__ import annotations
 
 import json
@@ -6,9 +6,6 @@ import re
 from datetime import date, datetime
 
 from . import classify, config, direction, score
-
-DATA_TOKEN = "/*__RADAR_DATA__*/null"
-
 
 def dedupe(raw_items: list[dict]) -> list[dict]:
     """Drops repeats of the same document. Many regulator links are generic landing pages,
@@ -91,16 +88,12 @@ def assemble(scored, unassigned, status, mode: str, today: date, hidden=None) ->
 
 
 def _universe_diff() -> dict | None:
-    p = config.ROOT / "data" / "universe_diff.json"
+    p = config.data_dir() / "universe_diff.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
-def write(payload: dict) -> tuple[str, str]:
-    root = config.ROOT
-    data_path = root / "data" / "items.json"
+def write(payload: dict) -> str:
+    data_path = config.data_dir() / "items.json"
+    data_path.parent.mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
-    template = (root / "web" / "template.html").read_text(encoding="utf-8")
-    blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    html_path = root / "web" / "dashboard.html"
-    html_path.write_text(template.replace(DATA_TOKEN, blob), encoding="utf-8")
-    return str(data_path), str(html_path)
+    return str(data_path)

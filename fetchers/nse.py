@@ -70,7 +70,7 @@ def fetch(source_id: str, cfg: dict) -> list[dict]:
     try:
         live = parse_lots(get(sess, cfg["lots_url"]).text)
         diff = universe_diff(live, universe, today)
-        out = Path(cfg.get("_root", ".")) / "data" / "universe_diff.json"
+        out = Path(cfg.get("_data", Path(cfg.get("_root", ".")) / "data")) / "universe_diff.json"
         out.write_text(json.dumps(diff, indent=1), encoding="utf-8")
         log.info("nse: %d symbols live; %d missing from config, %d not on NSE",
                  len(live), len(diff["missing_from_config"]), len(diff["not_on_nse"]))

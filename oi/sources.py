@@ -6,6 +6,7 @@ import io
 import json
 import zipfile
 from datetime import date
+from functools import lru_cache
 
 import requests
 
@@ -13,6 +14,7 @@ from fetchers.base import get, session
 from pipeline import config
 
 
+@lru_cache(maxsize=2)  # the latest day is read twice (OI, then option chains); keep memory bounded
 def nse_rows(day: date) -> list[dict] | None:
     url = config.load("oi")["nse"]["bhavcopy_url"].format(date=day.strftime("%Y%m%d"))
     sess = session()
@@ -30,7 +32,7 @@ def nse_rows(day: date) -> list[dict] | None:
 
 
 def mcx_rows(day: date) -> list[dict] | None:
-    inbox = config.ROOT / "data" / "oi" / "mcx" / "inbox" / f"{day.isoformat()}.csv"
+    inbox = config.data_dir() / "oi" / "mcx" / "inbox" / f"{day.isoformat()}.csv"
     if inbox.exists():  # manual fallback: user-downloaded bhavcopy CSV
         with inbox.open(newline="", encoding="utf-8", errors="replace") as fh:
             return list(csv.DictReader(fh))

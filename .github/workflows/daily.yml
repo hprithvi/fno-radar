@@ -1,0 +1,46 @@
+# Daily data refresh: live dependency tests -> full pipeline -> commit data/ back to the branch.
+# Streamlit Community Cloud redeploys the app on that push. The app itself never fetches anything.
+name: daily
+on:
+  schedule:
+    - cron: "0 14 * * 1-5"      # 19:30 IST, Mon-Fri (GitHub may start scheduled runs a few minutes late)
+  workflow_dispatch:
+  # Scheduled runs only happen on the default branch. Until this is merged to main, a push of code to the
+  # test branch runs the job instead (the bot's own data commits don't trigger workflows). Remove after merging.
+  push:
+    branches: [streamlit-test]
+    paths-ignore: ["data/**"]
+permissions:
+  contents: write
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Offline tests (a failure stops the run; nothing is committed)
+        run: pytest -q
+      - name: Live dependency tests (failures are shown on the home page, not fatal)
+        run: pytest -m live tests/live -q -rf
+        continue-on-error: true
+      - name: Daily job
+        run: python run_all.py --daily
+      - name: Commit data
+        run: |
+          git config user.name "fno-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -q -m "data: $(date +%F)"
+          git pull --rebase -q
+          git push

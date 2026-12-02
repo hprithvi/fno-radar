@@ -1,12 +1,18 @@
 """Loads YAML configs once."""
 from __future__ import annotations
 
+import os
 from functools import lru_cache
 from pathlib import Path
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def data_dir() -> Path:
+    """Where the pipeline writes and the app reads. Sample runs point FNO_DATA_DIR at sample_data/."""
+    return Path(os.environ.get("FNO_DATA_DIR") or ROOT / "data")
 
 
 @lru_cache(maxsize=None)

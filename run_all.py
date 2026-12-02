@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""F&O Regulatory Radar: fetch -> classify -> score -> dashboard.
+"""F&O Regulatory Radar: fetch -> classify -> score -> data for the Streamlit app.
 
 Usage:
-  python run_all.py                 # live fetch from all enabled sources
-  python run_all.py --sample        # use bundled sample data (no network)
-  python run_all.py --only sebi rbi # fetch a subset
-  python run_all.py --open          # open the dashboard in your browser when done
-  python run_all.py --oi            # also prefetch open-interest history
-Then start the lookup server for news and OI:  python serve.py
+  python run_all.py --daily           # the full daily job: events, OI, option chains + IV, news, history, status
+  python run_all.py                   # events only (writes data/items.json)
+  python run_all.py --sample --daily  # bundled sample data, no network; writes to sample_data/, never data/
+  python run_all.py --only sebi rbi   # fetch a subset of event sources
+  python run_all.py --oi              # events + open-interest history only
+Then view it:  streamlit run app/streamlit_app.py   (FNO_DATA_DIR=sample_data for the sample)
 """
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ import importlib
 import json
 import logging
 import sys
+import os
 import time
-import webbrowser
 from datetime import date
 from pathlib import Path
 
@@ -43,7 +43,7 @@ def fetch_live(sources: dict, only: list[str] | None, log) -> tuple[list[dict], 
     for sid, cfg in sources.items():
         if not cfg.get("enabled", True) or (only and sid not in only):
             continue
-        cfg = {**cfg, "_universe": sorted(config.nse_universe()), "_root": str(ROOT)}
+        cfg = {**cfg, "_universe": sorted(config.nse_universe()), "_root": str(ROOT), "_data": str(config.data_dir())}
         t0 = time.time()
         try:
             module = importlib.import_module(FETCHERS[cfg["type"]])
@@ -74,10 +74,12 @@ def main():
     ap.add_argument("--sample", action="store_true", help="use bundled sample data, no network")
     ap.add_argument("--only", nargs="*", help="source ids to fetch (default: all enabled)")
     ap.add_argument("--as-of", help="evaluate scores as of this date (YYYY-MM-DD)")
-    ap.add_argument("--open", action="store_true", help="open the dashboard when done")
     ap.add_argument("--note", help="banner text shown at the top of the dashboard")
     ap.add_argument("--oi", action="store_true", help="also download end-of-day open interest (NSE + MCX) history")
+    ap.add_argument("--daily", action="store_true", help="full daily job: OI, option chains + IV, news, history, status")
     args = ap.parse_args()
+    if args.sample:   # sample output never overwrites real data
+        os.environ["FNO_DATA_DIR"] = str(ROOT / "sample_data")
 
     log = setup_logging()
     sources = config.load("sources")["sources"]
@@ -88,9 +90,12 @@ def main():
     payload = build.assemble(scored, unassigned, status, "sample" if args.sample else "live", today, hidden)
     if args.note:
         payload["note"] = args.note
-    data_path, html_path = build.write(payload)
+    data_path = build.write(payload)
 
-    if args.oi and not args.sample:
+    if args.daily:
+        from pipeline import daily
+        daily.run(payload, today, args.sample)
+    elif args.oi and not args.sample:
         from oi import store
         for ex in ("nse", "mcx"):
             snaps, errs = store.ensure_history(ex, today)
@@ -99,9 +104,7 @@ def main():
     ok = sum(s["ok"] for s in status)
     log.info("Sources OK: %d/%d | items scored: %d | unassigned: %d | hidden by rule: %d",
              ok, len(status), len(scored), len(unassigned), len(hidden))
-    log.info("Wrote %s and %s", data_path, html_path)
-    if args.open:
-        webbrowser.open(Path(html_path).as_uri())
+    log.info("Wrote %s", data_path)
 
 
 if __name__ == "__main__":

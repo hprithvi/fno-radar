@@ -13,3 +13,7 @@ mcx:
   endpoint: https://www.mcxindia.com/backpage.aspx/GetDateWiseBhavCopy
   referer: https://www.mcxindia.com/market-data/bhavcopy
   symbols: [GOLD, CRUDEOIL]
+
+# Option chains and implied volatility (from the same NSE bhavcopy).
+risk_free_rate: 0.065   # annual, used in Black-76 IV
+strike_band: 0.25       # keep strikes within +-25% of the underlying
