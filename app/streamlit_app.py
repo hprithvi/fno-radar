@@ -18,5 +18,6 @@ pages = [
     st.Page("views/home.py", title="F&O Radar", default=True),
     st.Page("views/event.py", title="Event", url_path="event"),
     st.Page("views/company.py", title="Company", url_path="company"),
+    st.Page("views/status.py", title="Data status", url_path="status"),
 ]
 st.navigation(pages, position="hidden").run()

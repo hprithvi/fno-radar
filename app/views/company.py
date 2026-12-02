@@ -33,7 +33,11 @@ st.write("")
 
 # ---------- open interest ----------
 st.subheader("Open interest", anchor=False)
-if not oi or not oi.get("latest"):
+if exchange.lower() not in config.oi_exchanges():
+    st.markdown(f'<div class="muted">Market data for {ui.esc(exchange)} commodities is not covered: {ui.esc(exchange)} '
+                'blocks automated downloads. Events for this commodity are still tracked below.</div>',
+                unsafe_allow_html=True)
+elif not oi or not oi.get("latest"):
     ui.availability(status, {f"Open interest ({exchange})"})
     st.info(f"No open-interest data for {ticker} in the latest run.")
 else:
@@ -63,7 +67,8 @@ else:
 st.subheader("Options", anchor=False)
 day, chains = data.options_for(ticker)
 if exchange != "NSE":
-    st.info("Option prices and implied volatility cover NSE symbols only.")
+    st.markdown('<div class="muted">Option prices and implied volatility cover NSE symbols only.</div>',
+                unsafe_allow_html=True)
 elif not chains:
     ui.availability(status, {"Option prices", "Implied volatility"})
     st.info(f"No option chain for {ticker} in the latest run.")

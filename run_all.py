@@ -118,7 +118,7 @@ def main():
         daily.run(payload, today, args.sample)
     elif args.oi and not args.sample:
         from oi import store
-        for ex in ("nse", "mcx"):
+        for ex in config.oi_exchanges():
             snaps, errs = store.ensure_history(ex, today)
             log.info("OI %s: %d snapshots stored%s", ex.upper(), len(snaps), f" | errors: {errs}" if errs else "")
 

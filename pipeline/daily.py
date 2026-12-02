@@ -46,6 +46,8 @@ def run_oi(today: date, sample: bool) -> tuple[dict, list[dict], str | None]:
     """Returns ({symbol: summary}, status records, latest NSE trading day)."""
     summaries, status, nse_day, by_day = {}, [], None, {}
     for ex, label in (("nse", "Open interest (NSE)"), ("mcx", "Open interest (MCX)")):
+        if ex not in config.oi_exchanges():
+            continue
         syms = _symbols(ex)
         if sample:
             for sym in syms:
@@ -183,8 +185,9 @@ def merge_status(pipeline: list[dict], live_path: Path = LIVE_TESTS, max_age_hou
     """The daily job's own result wins for a dataset; live-test results fill in datasets it doesn't cover."""
     out = {r["dataset"]: r for r in pipeline}
     if live_path.exists() and time.time() - live_path.stat().st_mtime < max_age_hours * 3600:
+        off = {f"Open interest ({ex.upper()})" for ex in ("nse", "mcx") if ex not in config.oi_exchanges()}
         for r in json.loads(live_path.read_text(encoding="utf-8")).get("results", []):
-            if r["dataset"] not in out:
+            if r["dataset"] not in out and r["dataset"] not in off:
                 out[r["dataset"]] = {"dataset": r["dataset"], "ok": r["ok"], "message": r.get("message"), "source": "live test"}
     return sorted(out.values(), key=lambda r: (r["ok"], r["dataset"]))
 

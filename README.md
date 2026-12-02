@@ -15,14 +15,15 @@ streamlit run app/streamlit_app.py
 ```
 
 The app is **read-only**: it shows what the daily job wrote to `data/` and never fetches anything itself.
-Pages: Home (events, default filter score >= 75) -> Event -> Company. Every page has its own URL, so browser
+Pages: Home -> Event -> Company, plus a Data status page. Home filters on minimum score (default 75), horizon,
+sector and direction (default: positive and negative). Every page has its own URL, so browser
 Back/Forward and shared links work; external links (documents, articles) open in a new tab.
 
 Tests:
 
 - `pytest` runs the offline tests.
 - `pytest -m live tests/live` runs the **live dependency tests**. They hit every external source (regulators,
-  NSE bhavcopy, option chains, IV, MCX, Google News, article text) and write per-dataset results to
+  NSE bhavcopy, option chains, IV, Google News, article text) and write per-dataset results to
   `data/status/live_tests.json`.
 
 ## Daily job and deployment
@@ -48,7 +49,7 @@ What `--daily` writes:
 | `data/latest/oi.json` | Per symbol: latest OI metrics + 20-day history |
 | `data/latest/news.json` | Per company: top articles + extractive summary |
 | `data/history/<dataset>/<YYYY-MM-DD>.parquet` | One file per day for `events`, `oi`, `options`, `news`, `status` |
-| `data/status.json` | Per-dataset availability. Anything not ok is shown on the home page as "X data is not available" |
+| `data/status.json` | Per-dataset availability. Home shows one status line ("All data current" or "N sources unavailable ›") linking to the Data status page |
 | `data/oi/<exchange>/` | Raw daily OI snapshots, used to backfill missing days |
 
 Read history for comparisons with `history.store.load("options", "2026-12-01", "2026-12-31")`, or open the
@@ -145,13 +146,10 @@ The daily job collects news for every company linked to an event scoring at leas
 
 ## Open interest and options (company page)
 
-- **Data:** NSE's daily F&O bhavcopy (UDiFF format) for stocks and indices, and MCX's bhavcopy for GOLD and
-  CRUDEOIL.
-- **MCX is manual.** MCX blocks automated downloads (HTTP 403), so the home page shows MCX open interest as
-  unavailable until you add the file yourself:
-  1. On mcxindia.com go to Market Data → Bhavcopy, pick the date, and download the CSV.
-  2. Save it as `data/oi/mcx/inbox/YYYY-MM-DD.csv`, using the trading date.
-  3. Commit and push. The next daily run picks it up, or start one from the Actions tab.
+- **Data:** NSE's daily F&O bhavcopy (UDiFF format) for stocks and indices.
+- **MCX is not covered.** MCX blocks automated downloads, so open interest and options for GOLD and CRUDEOIL
+  are off (`mcx.enabled: false` in `config/oi.yaml`). Their events are still tracked. To turn it back on, set
+  `enabled: true` and save each day's bhavcopy CSV from mcxindia.com as `data/oi/mcx/inbox/YYYY-MM-DD.csv`.
 - **Open interest:** futures price and OI with daily change, the buildup label, the put-call ratio, call and
   put walls, and 20-day charts of price and OI.
 - **Expiries:** current month is the next monthly expiry (the last expiry of a calendar month, so weekly
@@ -160,18 +158,19 @@ The daily job collects news for every company linked to an event scoring at leas
   futures price (`risk_free_rate` in `config/oi.yaml`), so it can differ slightly from NSE's own figures.
 - **Prices around the money:** 5 strikes at or below the underlying and 5 above, with call and put price,
   IV and OI. Prices are closes; a `*` marks NSE's settlement price for contracts that didn't trade that day.
-- **Units:** as reported by the exchange (NSE: shares; MCX: lots).
+- **Units:** as reported by NSE (shares; index: units).
 
 ## Gold and crude oil
 
 `GOLD` and `CRUDEOIL` (MCX) are a "Commodities (MCX)" sector in `config/sectors.yaml`. They're tagged by
 phrases such as "gold prices", "bullion", "import duty on gold", "Brent", "crude oil" and "OPEC", and have their
 own direction rules (a gold import duty hike is positive for GOLD and negative for jewellers; higher crude is
-positive for CRUDEOIL). The NSE universe check ignores them.
+positive for CRUDEOIL). The NSE universe check ignores them. Their company pages show events only (no MCX
+market data; see above).
 
 ## Keeping it healthy
 
-- **The home page says "X data is not available".** A source failed in the latest run. Regulator sites
+- **Home says "N sources unavailable".** Open Data status to see which source failed in the latest run and why. Regulator sites
   change layouts and some block scripts (NSE especially). Fix the URL or `container` selector in `config/sources.yaml`; the rest of the run is unaffected.
 - **Items land in "unassigned".** Add keywords to the right sector in `config/sectors.yaml`.
 - **Routine NSE notices are hidden.** Stocks entering or leaving F&O follow SEBI's open-interest and liquidity

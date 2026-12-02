@@ -36,5 +36,11 @@ def exchange_of(ticker: str) -> str:
     return "NSE"
 
 
+def oi_exchanges() -> list[str]:
+    """Exchanges whose open interest / options are collected (config/oi.yaml: <exchange>.enabled)."""
+    cfg = load("oi")
+    return [ex for ex in ("nse", "mcx") if cfg.get(ex, {}).get("enabled", True)]
+
+
 def nse_universe() -> set[str]:
     return {t for s in sectors().values() if s.get("exchange", "NSE") == "NSE" for t in s["tickers"]}

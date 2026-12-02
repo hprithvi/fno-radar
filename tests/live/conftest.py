@@ -17,14 +17,14 @@ def pytest_runtest_logreport(report):
         ds = dict(report.user_properties).get("dataset")
         if not ds:
             return
+        if report.skipped:          # a switched-off dataset (e.g. MCX) is not a failure and isn't listed
+            return
         msg = None
         if report.failed:
             crash = getattr(report.longrepr, "reprcrash", None)
             msg = (crash.message if crash else str(report.longrepr)).strip().splitlines()[0][:300]
-        elif report.skipped:
-            msg = "skipped"
         prev = _results.get(ds)
-        ok = report.passed or report.skipped
+        ok = report.passed
         if prev and not prev["ok"]:          # one failing test marks the whole dataset as failing
             return
         _results[ds] = {"dataset": ds, "ok": ok, "test": report.nodeid, "message": msg}

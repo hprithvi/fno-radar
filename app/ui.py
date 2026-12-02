@@ -30,6 +30,9 @@ table.rt tr.atm td{background:#EEF3F8; font-weight:600}
 .dir{white-space:nowrap; font-size:.85rem}
 .dir.positive{color:#2F7A45} .dir.negative{color:#B42318} .dir.neutral,.dir.mixed{color:#566574}
 .ext::after{content:" \\2197"; font-size:.8em}
+.dot{display:inline-block; width:.55rem; height:.55rem; border-radius:50%; margin-right:.45rem; vertical-align:baseline}
+.dot.ok{background:#2F7A45} .dot.warn{background:#A8680E}
+.status-line{color:#566574; font-size:.9rem} .status-line a{color:#2C5C85}
 </style>
 """
 
@@ -129,15 +132,36 @@ def availability(status: dict, only: set[str] | None = None) -> None:
     st.warning("\n".join(lines), icon=":material/error:")
 
 
-def stale_notice(status: dict) -> None:
+def _weekdays_since(day: date) -> int:
+    today = date.today()
+    return sum(1 for k in range(1, (today - day).days + 1) if date.fromordinal(day.toordinal() + k).weekday() < 5)
+
+
+def health(status: dict, payload: dict) -> list[str]:
+    """Problems worth flagging, in plain words. Empty when everything is current."""
+    issues = []
     gen = status.get("generated_at")
     if not gen:
-        st.error("No data yet: the daily job has not run.", icon=":material/error:")
-        return
-    ran = datetime.fromisoformat(gen).date()
-    today = date.today()
-    weekdays = sum(1 for k in range(1, (today - ran).days + 1)
-                   if date.fromordinal(ran.toordinal() + k).weekday() < 5)
-    if weekdays > 1:
-        st.warning(f"Data was last refreshed on {nice_date(gen)}. The daily job may have failed since.",
-                   icon=":material/schedule:")
+        return ["The daily job has not run yet."]
+    if _weekdays_since(datetime.fromisoformat(gen).date()) > 1:
+        issues.append(f"Data was last refreshed on {nice_date(gen)}; the daily job may have failed since.")
+    if payload.get("events_from") and payload.get("events_from") != payload.get("as_of"):
+        issues.append(f"Every event source failed in the latest run, so events are from {nice_date(payload['events_from'])}.")
+    bad = [r for r in status.get("datasets", []) if not r["ok"]]
+    if bad:
+        issues.append(f"{len(bad)} source{'s' if len(bad) > 1 else ''} unavailable in the latest run: "
+                      + ", ".join(r["dataset"] for r in bad) + ".")
+    return issues
+
+
+def status_line(status: dict, payload: dict) -> str:
+    """One quiet line for Home: a dot, a short summary and a link to the Data status page."""
+    gen = status.get("generated_at") or payload.get("generated_at")
+    when = f"updated {nice_date(gen)}, {gen[11:16]}" if gen else "not yet updated"
+    issues = health(status, payload)
+    bad = sum(1 for r in status.get("datasets", []) if not r["ok"])
+    if not issues:
+        return (f'<span class="dot ok"></span>All data current · {when} · '
+                f'{link(href("status"), "Data status")}')
+    label = f"{bad} source{'s' if bad != 1 else ''} unavailable" if bad and len(issues) == 1 else "Data needs attention"
+    return f'<span class="dot warn"></span>{when} · {link(href("status"), label + " ›")}'

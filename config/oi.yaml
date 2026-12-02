@@ -8,8 +8,10 @@ nse:
   bhavcopy_url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{date}_F_0000.csv.zip
 
 mcx:
-  # MCX serves bhavcopy JSON to its website. Best effort: if it fails, download the day's bhavcopy CSV
-  # from mcxindia.com and drop it into data/oi/mcx/inbox/ named YYYY-MM-DD.csv; it will be picked up.
+  # Off: MCX blocks automated downloads, so GOLD/CRUDEOIL market data is not covered (their events still are).
+  # To turn it back on, set enabled: true and drop the day's bhavcopy CSV from mcxindia.com into
+  # data/oi/mcx/inbox/ named YYYY-MM-DD.csv (the site's own JSON endpoint is tried too, but answers 403).
+  enabled: false
   endpoint: https://www.mcxindia.com/backpage.aspx/GetDateWiseBhavCopy
   referer: https://www.mcxindia.com/market-data/bhavcopy
   symbols: [GOLD, CRUDEOIL]

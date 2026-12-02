@@ -100,6 +100,7 @@ def test_iv(bhavcopy, symbol):
 
 
 @pytest.mark.dataset("Open interest (MCX)")
+@pytest.mark.skipif("mcx" not in config.oi_exchanges(), reason="MCX market data is off (config/oi.yaml)")
 def test_mcx():
     errors = []
     for day in _weekdays_back(4):

@@ -5,15 +5,8 @@ from app import data, ui
 ui.css()
 p, status = data.payload(), data.status()
 st.title("F&O Regulatory Radar")
-gen = status.get("generated_at") or p.get("generated_at")
-st.markdown(f'<div class="muted">Data as of {ui.nice_date(gen)}{" · " + gen[11:16] if gen else ""}'
-            f' · refreshed every weekday evening</div>', unsafe_allow_html=True)
+st.markdown(f'<div class="status-line">{ui.status_line(status, p)}</div>', unsafe_allow_html=True)
 st.write("")
-if p.get("events_from") and p.get("events_from") != p.get("as_of"):
-    st.warning(f"Every event source failed in the latest run, so events are from {ui.nice_date(p['events_from'])}.",
-               icon=":material/history:")
-ui.stale_notice(status)
-ui.availability(status)
 
 items = data.all_items()
 secs = data.sector_names()
