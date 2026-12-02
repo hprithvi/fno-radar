@@ -45,6 +45,14 @@ def news() -> dict:
     return _load("latest/news.json", {})
 
 
+def mwpl() -> dict:
+    return _load("latest/mwpl.json", {})
+
+
+def ban_study() -> dict:
+    return _load("research/ban_study.json", {})
+
+
 def all_items() -> list[dict]:
     p = payload()
     return p.get("items", []) + p.get("unassigned", [])

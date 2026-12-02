@@ -19,5 +19,6 @@ pages = [
     st.Page("views/event.py", title="Event", url_path="event"),
     st.Page("views/company.py", title="Company", url_path="company"),
     st.Page("views/status.py", title="Data status", url_path="status"),
+    st.Page("views/ban_study.py", title="F&O ban study", url_path="ban-study"),
 ]
 st.navigation(pages, position="hidden").run()

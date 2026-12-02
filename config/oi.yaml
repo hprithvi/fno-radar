@@ -19,3 +19,12 @@ mcx:
 # Option chains and implied volatility (from the same NSE bhavcopy).
 risk_free_rate: 0.065   # annual, used in Black-76 IV
 strike_band: 0.25       # keep strikes within +-25% of the underlying
+
+# "Approaching F&O ban" watchlist from NSE's daily MWPL file (utilisation u = FutEq OI / MWPL, or OI / MWPL on
+# older files). Ban starts above 95% at day end; it ends below 80%.
+ban_watch:
+  history_days: 10        # trading days of utilisation kept for trend and sparklines
+  watch_level: 0.80       # listed whenever u is at or above this
+  alert_level: 0.60       # NSE starts alerting at 60%; listed from here if rising and on pace for 95% soon
+  rising_days: 3          # u must have risen on each of the last 3 sessions
+  project_sessions: 3     # ... and be projected to reach 95% within this many sessions

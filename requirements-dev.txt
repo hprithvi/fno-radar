@@ -1,1 +1,2 @@
 pytest>=8.0
+scipy>=1.11            # research/ban_study.py only (not needed by the app)

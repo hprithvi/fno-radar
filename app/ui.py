@@ -30,6 +30,12 @@ table.rt tr.atm td{background:#EEF3F8; font-weight:600}
 .dir{white-space:nowrap; font-size:.85rem}
 .dir.positive{color:#2F7A45} .dir.negative{color:#B42318} .dir.neutral,.dir.mixed{color:#566574}
 .ext::after{content:" \\2197"; font-size:.8em}
+.ubar{display:inline-block; width:64px; height:6px; background:#E3E8EC; border-radius:3px; margin-right:.5rem;
+  vertical-align:middle; position:relative; overflow:hidden}
+.ubar i{position:absolute; left:0; top:0; bottom:0; background:#2C5C85; border-radius:3px}
+.ubar.hot i{background:#B42318}
+.ubar b{position:absolute; top:-1px; bottom:-1px; width:1px; background:#566574}
+h3.sec{margin-top:2rem}
 .dot{display:inline-block; width:.55rem; height:.55rem; border-radius:50%; margin-right:.45rem; vertical-align:baseline}
 .dot.ok{background:#2F7A45} .dot.warn{background:#A8680E}
 .status-line{color:#566574; font-size:.9rem} .status-line a{color:#2C5C85}
@@ -73,6 +79,25 @@ ARROW = {"positive": "▲ Positive", "negative": "▼ Negative", "neutral": "●
 def direction(d: str | None) -> str:
     d = d or "neutral"
     return f'<span class="dir {esc(d)}">{ARROW.get(d, esc(d.title()))}</span>'
+
+
+def ubar(u: float | None) -> str:
+    """Utilisation bar with ticks at 80% (exit) and 95% (ban)."""
+    if u is None:
+        return "—"
+    w = max(0.0, min(u, 1.2)) / 1.2 * 100
+    hot = " hot" if u >= 0.95 else ""
+    return (f'<span class="ubar{hot}"><i style="width:{w:.0f}%"></i><b style="left:{80 / 1.2:.1f}%"></b>'
+            f'<b style="left:{95 / 1.2:.1f}%"></b></span>{u * 100:.1f}%')
+
+
+def pp(x: float | None) -> str:
+    """Change in utilisation, in percentage points."""
+    return "—" if x is None else f"{x * 100:+.1f} pp"
+
+
+def pct(x: float | None) -> str:
+    return "—" if x is None else f"{x:+.2f}%"
 
 
 def nice_date(s: str | None) -> str:

@@ -114,6 +114,23 @@ def test_mcx():
     pytest.fail("No MCX bhavcopy in the last 4 weekdays. " + " | ".join(errors[:2]))
 
 
+@pytest.mark.dataset("MWPL utilisation")
+def test_mwpl():
+    from oi import mwpl
+    errors = []
+    for day in _weekdays_back():
+        try:
+            rows = mwpl.fetch_day(day)
+        except Exception as exc:
+            errors.append(f"{day}: {type(exc).__name__}: {str(exc)[:120]}")
+            continue
+        if rows:
+            assert len(rows) > 100, f"only {len(rows)} stocks in the MWPL file for {day}"
+            assert sum(r["u"] is not None for r in rows) > 100
+            return
+    pytest.fail("No NSE MWPL (combineoi) file in the last 6 weekdays. " + " | ".join(errors[:2]))
+
+
 # ---------- news ----------
 
 @pytest.mark.dataset("News")

@@ -56,6 +56,12 @@ else:
     st.markdown(f'**{ui.esc(bu.get("label", "—"))}** <span class="muted">— {ui.esc(bu.get("meaning", ""))} '
                 f'As of {ui.nice_date(lt.get("date"))}; near expiry {ui.nice_date(lt.get("near_expiry"))}.</span>',
                 unsafe_allow_html=True)
+    ser = data.mwpl().get("series", {}).get(ticker)
+    if ser and ser[-1][1] is not None:
+        u = ser[-1][1]
+        trend = " → ".join(f"{x * 100:.0f}%" for _, x in ser[-5:] if x is not None)
+        st.markdown(f'<div class="muted">MWPL used: {ui.ubar(u)} · last 5 sessions {trend} · '
+                    f'ban above 95%, exit below 80%</div>', unsafe_allow_html=True)
     hist = pd.DataFrame(oi.get("history", []))
     if len(hist) > 1:
         hist["date"] = pd.to_datetime(hist["date"])

@@ -1,94 +1,10 @@
 {
- "run_at": "2026-12-02T21:54:19",
+ "run_at": "2026-12-02T23:02:43",
  "results": [
   {
-   "dataset": "Implied volatility",
+   "dataset": "MWPL utilisation",
    "ok": true,
-   "test": "tests/live/test_live.py::test_iv[RELIANCE]",
-   "message": null
-  },
-  {
-   "dataset": "News",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_google_news",
-   "message": null
-  },
-  {
-   "dataset": "News (article text)",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_article_text",
-   "message": null
-  },
-  {
-   "dataset": "Open interest (MCX)",
-   "ok": false,
-   "test": "tests/live/test_live.py::test_mcx",
-   "message": "Failed: No MCX bhavcopy in the last 4 weekdays. 2026-12-02: HTTPError: 403 Client Error: Forbidden for url: https://www.mcxindia.com/backpage.aspx/GetDateWiseBhavCopy | 2026-12-01: HTTPError: 403 Client Error: Forbidden for url: https://www.mcxindia.com/backpage.aspx/GetDateWiseBhavCopy"
-  },
-  {
-   "dataset": "Open interest (NSE)",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_nse_bhavcopy",
-   "message": null
-  },
-  {
-   "dataset": "Option prices",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_option_chain[RELIANCE]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: CERC",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[cerc]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: DGTR",
-   "ok": false,
-   "test": "tests/live/test_live.py::test_source[dgtr]",
-   "message": "requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.dgtr.gov.in/anti-dumping-cases"
-  },
-  {
-   "dataset": "Regulatory events: IRDAI",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[irdai]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: NSE",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[nse]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: PIB (Government of India)",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[pib]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: RBI",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[rbi]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: SEBI",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[sebi]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: TRAI",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[trai]",
-   "message": null
-  },
-  {
-   "dataset": "Regulatory events: USFDA (openFDA)",
-   "ok": true,
-   "test": "tests/live/test_live.py::test_source[openfda]",
+   "test": "tests/live/test_live.py::test_mwpl",
    "message": null
   }
  ]

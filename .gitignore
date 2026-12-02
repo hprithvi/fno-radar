@@ -5,3 +5,4 @@ cache/
 .venv/
 sample_data/
 .DS_Store
+research/cache/

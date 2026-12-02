@@ -63,3 +63,48 @@ else:
             f'<td>{ui.direction(i.get("impact", {}).get("overall", {}).get("direction"))}</td></tr>')
     st.markdown('<table class="rt"><thead><tr><th class="num">Score</th><th>Event</th><th>Date</th><th>Horizon</th>'
                 f'<th>Direction</th></tr></thead><tbody>{"".join(body)}</tbody></table>', unsafe_allow_html=True)
+
+# ---------- F&O ban watch ----------
+wl = data.mwpl()
+st.markdown('<h3 class="sec">F&O ban watch</h3>', unsafe_allow_html=True)
+if not wl.get("date"):
+    st.markdown('<div class="muted">MWPL data not available yet.</div>', unsafe_allow_html=True)
+else:
+    st.markdown(f'<div class="muted">Share of each stock\'s market-wide position limit (MWPL) in use at the close of '
+                f'{ui.nice_date(wl["date"])}. Above 95% the stock enters the F&O ban (no fresh positions); it leaves '
+                f'below 80%. Ticks on the bars mark 80% and 95%. '
+                f'{ui.link(ui.href("ban-study"), "Do prices move around bans? See the study ›")}</div>',
+                unsafe_allow_html=True)
+
+    def _row(r, extra):
+        return (f'<tr><td>{ui.link(ui.href("company", ticker=r["symbol"]), r["symbol"])}</td>'
+                f'<td class="nw">{ui.ubar(r["u"])}</td>{extra}'
+                f'<td class="num">{ui.pct(r.get("price_chg_pct"))}</td>'
+                f'<td>{ui.esc(r.get("buildup") or "—")}</td></tr>')
+
+    st.markdown("**Approaching ban**")
+    watch = wl.get("watch", [])
+    if not watch:
+        st.markdown('<div class="muted">No stock is at 80% or more, or on pace to reach 95% within 3 sessions.</div>',
+                    unsafe_allow_html=True)
+    else:
+        body = "".join(_row(r, f'<td class="num">{ui.pp(r.get("chg_1d"))}</td><td class="num">{ui.pp(r.get("chg_5d"))}</td>'
+                               f'<td class="num">{"—" if r.get("sessions_to_ban") is None else r["sessions_to_ban"]}</td>')
+                       for r in watch)
+        st.markdown('<table class="rt"><thead><tr><th>Stock</th><th>MWPL used</th><th class="num">1 day</th>'
+                    '<th class="num">5 days</th><th class="num">Sessions to 95%</th><th class="num">Price, 1 day</th>'
+                    f'<th>OI buildup</th></tr></thead><tbody>{body}</tbody></table>', unsafe_allow_html=True)
+        st.caption("Sessions to 95% projects the last five sessions' pace; blank when utilisation isn't rising.")
+
+    st.markdown("**In ban next session**")
+    banned = wl.get("banned", [])
+    if not banned:
+        st.markdown('<div class="muted">No stock is in the F&O ban.</div>', unsafe_allow_html=True)
+    else:
+        body = "".join(_row(r, f'<td class="num">{"new" if r["days_in_ban"] == 1 else r["days_in_ban"]}</td>'
+                               f'<td class="num">{ui.pp(r.get("to_exit"))}</td>')
+                       for r in banned)
+        st.markdown('<table class="rt"><thead><tr><th>Stock</th><th>MWPL used</th><th class="num">Sessions in ban, incl. next</th>'
+                    '<th class="num">Above 80% exit</th><th class="num">Price, 1 day</th><th>OI buildup</th></tr></thead>'
+                    f'<tbody>{body}</tbody></table>', unsafe_allow_html=True)
+        st.caption("From NSE's end-of-day MWPL file, so new entrants show a day before NSE's ban list for that date.")

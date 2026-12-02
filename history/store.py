@@ -1,6 +1,6 @@
 """Daily history as Parquet: <data dir>/history/<dataset>/<YYYY-MM-DD>.parquet, one file per day per dataset.
 
-Datasets: events, oi, options, news, status. Read a range with load("oi", "2026-11-01", "2026-12-31").
+Datasets: events, oi, options, news, status, mwpl. Read a range with load("oi", "2026-11-01", "2026-12-31").
 """
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import pandas as pd
 
 from pipeline import config
 
-DATASETS = ("events", "oi", "options", "news", "status")
+DATASETS = ("events", "oi", "options", "news", "status", "mwpl")
 
 
 def _dir(dataset: str) -> Path:

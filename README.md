@@ -160,6 +160,27 @@ The daily job collects news for every company linked to an event scoring at leas
   IV and OI. Prices are closes; a `*` marks NSE's settlement price for contracts that didn't trade that day.
 - **Units:** as reported by NSE (shares; index: units).
 
+## F&O ban watch (Home) and the ban study
+
+The daily job reads NSE's combined-OI file (`archives/nsccl/mwpl/combineoi_DDMMYYYY.zip`) and computes each stock's
+MWPL utilisation: Future Equivalent OI ÷ MWPL, or plain OI ÷ MWPL on older files. A stock enters the F&O ban
+above 95% at day end and leaves below 80%. Home lists:
+
+- **Approaching ban:** not banned, and either at 80% or more, or at 60% or more and rising for 3 sessions on pace
+  for 95% within 3 sessions. The thresholds are in `config/oi.yaml` under `ban_watch`.
+- **In ban next session:** "No Fresh Positions" in the file, with sessions in ban and the distance to the 80% exit.
+
+Ten sessions of utilisation are kept in `data/history/mwpl/`.
+
+The **F&O ban study** page (`?page=ban-study`) is a one-time event study (2017 onwards) of prices around ban
+entry and exit, plus an ex-ante version based on utilisation threshold crossings. To refresh it:
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt   # scipy
+python -m research.fetch        # ~7,700 NSE archive files into research/cache/ (git-ignored, resumable)
+python -m research.ban_study    # writes data/research/ban_study.json
+```
+
 ## Gold and crude oil
 
 `GOLD` and `CRUDEOIL` (MCX) are a "Commodities (MCX)" sector in `config/sectors.yaml`. They're tagged by

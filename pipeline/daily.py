@@ -17,7 +17,7 @@ from pathlib import Path
 
 from history import store as history
 from news.service import get_news
-from oi import options, service, sources, store
+from oi import mwpl, options, service, sources, store
 from pipeline import config, direction
 
 log = logging.getLogger("fno-radar")
@@ -123,6 +123,57 @@ def run_options(nse_day: str | None, sample: bool) -> tuple[list[dict], list[dic
     return flat, status
 
 
+# ---------- MWPL utilisation and the approaching-ban watchlist ----------
+
+SAMPLE_MWPL = config.ROOT / "fixtures" / "combineoi_new.csv"
+
+
+def run_mwpl(today: date, sample: bool, oi_summ: dict) -> tuple[dict, list[dict]]:
+    cfg = config.load("oi").get("ban_watch", {})
+    want = cfg.get("history_days", 10)
+    days: list[tuple[str, list[dict]]] = []
+    errors = []
+    if sample:
+        rows = mwpl.parse(SAMPLE_MWPL.read_text(encoding="utf-8"))
+        days = [(rows[0]["date"], rows)]
+    else:
+        d, tries = today, 0
+        while len(days) < want and tries < want * 2 + 6:
+            tries += 1
+            if d.weekday() < 5:
+                key = d.isoformat()
+                if history.has("mwpl", key):
+                    days.append((key, history.load("mwpl", key, key).to_dict("records")))
+                else:
+                    try:
+                        rows = mwpl.fetch_day(d)
+                    except Exception as exc:
+                        errors.append(f"{key}: {type(exc).__name__}: {str(exc)[:120]}")
+                        rows = None
+                        if len(errors) >= 3:
+                            break
+                    if rows:
+                        history.write("mwpl", key, rows)
+                        days.append((key, rows))
+            d = date.fromordinal(d.toordinal() - 1)
+    days.sort()
+    by_sym: dict[str, list[dict]] = {}
+    for _, rows in days:
+        for r in rows:
+            by_sym.setdefault(r["symbol"], []).append(r)
+    wl = mwpl.watchlist(by_sym, cfg)
+    for rec in wl["banned"] + wl["watch"]:          # add price move and buildup from the OI step
+        lt = (oi_summ.get(rec["symbol"]) or {}).get("latest") or {}
+        rec["price_chg_pct"] = lt.get("price_chg_pct")
+        rec["buildup"] = (lt.get("buildup") or {}).get("label")
+    wl["series"] = {s: [[r["date"], r["u"]] for r in rows] for s, rows in by_sym.items()}
+    latest = days[-1][0] if days else None
+    ok = latest is not None and (sample or (today - date.fromisoformat(latest)).days <= 4)
+    msg = (f"{latest}: {len(wl['banned'])} in ban, {len(wl['watch'])} approaching" if latest
+           else "; ".join(errors[:2]) or "no MWPL file downloaded")
+    return wl, [_rec("MWPL utilisation", ok, msg)]
+
+
 # ---------- news ----------
 
 def news_tickers(payload: dict) -> list[str]:
@@ -203,6 +254,10 @@ def run(payload: dict, today: date, sample: bool) -> list[dict]:
 
     _, st = run_options(nse_day, sample)
     status += st
+
+    wl, st = run_mwpl(today, sample, oi_summ)
+    status += st
+    _write_json(data / "latest" / "mwpl.json", wl)
 
     news, st = run_news(payload, today, sample)
     status += st
