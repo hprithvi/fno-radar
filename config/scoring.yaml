@@ -1,0 +1,77 @@
+# Relevance = 100 x weighted sum of components (each 0-1). Weights must sum to 1.
+weights:
+  stage: 0.30      # how far along the regulatory pipeline (certainty the event happens)
+  source: 0.20     # source authority / track record (sources.yaml)
+  exposure: 0.20   # sector weight x whether specific F&O tickers are named
+  impact: 0.20     # impact vocabulary found in the text
+  recency: 0.10    # exponential decay by publication age
+
+recency_half_life_days: 45
+max_age_days: 540          # older items are dropped
+top_n_per_sector: 5
+named_ticker_bonus: 1.0     # exposure multiplier when a ticker is named
+sector_only_factor: 0.7     # exposure multiplier when only the sector is inferred
+impact_floor: 0.1
+
+# Certainty that the described event actually happens, by pipeline stage.
+stage_weights:
+  final: 1.0
+  enforcement: 0.95
+  approval: 0.85
+  preliminary: 0.85
+  draft: 0.8
+  consultation: 0.7
+  initiation: 0.65
+  discussion: 0.5
+  report: 0.4
+  news: 0.3
+
+# Ordered: first match wins. Patterns are lowercase regex.
+stage_patterns:
+  - [final, "final findings|final order|notified|gazette notification|master direction|master circular"]
+  - [enforcement, "warning letter|import alert|recall|monetary penalty|adjudication order|debar|show cause"]
+  - [preliminary, "preliminary findings|provisional (safeguard|anti-dumping|duty)"]
+  - [consultation, "consultation paper|consultation|seeks? (public )?comments|comments invited|public comments"]
+  - [draft, "\\bdraft\\b|exposure draft|proposed amendment|proposes"]
+  - [initiation, "initiation|initiates|initiated|investigation"]
+  - [discussion, "staff paper|discussion paper|working group|committee report|expert committee|white paper"]
+  - [approval, "acceptance of necessity|\\baon\\b|approves|approved|accords approval|cabinet"]
+  - [final, "circular|notification|guidelines|regulations,? 20\\d\\d|directions,? 20\\d\\d|amendment|framework|introduction of f&o|exclusion of|in f&o ban|with effect from"]
+  - [report, "minutes|report|bulletin|survey|statistics|data release|annual report"]
+
+# Impact vocabulary: phrase -> weight. Summed and capped at 1.
+impact_terms:
+  market coupling: 0.6
+  import alert: 0.6
+  risk weight: 0.5
+  safeguard: 0.5
+  expense of management: 0.5
+  windfall: 0.5
+  warning letter: 0.5
+  acceptance of necessity: 0.5
+  anti-dumping: 0.4
+  ban: 0.4
+  prohibit: 0.4
+  suspend: 0.4
+  exclusion: 0.4
+  price control: 0.4
+  commission: 0.3
+  gst: 0.35
+  cap: 0.3
+  duty: 0.3
+  penalty: 0.3
+  margin: 0.3
+  lot size: 0.3
+  expiry: 0.3
+  spectrum: 0.3
+  tariff: 0.3
+  repo: 0.3
+  mandatory: 0.3
+  withdraw: 0.3
+  inclusion: 0.3
+  introduction of f&o: 0.3
+  mdr: 0.3
+  royalty: 0.3
+  quality control order: 0.3
+  recall: 0.2
+  limit: 0.2

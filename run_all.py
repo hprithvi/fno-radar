@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""F&O Regulatory Radar: fetch -> classify -> score -> dashboard.
+
+Usage:
+  python run_all.py                 # live fetch from all enabled sources
+  python run_all.py --sample        # use bundled sample data (no network)
+  python run_all.py --only sebi rbi # fetch a subset
+  python run_all.py --open          # open the dashboard in your browser when done
+  python run_all.py --oi            # also prefetch open-interest history
+Then start the lookup server for news and OI:  python serve.py
+"""
+from __future__ import annotations
+
+import argparse
+import importlib
+import json
+import logging
+import sys
+import time
+import webbrowser
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+
+from pipeline import build, config  # noqa: E402
+
+FETCHERS = {"rss": "fetchers.rss", "html_list": "fetchers.html_list", "nse": "fetchers.nse",
+            "openfda": "fetchers.openfda", "manual": "fetchers.manual"}
+
+
+def setup_logging():
+    (ROOT / "logs").mkdir(exist_ok=True)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
+                        handlers=[logging.FileHandler(ROOT / "logs" / "run.log", encoding="utf-8"),
+                                  logging.StreamHandler()])
+    return logging.getLogger("fno-radar")
+
+
+def fetch_live(sources: dict, only: list[str] | None, log) -> tuple[list[dict], list[dict]]:
+    raw_all, status = [], []
+    for sid, cfg in sources.items():
+        if not cfg.get("enabled", True) or (only and sid not in only):
+            continue
+        cfg = {**cfg, "_universe": sorted(config.nse_universe()), "_root": str(ROOT)}
+        t0 = time.time()
+        try:
+            module = importlib.import_module(FETCHERS[cfg["type"]])
+            items = module.fetch(sid, cfg)
+            (ROOT / "raw" / f"{sid}.json").write_text(json.dumps(items, indent=1, ensure_ascii=False), encoding="utf-8")
+            raw_all.extend(items)
+            status.append({"id": sid, "name": cfg["name"], "ok": True, "count": len(items),
+                           "seconds": round(time.time() - t0, 1), "error": None})
+        except Exception as exc:  # one broken source never stops the run
+            log.error("%s failed: %s", sid, exc)
+            status.append({"id": sid, "name": cfg["name"], "ok": False, "count": 0,
+                           "seconds": round(time.time() - t0, 1), "error": f"{type(exc).__name__}: {str(exc)[:200]}"})
+    return raw_all, status
+
+
+def fetch_sample(sources: dict) -> tuple[list[dict], list[dict]]:
+    raw = json.loads((ROOT / "fixtures" / "sample_raw.json").read_text(encoding="utf-8"))
+    for it in raw:
+        it["sample"] = True
+    status = [{"id": sid, "name": cfg["name"], "ok": True,
+               "count": sum(1 for r in raw if r["source"] == sid), "seconds": 0,
+               "error": None} for sid, cfg in sources.items()]
+    return raw, status
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--sample", action="store_true", help="use bundled sample data, no network")
+    ap.add_argument("--only", nargs="*", help="source ids to fetch (default: all enabled)")
+    ap.add_argument("--as-of", help="evaluate scores as of this date (YYYY-MM-DD)")
+    ap.add_argument("--open", action="store_true", help="open the dashboard when done")
+    ap.add_argument("--note", help="banner text shown at the top of the dashboard")
+    ap.add_argument("--oi", action="store_true", help="also download end-of-day open interest (NSE + MCX) history")
+    args = ap.parse_args()
+
+    log = setup_logging()
+    sources = config.load("sources")["sources"]
+    today = date.fromisoformat(args.as_of) if args.as_of else date.today()
+
+    raw, status = fetch_sample(sources) if args.sample else fetch_live(sources, args.only, log)
+    scored, unassigned, hidden = build.process(raw, sources, today)
+    payload = build.assemble(scored, unassigned, status, "sample" if args.sample else "live", today, hidden)
+    if args.note:
+        payload["note"] = args.note
+    data_path, html_path = build.write(payload)
+
+    if args.oi and not args.sample:
+        from oi import store
+        for ex in ("nse", "mcx"):
+            snaps, errs = store.ensure_history(ex, today)
+            log.info("OI %s: %d snapshots stored%s", ex.upper(), len(snaps), f" | errors: {errs}" if errs else "")
+
+    ok = sum(s["ok"] for s in status)
+    log.info("Sources OK: %d/%d | items scored: %d | unassigned: %d | hidden by rule: %d",
+             ok, len(status), len(scored), len(unassigned), len(hidden))
+    log.info("Wrote %s and %s", data_path, html_path)
+    if args.open:
+        webbrowser.open(Path(html_path).as_uri())
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,116 @@
+# Each source is fetched independently; a failure never stops the run (see the status panel in the dashboard).
+# authority       : 0-1 track record of this source's documents turning into real outcomes (edit as you calibrate).
+# default_sectors : sectors every item from this source belongs to (in addition to keyword matches).
+# fallback_sectors: used only when no keyword matches.
+# require_keyword : drop items that match no sector keyword (use for broad feeds like PIB).
+# URLs and CSS selectors for html_list sources are best-effort; sites change layouts. Fix here, not in code.
+
+sources:
+  sebi:
+    name: SEBI
+    type: rss
+    enabled: true
+    authority: 0.9
+    default_sectors: [capital_markets]
+    feeds:
+      - https://www.sebi.gov.in/sebirss.xml
+
+  rbi:
+    name: RBI
+    type: rss
+    enabled: true
+    authority: 0.85
+    default_sectors: []
+    fallback_sectors: [banks]
+    feeds:
+      - https://www.rbi.org.in/pressreleases_rss.xml
+      - https://www.rbi.org.in/notifications_rss.xml
+    exclude: [money market operations, auction result, auction of, weekly statistical supplement, reserve money, lending and deposit rates, imposes monetary penalty on co-operative, cancels the certificate of registration, directions under section 35a, extends directions, results of]
+
+  pib:
+    name: PIB (Government of India)
+    type: rss
+    enabled: true
+    authority: 0.6
+    default_sectors: []
+    require_keyword: true
+    feeds:
+      - https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+
+  irdai:
+    name: IRDAI
+    type: html_list
+    enabled: true
+    authority: 0.8
+    default_sectors: [insurance]
+    url: https://irdai.gov.in/exposure-drafts
+    container: "table, .table, .portlet-body"
+    min_title_len: 20
+
+  cerc:
+    name: CERC
+    type: html_list
+    enabled: true
+    authority: 0.7
+    default_sectors: [power]
+    url: https://cercind.gov.in/draft_reg.html
+    container: "table, .content, body"
+    min_title_len: 20
+
+  trai:
+    name: TRAI
+    type: html_list
+    enabled: true
+    authority: 0.6
+    default_sectors: [telecom]
+    url: https://www.trai.gov.in/release-publication/consultation
+    container: "table, .view-content, main"
+    min_title_len: 20
+
+  dgtr:
+    name: DGTR
+    type: html_list
+    enabled: true
+    authority: 0.9
+    default_sectors: []
+    fallback_sectors: [chem_transport]
+    url: https://www.dgtr.gov.in/anti-dumping-cases
+    container: "table, .view-content, main"
+    min_title_len: 15
+
+  nse:
+    name: NSE
+    type: nse
+    enabled: true
+    authority: 1.0
+    default_sectors: []
+    ban_list_url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv
+    lots_url: https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv
+    # Stock inclusions into / exclusions from F&O are routine outcomes of SEBI's OI and liquidity eligibility
+    # rules, so they are hidden from the dashboard. Index products (new index derivatives) are kept.
+    suppress:
+      patterns:
+        - "(introduction|inclusion|exclusion|removal)\\s+of\\s+(f&o|futures\\s*(&|and)\\s*options|derivative)"
+        - "(f&o|futures\\s*(&|and)\\s*options|derivatives?)(\\s+contracts?)?[^.]{0,30}?\\b(inclusion|exclusion|introduction)"
+        - "(inclusion|entry|addition)\\s+(in|into|to)\\s+(the\\s+)?(f&o|derivatives?)"
+        - "(exclusion|exit|removal)\\s+from\\s+(the\\s+)?(f&o|derivatives?)"
+        - "new\\s+(expiry|contracts?).{0,60}will\\s+not\\s+be\\s+issued"
+      keep_if: ["\\bindex\\b", "\\bnifty\\b", "\\bsensex\\b", "\\bbankex\\b"]
+      reason: Routine F&O inclusion/exclusion of stocks
+
+  openfda:
+    name: USFDA (openFDA)
+    type: openfda
+    enabled: true
+    authority: 0.7
+    default_sectors: [pharma]
+    lookback_days: 120
+    url: https://api.fda.gov/drug/enforcement.json
+
+  manual:
+    name: Manual entries
+    type: manual
+    enabled: true
+    authority: 0.7
+    default_sectors: []
+    path: manual/manual_items.csv

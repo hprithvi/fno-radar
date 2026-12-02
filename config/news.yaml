@@ -1,0 +1,44 @@
+# News lookup for an issue (served on demand by serve.py). Only whitelisted finance publications are used.
+cache_hours: 6
+lookback_days: 60
+top_k: 3
+summary_sentences: 5
+max_sentences_per_article: 2
+max_sentence_words: 45
+
+# domain -> display name. Only articles from these domains are kept.
+whitelist:
+  economictimes.indiatimes.com: The Economic Times
+  livemint.com: Mint
+  business-standard.com: Business Standard
+  moneycontrol.com: Moneycontrol
+  financialexpress.com: Financial Express
+  thehindubusinessline.com: BusinessLine
+  cnbctv18.com: CNBC-TV18
+  ndtvprofit.com: NDTV Profit
+  businesstoday.in: Business Today
+  fortuneindia.com: Fortune India
+  forbesindia.com: Forbes India
+  reuters.com: Reuters
+  bloomberg.com: Bloomberg
+  ft.com: Financial Times
+  wsj.com: The Wall Street Journal
+  economist.com: The Economist
+  cnbc.com: CNBC
+  barrons.com: Barron's
+
+# Google News RSS search (broad, 60 days). Links are resolved to the publisher URL when googlenewsdecoder is installed.
+google_news: https://news.google.com/rss/search?q={query}&hl=en-IN&gl=IN&ceid=IN:en
+
+# Publisher RSS feeds (recent items only, but links are original). URLs are best-effort; fix here if one breaks.
+publisher_feeds:
+  - https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+  - https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms
+  - https://www.livemint.com/rss/markets
+  - https://www.livemint.com/rss/economy
+  - https://www.business-standard.com/rss/markets-106.rss
+  - https://www.moneycontrol.com/rss/business.xml
+  - https://www.moneycontrol.com/rss/marketreports.xml
+  - https://www.financialexpress.com/market/feed/
+  - https://www.thehindubusinessline.com/markets/feeder/default.rss
+  - https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml

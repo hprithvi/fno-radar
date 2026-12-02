@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0beb424d2129",
+  "source": "irdai",
+  "title": "Consultation paper on Recalibrating Economics of Insurance Distribution",
+  "url": "https://irdai.gov.in/exposure-drafts",
+  "date": "2026-09-23",
+  "summary": "Proposes lower expense of management limits via a glide path: life insurers to 15% of GDPI in year two and 12.5% in year five; general insurers from 30% of GWP to 20% of GDPI over five years. Restructures distributors and expands Bima Sugam, pressuring aggregators such as Policybazaar."
+ },
+ {
+  "id": "f6e163329147",
+  "source": "nse",
+  "title": "Introduction of F&O contracts on Anand Rathi Wealth, Siemens Energy India and Ujjivan Small Finance Bank",
+  "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+  "date": "2026-09-12",
+  "summary": "Futures and options contracts will be available with effect from September 30, 2026, subject to September eligibility criteria. Lot sizes to be announced on September 29.",
+  "stage_hint": "final"
+ },
+ {
+  "id": "a05ca71cef12",
+  "source": "nse",
+  "title": "Introduction of F&O contracts on Ather Energy, Bank of Maharashtra and Sagility",
+  "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+  "date": "2026-07-23",
+  "summary": "Contracts available with effect from August 26, 2026.",
+  "stage_hint": "final"
+ },
+ {
+  "id": "ef2f4e80c1c2",
+  "source": "nse",
+  "title": "Additional exposure margin of 15% on securities where top 10 clients exceed 20% of MWPL",
+  "url": "https://www.nseindia.com/resources/exchange-communication-circulars",
+  "date": "2026-08-20",
+  "summary": "Framework applies to single-stock derivatives with effect from August 28, 2026.",
+  "stage_hint": "final"
+ },
+ {
+  "id": "4fbab2b81dd9",
+  "source": "nse",
+  "title": "F&O contracts on Nifty India FPI 150 index available for trading",
+  "url": "https://www.nseindia.com/static/products-services/equity-derivatives-nifty-india-fpi",
+  "date": "2026-08-05",
+  "summary": "New index derivatives available with effect from August 12, 2026.",
+  "stage_hint": "final"
+ },
+ {
+  "id": "7d8786c35e73",
+  "source": "cerc",
+  "title": "Draft notification on market coupling framework for power exchanges",
+  "url": "https://cercind.gov.in/draft_reg.html",
+  "date": "2026-04-20",
+  "summary": "Grid-India proposed as the central Market Coupling Operator, aggregating bids from all power exchanges into a uniform clearing price. Material for Indian Energy Exchange, which holds about 85% of exchange-traded power volume. Stakeholder comments were due May 16, 2026."
+ },
+ {
+  "id": "68768f8f5107",
+  "source": "rbi",
+  "title": "Minutes of the Monetary Policy Committee meeting",
+  "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+  "date": "2026-08-20",
+  "summary": "Repo rate held at 5.25% as inflation risks return; FY27 GDP growth projected at 6.7%."
+ },
+ {
+  "id": "4e8423cd31bb",
+  "source": "manual",
+  "title": "UPI merchant payments above Rs 2,000 to attract 0.4% MDR from October 15, 2026",
+  "url": "https://www.npci.org.in/",
+  "date": "2026-09-16",
+  "summary": "Consumers, P2P transfers and small merchants exempt. Positive for payment aggregators and UPI platforms.",
+  "source_label": "Market news (verify with NPCI circular)",
+  "stage_hint": "final",
+  "sectors_hint": [
+   "internet"
+  ],
+  "tickers": [
+   "PAYTM"
+  ]
+ },
+ {
+  "id": "e62d2bee25aa",
+  "source": "manual",
+  "title": "Brent crude stays above $100 as Iran-US conflict disrupts shipping routes",
+  "url": "https://www.opec.org/",
+  "date": "2026-09-11",
+  "summary": "Raises under-recovery risk for oil marketing companies and input costs for paints, aviation and chemicals.",
+  "source_label": "Market news",
+  "stage_hint": "news",
+  "sectors_hint": [
+   "oil_gas"
+  ]
+ },
+ {
+  "id": "fdd1b77e6623",
+  "source": "sebi",
+  "title": "Illustrative: Consultation paper on revising eligibility criteria for stocks in the derivatives segment",
+  "url": "https://www.sebi.gov.in/",
+  "date": "2026-09-05",
+  "summary": "Proposes changes to market-wide position limit and median order size thresholds for inclusion and exclusion of single-stock F&O."
+ },
+ {
+  "id": "1047753bcba9",
+  "source": "sebi",
+  "title": "Illustrative: Circular on intraday position limit monitoring for index options",
+  "url": "https://www.sebi.gov.in/",
+  "date": "2026-08-29",
+  "summary": "Exchanges to take additional intraday snapshots of positions; applies with effect from December 1, 2026."
+ },
+ {
+  "id": "dac508a31fdf",
+  "source": "rbi",
+  "title": "Illustrative: Draft directions on expected credit loss provisioning for banks",
+  "url": "https://www.rbi.org.in/",
+  "date": "2026-09-02",
+  "summary": "Proposes phased transition to ECL-based provisioning with a glide path; comments invited within 30 days."
+ },
+ {
+  "id": "2c056bb209c2",
+  "source": "rbi",
+  "title": "Illustrative: Draft amendment on risk weights for unsecured consumer credit of NBFCs",
+  "url": "https://www.rbi.org.in/",
+  "date": "2026-09-19",
+  "summary": "Proposes recalibration of risk weight on unsecured personal loans and credit card receivables."
+ },
+ {
+  "id": "724487facb91",
+  "source": "pib",
+  "title": "Illustrative: Defence Acquisition Council accords Acceptance of Necessity for capital acquisition proposals",
+  "url": "https://pib.gov.in/",
+  "date": "2026-09-10",
+  "summary": "AoN granted for proposals covering missile systems, radars and naval platforms under the indigenous design category."
+ },
+ {
+  "id": "46396e164e49",
+  "source": "pib",
+  "title": "Illustrative: GST Council to take up rate rationalisation for packaged food and insurance premiums",
+  "url": "https://pib.gov.in/",
+  "date": "2026-09-18",
+  "summary": "Group of Ministers recommendations to be placed before the Council at its next meeting."
+ },
+ {
+  "id": "fa68f00f9cf7",
+  "source": "dgtr",
+  "title": "Illustrative: Initiation of anti-dumping investigation on imports of aluminium foil",
+  "url": "https://www.dgtr.gov.in/",
+  "date": "2026-08-28",
+  "summary": "Application filed by the domestic industry; period of investigation April 2025 to March 2026."
+ },
+ {
+  "id": "abc050b4ed98",
+  "source": "dgtr",
+  "title": "Illustrative: Preliminary findings recommending provisional safeguard duty on stainless steel flat products",
+  "url": "https://www.dgtr.gov.in/",
+  "date": "2026-09-15",
+  "summary": "Recommends provisional safeguard duty of 10% for 200 days on specified flat products."
+ },
+ {
+  "id": "210a00621143",
+  "source": "trai",
+  "title": "Illustrative: Consultation paper on pricing of spectrum for satellite communication services",
+  "url": "https://www.trai.gov.in/",
+  "date": "2026-07-30",
+  "summary": "Seeks comments on administrative allocation and spectrum charges for satcom."
+ },
+ {
+  "id": "52a325dbdb3f",
+  "source": "openfda",
+  "title": "Illustrative: USFDA Class II recall by an Indian generic manufacturer for failed dissolution specifications",
+  "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+  "date": "2026-09-08",
+  "summary": "Voluntary recall of tablets distributed in the United States.",
+  "stage_hint": "enforcement"
+ },
+ {
+  "id": "3b4590f1f0ad",
+  "source": "manual",
+  "title": "Illustrative: MNRE draft amendment to ALMM List-II for solar cells",
+  "url": "https://mnre.gov.in/",
+  "date": "2026-09-09",
+  "summary": "Proposes stricter enlistment of domestic solar cell manufacturers for government-backed projects.",
+  "source_label": "MNRE",
+  "sectors_hint": [
+   "power"
+  ]
+ },
+ {
+  "id": "5d469df9f0c9",
+  "source": "manual",
+  "title": "Illustrative: BEE draft notification on CAFE-III fuel efficiency norms for passenger vehicles",
+  "url": "https://beeindia.gov.in/",
+  "date": "2026-08-12",
+  "summary": "Proposes tighter corporate average fuel efficiency targets from April 2027.",
+  "source_label": "BEE",
+  "sectors_hint": [
+   "auto"
+  ]
+ },
+ {
+  "id": "8cafcfcc6914",
+  "source": "manual",
+  "title": "Illustrative: US bill proposes a levy on outsourcing payments to offshore IT service providers",
+  "url": "https://www.congress.gov/",
+  "date": "2026-09-03",
+  "summary": "Bill introduced; committee referral pending.",
+  "source_label": "US Congress",
+  "stage_hint": "discussion",
+  "sectors_hint": [
+   "it"
+  ]
+ },
+ {
+  "id": "17bdb58a9036",
+  "source": "manual",
+  "title": "Illustrative: NPPA revises ceiling prices of scheduled formulations",
+  "url": "https://www.nppaindia.nic.in/",
+  "date": "2026-09-14",
+  "summary": "Revised ceiling prices notified for essential medicines.",
+  "source_label": "NPPA",
+  "sectors_hint": [
+   "pharma"
+  ],
+  "stage_hint": "final"
+ },
+ {
+  "id": "fd59581b9258",
+  "source": "manual",
+  "title": "Illustrative: DPIIT notifies Quality Control Order for air conditioner components",
+  "url": "https://dpiit.gov.in/",
+  "date": "2026-09-04",
+  "summary": "Mandatory BIS certification with effect from April 1, 2027.",
+  "source_label": "DPIIT",
+  "sectors_hint": [
+   "discretionary"
+  ]
+ },
+ {
+  "id": "51f2bf771f85",
+  "source": "manual",
+  "title": "Illustrative: Maharashtra IGR monthly property registrations data release",
+  "url": "https://igrmaharashtra.gov.in/",
+  "date": "2026-09-02",
+  "summary": "Monthly registrations and stamp duty collections for Mumbai.",
+  "source_label": "Maharashtra IGR",
+  "sectors_hint": [
+   "realty"
+  ],
+  "stage_hint": "report"
+ },
+ {
+  "id": "2ca020bfd26b",
+  "source": "manual",
+  "title": "Illustrative: CGA monthly accounts show central capex spend versus budget estimate",
+  "url": "https://cga.nic.in/",
+  "date": "2026-08-29",
+  "summary": "Capital expenditure pace for roads, railways and defence.",
+  "source_label": "CGA",
+  "sectors_hint": [
+   "infra_cement"
+  ],
+  "stage_hint": "report"
+ },
+ {
+  "id": "2eee8fe83c84",
+  "source": "manual",
+  "title": "Illustrative: IMD forecast for the northeast monsoon season",
+  "url": "https://mausam.imd.gov.in/",
+  "date": "2026-09-24",
+  "summary": "Seasonal outlook for October-December rainfall.",
+  "source_label": "IMD",
+  "sectors_hint": [
+   "fmcg"
+  ],
+  "stage_hint": "report"
+ },
+ {
+  "id": "76f4f08fd6a3",
+  "source": "manual",
+  "title": "Illustrative: DGCA monthly domestic air traffic data",
+  "url": "https://www.dgca.gov.in/",
+  "date": "2026-09-15",
+  "summary": "Passenger volumes and load factors for August.",
+  "source_label": "DGCA",
+  "sectors_hint": [
+   "chem_transport"
+  ],
+  "stage_hint": "report"
+ },
+ {
+  "id": "966a8be4bd86",
+  "source": "manual",
+  "title": "Illustrative: Government raises import duty on gold to curb rising imports",
+  "url": "https://www.cbic.gov.in/",
+  "date": "2026-09-22",
+  "summary": "Customs notification raises the effective duty with effect from October 1, 2026.",
+  "source_label": "CBIC",
+  "stage_hint": "final"
+ },
+ {
+  "id": "272c8f7243ad",
+  "source": "manual",
+  "title": "Illustrative: Ministry of Mines draft amendment to royalty rates on critical minerals",
+  "url": "https://mines.gov.in/",
+  "date": "2026-09-06",
+  "summary": "Draft proposes royalty revision; comments invited.",
+  "source_label": "Ministry of Mines",
+  "sectors_hint": [
+   "metals"
+  ]
+ }
+]

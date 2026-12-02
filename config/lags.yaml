@@ -1,0 +1,42 @@
+# Typical days from publication to the event materialising, by pipeline stage.
+# Source-specific overrides win. Seeds come from observed cases (see notes) and should be recalibrated over time.
+buckets:            # upper bound in days (inclusive) -> label
+  - [30, "Within 1 month"]
+  - [90, "1-3 months"]
+  - [180, "3-6 months"]
+  - [365, "6-12 months"]
+  - [100000, "Beyond 12 months"]
+
+defaults:
+  final: 0
+  enforcement: 0
+  approval: 270
+  preliminary: 35
+  draft: 90
+  consultation: 75
+  initiation: 120
+  discussion: 365
+  report: 90
+  news: 30
+
+overrides:
+  sebi:
+    consultation: 63     # Jul 30 2024 consultation -> Oct 1 2024 circular
+    draft: 60
+  dgtr:
+    initiation: 123      # Dec 19 2024 safeguard initiation -> Apr 21 2025 provisional duty
+    preliminary: 34      # Mar 18 2025 preliminary findings -> Apr 21 2025 duty notified
+    final: 90            # Finance Ministry typically notifies within 3 months of final findings
+  cerc:
+    discussion: 700      # Aug 2023 staff paper -> Jul 2025 market-coupling direction
+    draft: 180
+  irdai:
+    consultation: 120
+    draft: 120
+  rbi:
+    draft: 120
+    consultation: 120
+  trai:
+    consultation: 150    # to TRAI recommendation; government acceptance can take far longer
+  pib:
+    approval: 365        # DAC Acceptance of Necessity -> contract signing (6-24 months)

@@ -1,0 +1,406 @@
+# Directionality rules (offline, keyword based). Evaluated in order; the FIRST matching rule wins,
+# so keep specific rules above general ones.
+#
+# direction : positive | negative | mixed | neutral
+# patterns  : lowercase regex, matched against title + summary
+# sectors   : optional per-sector overrides {sector_id: {direction, reason}}
+# tickers   : optional per-company overrides {TICKER: {direction, reason}} (wins over sector)
+# confidence: high | medium | low  (how reliably this wording implies the direction)
+#
+# Direction is a first read of the text, not a forecast of the price move. Edit freely.
+
+rules:
+  # ---------- Exchange / F&O structure ----------
+  - id: fo_ban
+    patterns: ["in f&o ban", "ban period"]
+    direction: negative
+    confidence: high
+    reason: "No fresh positions are allowed until open interest falls below 80% of MWPL, which often forces unwinding and raises short-term volatility."
+
+  - id: fo_exclusion
+    patterns: ["exclusion of f&o", "no longer in nse fo_mktlots", "will not be issued", "exit(ed|s)? (the )?f&o"]
+    direction: negative
+    confidence: medium
+    reason: "Leaving F&O removes hedging and leverage, which usually shrinks institutional interest and liquidity in the stock."
+
+  - id: new_index_derivatives
+    patterns: ["derivatives on .{0,30}index", "index available", "new index derivatives", "index (futures|options) launch"]
+    direction: positive
+    confidence: medium
+    reason: "A new index contract adds a tradable product, lifting exchange volumes if it attracts liquidity."
+
+  - id: fo_inclusion
+    patterns: ["introduction of f&o", "inclusion in f&o", "added to (the )?f&o", "f&o contracts .* available"]
+    direction: positive
+    confidence: medium
+    reason: "Entry into F&O widens the investor base and improves liquidity. Stocks often rally before inclusion and can give back gains after it starts."
+    sectors:
+      capital_markets:
+        direction: positive
+        reason: "More listed contracts add marginally to exchange and broker volumes."
+
+  - id: lower_margins
+    patterns: ["lower margins?", "reduce(d)? margins?", "margin relief"]
+    direction: positive
+    confidence: medium
+    reason: "Lower margins cut the cost of carrying derivatives positions, which tends to lift volumes."
+    sectors:
+      capital_markets: {direction: positive, reason: "Higher F&O volumes add to exchange and broker revenue."}
+
+  - id: mii_dereg
+    patterns: ["automatic approval route"]
+    direction: positive
+    confidence: medium
+    reason: "Exchanges and depositories could enter adjacent businesses faster without case-by-case approval."
+
+  - id: margin_increase
+    patterns: ["additional exposure margin", "additional margin", "higher margin", "increase in margin", "margin requirement"]
+    direction: negative
+    confidence: high
+    reason: "Higher margins raise the cost of leverage, which tends to cut derivatives volumes and speculative interest in the affected stocks."
+    sectors:
+      capital_markets:
+        direction: negative
+        reason: "Lower F&O volumes reduce transaction revenue for exchanges, brokers and depositories."
+
+  - id: eligibility_review
+    patterns: ["eligibility criteria"]
+    direction: mixed
+    confidence: low
+    reason: "Revised eligibility adds some stocks to F&O and removes others; the net effect depends on the final thresholds."
+
+  - id: position_limits
+    patterns: ["intraday position", "position limit monitoring", "intraday .*monitoring", "intraday snapshot"]
+    direction: negative
+    confidence: medium
+    reason: "Tighter position monitoring constrains large traders and tends to dampen derivatives volumes."
+    sectors:
+      capital_markets:
+        direction: negative
+        reason: "Dampened volumes weigh on exchange and discount-broker revenue."
+
+  # ---------- Banking & lending ----------
+  - id: risk_weight
+    patterns: ["risk weight"]
+    direction: negative
+    confidence: high
+    reason: "Higher risk weights consume more capital per loan, slowing growth in the affected segment or raising lending rates."
+
+  - id: ecl
+    patterns: ["expected credit loss", "\\becl\\b", "provisioning"]
+    direction: negative
+    confidence: medium
+    reason: "Moving to expected-loss provisioning front-loads provisions, lowering reported profits and capital ratios during the transition."
+
+  - id: rate_hike
+    patterns: ["repo rate (hike|raised|increased)", "(hikes?|raises?|increases?) (the )?(policy )?repo", "rate hike"]
+    direction: negative
+    confidence: high
+    reason: "Higher policy rates raise borrowing costs and weigh on rate-sensitive demand."
+    sectors:
+      banks:
+        direction: mixed
+        reason: "Margins can widen briefly, but credit growth and asset quality come under pressure."
+    tickers:
+      GOLD: {direction: negative, reason: "Higher rates raise the opportunity cost of holding non-yielding gold."}
+
+  - id: rate_cut
+    patterns: ["repo rate (cut|reduced|lowered)", "(cuts?|reduces?|lowers?) (the )?(policy )?repo"]
+    direction: positive
+    confidence: high
+    reason: "Lower policy rates cut borrowing costs, supporting credit growth and rate-sensitive demand."
+    sectors:
+      banks:
+        direction: mixed
+        reason: "Loan growth improves but net interest margins compress as loans reprice faster than deposits."
+    tickers:
+      GOLD: {direction: positive, reason: "Lower rates reduce the opportunity cost of holding non-yielding gold."}
+
+  - id: rate_hold
+    patterns: ["repo rate (held|unchanged|kept)", "status quo", "held at"]
+    direction: neutral
+    confidence: medium
+    reason: "No change in policy rates. Watch the stance and inflation commentary for the next move."
+
+  # ---------- Insurance ----------
+  - id: insurance_distribution
+    patterns: ["expense of management", "economics of insurance distribution", "commission (cap|limit)"]
+    direction: mixed
+    confidence: medium
+    reason: "Lower expense caps squeeze distribution payouts. Distributors lose income, while insurers face a transition but may gain margins over time."
+    sectors:
+      insurance:
+        direction: mixed
+        reason: "Tighter expense limits force cost cuts and product repricing; long-run margins may improve once the glide path is absorbed."
+      internet:
+        direction: negative
+        reason: "Aggregators and online distributors earn commissions that a lower expense cap directly compresses."
+    tickers:
+      POLICYBZR:
+        direction: negative
+        reason: "Insurance distribution commissions are a core revenue line for Policybazaar."
+
+  # ---------- Payments / internet ----------
+  - id: mdr_deferred
+    patterns: ["defer.{0,40}mdr", "mdr.{0,40}defer"]
+    direction: mixed
+    confidence: medium
+    reason: "The MDR revenue line for payment firms is delayed, not cancelled; NPCI kept the proposed rates unchanged."
+
+  - id: mdr
+    patterns: ["\\bmdr\\b", "merchant discount rate"]
+    direction: positive
+    confidence: high
+    reason: "An MDR on UPI creates a revenue line for payment companies on transactions that were previously free."
+
+  # ---------- Trade remedies ----------
+  - id: foreign_duty_on_india
+    patterns: ["(eu|us|european union) imposes .{0,40}duty on indian", "duty on indian .{0,30}exports"]
+    direction: negative
+    confidence: high
+    reason: "A foreign duty on Indian exports makes them less competitive in that market and can push volumes back into the domestic market."
+
+  - id: trade_remedy
+    patterns: ["safeguard duty", "anti-dumping", "countervailing", "provisional .*duty"]
+    direction: positive
+    confidence: medium
+    reason: "Import duties protect domestic producers and support local prices."
+    sectors:
+      metals:
+        direction: positive
+        reason: "Domestic producers gain pricing power as cheaper imports become costlier."
+      chem_transport:
+        direction: positive
+        reason: "Domestic chemical makers gain pricing power against dumped imports."
+      auto:
+        direction: negative
+        reason: "Higher input prices for steel and metal-intensive components squeeze margins."
+      capgoods_defence:
+        direction: negative
+        reason: "Costlier metal inputs pressure fixed-price contract margins."
+      discretionary:
+        direction: negative
+        reason: "Durables makers pay more for metal inputs."
+
+  # ---------- Power ----------
+  - id: market_coupling
+    patterns: ["market coupling"]
+    direction: negative
+    confidence: high
+    reason: "A single coupled clearing price removes the liquidity advantage of the dominant exchange."
+    tickers:
+      IEX:
+        direction: negative
+        reason: "IEX's market share rests on price discovery; coupling makes exchanges interchangeable. Its stock fell sharply after the July 2025 CERC direction."
+
+  - id: almm
+    patterns: ["\\balmm\\b", "approved list of models"]
+    direction: positive
+    confidence: medium
+    reason: "Stricter domestic-content lists favour Indian module and cell makers over imports."
+    sectors:
+      power:
+        direction: mixed
+        reason: "Domestic manufacturers benefit; developers face higher equipment costs."
+    tickers:
+      WAAREEENER: {direction: positive, reason: "Domestic cell and module maker, a direct beneficiary of ALMM protection."}
+      PREMIERENE: {direction: positive, reason: "Domestic cell and module maker, a direct beneficiary of ALMM protection."}
+
+  # ---------- Defence ----------
+  - id: dac_aon
+    patterns: ["acceptance of necessity", "defence acquisition council"]
+    direction: positive
+    confidence: high
+    reason: "Acceptance of Necessity starts procurement and usually leads to orders for domestic defence makers within 6-24 months."
+
+  # ---------- Pharma ----------
+  - id: fda_negative
+    patterns: ["form 483", "warning letter", "import alert", "\\brecall\\b", "official action indicated"]
+    direction: negative
+    confidence: high
+    reason: "USFDA enforcement can halt US shipments from the plant and delay new product approvals."
+
+  - id: price_ceiling
+    patterns: ["ceiling price", "price control", "nppa"]
+    direction: negative
+    confidence: low
+    reason: "Price revisions under NPPA usually cap or cut prices; the exact effect depends on whether ceilings rose or fell."
+
+  # ---------- Auto & durables ----------
+  - id: qco
+    patterns: ["quality control order"]
+    direction: mixed
+    confidence: medium
+    reason: "Mandatory BIS certification curbs imports, helping domestic manufacturers, but raises input costs for brands relying on imported parts."
+    tickers:
+      DIXON: {direction: positive, reason: "Domestic contract manufacturer gains from import substitution."}
+      AMBER: {direction: positive, reason: "Domestic AC component maker gains from import substitution."}
+      PGEL: {direction: positive, reason: "Domestic contract manufacturer gains from import substitution."}
+
+  - id: emission_norms
+    patterns: ["\\bcafe\\b", "fuel efficiency norms", "emission norms", "bharat stage"]
+    direction: negative
+    confidence: medium
+    reason: "Tighter efficiency norms raise compliance and technology costs, pushing fleet mix towards costlier hybrid and electric models."
+    tickers:
+      ATHERENERG: {direction: positive, reason: "Pure electric two-wheeler maker; stricter norms favour electric fleets."}
+
+  # ---------- IT ----------
+  - id: outsourcing_levy
+    patterns: ["outsourcing", "h-?1b", "offshore it"]
+    direction: negative
+    confidence: medium
+    reason: "Levies or visa curbs on offshoring raise delivery costs for Indian IT exporters and can slow US deal flow."
+
+  # ---------- Telecom ----------
+  - id: agr_relief
+    patterns: ["agr dues", "adjusted gross revenue"]
+    direction: positive
+    confidence: medium
+    reason: "Lower or deferred AGR payments ease the cash burden on the affected telco."
+    tickers:
+      IDEA: {direction: positive, reason: "Dues cut 27% and stretched to FY41, freeing cash for capex."}
+      BHARTIARTL: {direction: mixed, reason: "Could seek similar relief, but a stronger Vi means tougher competition."}
+      INDUSTOWER: {direction: positive, reason: "A financially viable Vi supports tower tenancy and receivables."}
+
+  - id: satcom_spectrum
+    patterns: ["satellite communication", "satcom"]
+    direction: mixed
+    confidence: low
+    reason: "Administrative satcom spectrum lowers entry costs for satellite rivals, while pricing rules decide how level the field is for incumbents."
+
+  # ---------- Metals & mining ----------
+  - id: royalty
+    patterns: ["royalty"]
+    direction: negative
+    confidence: low
+    reason: "Royalty revisions usually raise mining costs; confirm whether rates rise or fall."
+
+  # ---------- Commodities ----------
+  - id: gold_demand_fall
+    patterns: ["gold demand (falls|fell|declin)"]
+    direction: negative
+    confidence: medium
+    reason: "Falling gold demand signals weaker jewellery volumes at record prices."
+    tickers:
+      GOLD: {direction: neutral, reason: "Domestic demand is one input; global prices and the rupee drive MCX gold."}
+      TITAN: {direction: negative, reason: "Jewellery volumes soften when gold demand drops."}
+      KALYANKJIL: {direction: negative, reason: "Jewellery volumes soften when gold demand drops."}
+
+  - id: gold_fall
+    patterns: ["gold (falls|drops|slumps|corrects|crashes)"]
+    direction: negative
+    confidence: medium
+    reason: "Falling gold prices cut the value of gold holdings and collateral."
+    sectors:
+      nbfc: {direction: negative, reason: "Gold-loan collateral values fall, tightening loan-to-value headroom."}
+    tickers:
+      GOLD: {direction: negative, reason: "The contract tracks gold prices directly."}
+      MUTHOOTFIN: {direction: negative, reason: "Lower gold prices reduce loan-to-value headroom on gold loans."}
+      MANAPPURAM: {direction: negative, reason: "Lower gold prices reduce loan-to-value headroom on gold loans."}
+
+
+  - id: gold_duty_hike
+    patterns: ["(raise|raises|hike|hikes|increase|increases).{0,30}(import|customs) duty on gold", "gold import duty (hike|raised|increase)"]
+    direction: mixed
+    confidence: high
+    reason: "A higher import duty lifts domestic gold prices above global prices and tends to cut jewellery demand."
+    sectors:
+      commodities: {direction: positive, reason: "MCX gold prices rise by roughly the duty increase."}
+      discretionary: {direction: negative, reason: "Jewellers face weaker demand and more smuggling competition."}
+    tickers:
+      GOLD: {direction: positive, reason: "Domestic gold prices rise with the duty."}
+      TITAN: {direction: negative, reason: "Jewellery demand softens when duty-inclusive prices rise."}
+      KALYANKJIL: {direction: negative, reason: "Jewellery demand softens when duty-inclusive prices rise."}
+
+  - id: gold_duty_cut
+    patterns: ["(cut|cuts|reduce|reduces|lower|lowers).{0,30}(import|customs) duty on gold", "gold import duty (cut|reduced|lowered)"]
+    direction: mixed
+    confidence: high
+    reason: "A lower import duty cuts domestic gold prices, supporting jewellery demand but causing inventory losses for jewellers holding stock."
+    sectors:
+      commodities: {direction: negative, reason: "MCX gold prices fall by roughly the duty cut."}
+      discretionary: {direction: positive, reason: "Cheaper gold supports jewellery volumes."}
+    tickers:
+      GOLD: {direction: negative, reason: "Domestic gold prices fall with the duty."}
+
+  - id: gold_rally
+    patterns: ["gold (price|prices)? ?(hits|at|surges|rallies|jumps|climbs) (a )?(record|high|all-time)", "gold (surges|rallies|jumps|climbs)"]
+    direction: positive
+    confidence: medium
+    reason: "Rising gold lifts the value of gold holdings and collateral."
+    sectors:
+      discretionary: {direction: mixed, reason: "Jewellers gain on inventory but volumes usually fall at high prices."}
+      nbfc: {direction: positive, reason: "Gold-loan lenders' collateral values rise, allowing larger loans."}
+    tickers:
+      GOLD: {direction: positive, reason: "The contract tracks gold prices directly."}
+      MUTHOOTFIN: {direction: positive, reason: "Higher gold prices raise loan-to-value headroom for gold loans."}
+      MANAPPURAM: {direction: positive, reason: "Higher gold prices raise loan-to-value headroom for gold loans."}
+
+  - id: opec_cut
+    patterns: ["opec\\+? .*(cut|cuts|reduce)", "output cut", "production cut"]
+    direction: negative
+    confidence: medium
+    reason: "Supply cuts push crude prices up, raising costs for fuel retailers and oil-linked users."
+    sectors:
+      commodities: {direction: positive, reason: "Crude prices rise on tighter supply."}
+      oil_gas: {direction: mixed, reason: "Upstream producers gain; fuel retailers lose."}
+    tickers:
+      CRUDEOIL: {direction: positive, reason: "Tighter supply lifts crude prices."}
+      ONGC: {direction: positive, reason: "Upstream producer; realisations rise with crude."}
+      OIL: {direction: positive, reason: "Upstream producer; realisations rise with crude."}
+
+  # ---------- Oil ----------
+  - id: atf_hike
+    patterns: ["atf price hike", "jet fuel up", "fuel charges?"]
+    direction: negative
+    confidence: high
+    reason: "Fuel is the largest variable cost for airlines; fare increases rarely offset it fully."
+    tickers:
+      INDIGO: {direction: negative, reason: "Higher ATF compresses margins even after fuel surcharges."}
+
+  - id: crude_up
+    patterns: ["brent .*above", "crude .*(rise|surge|jump|above|spike)", "oil prices? (rise|surge|jump)"]
+    direction: negative
+    confidence: medium
+    reason: "Higher crude raises input costs and under-recoveries for fuel retailers and oil-linked users."
+    sectors:
+      oil_gas:
+        direction: mixed
+        reason: "Fuel retailers and gas utilities lose on under-recoveries, while upstream producers gain on realisations."
+    tickers:
+      CRUDEOIL: {direction: positive, reason: "The contract tracks crude prices directly."}
+      ONGC: {direction: positive, reason: "Upstream producer; realisations rise with crude."}
+      OIL: {direction: positive, reason: "Upstream producer; realisations rise with crude."}
+      RELIANCE: {direction: mixed, reason: "Upstream and refining gains offset by petrochemical margin pressure."}
+
+  # ---------- Consumption ----------
+  - id: gst_rationalisation
+    patterns: ["gst .*(cut|rationalis|reduc)", "rate rationalisation"]
+    direction: positive
+    confidence: low
+    reason: "Rate rationalisation usually lowers GST on mass items, supporting demand; final rates decide the winners."
+
+  - id: monsoon_deficit
+    patterns: ["rainfall deficit", "monsoon .{0,40}deficit", "weakest monsoon"]
+    direction: negative
+    confidence: medium
+    reason: "A weak monsoon hurts farm incomes, which weighs on rural consumption and tractor demand."
+
+  - id: construction_ban
+    patterns: ["bans? (outdoor )?(civil )?construction", "construction ban"]
+    direction: negative
+    confidence: medium
+    reason: "A construction ban cuts cement offtake and slows project execution in the affected region."
+
+  # ---------- Data releases ----------
+  - id: data_release
+    patterns: ["monthly .*data", "data release", "forecast for", "monthly accounts", "traffic data", "registrations"]
+    direction: neutral
+    confidence: low
+    reason: "A scheduled data release. Direction depends on the numbers versus expectations."
+
+fallback:
+  direction: neutral
+  confidence: low
+  reason: "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."

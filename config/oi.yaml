@@ -1,0 +1,15 @@
+# Open interest (end of day). Daily snapshots are stored under data/oi/<exchange>/YYYY-MM-DD.json.
+history_days: 20        # trading days shown in the chart
+keep_days: 90           # older snapshot files are pruned
+max_lookback_calendar_days: 40
+
+nse:
+  # UDiFF bhavcopy (NSE format since July 2024). {date} = YYYYMMDD
+  bhavcopy_url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{date}_F_0000.csv.zip
+
+mcx:
+  # MCX serves bhavcopy JSON to its website. Best effort: if it fails, download the day's bhavcopy CSV
+  # from mcxindia.com and drop it into data/oi/mcx/inbox/ named YYYY-MM-DD.csv; it will be picked up.
+  endpoint: https://www.mcxindia.com/backpage.aspx/GetDateWiseBhavCopy
+  referer: https://www.mcxindia.com/market-data/bhavcopy
+  symbols: [GOLD, CRUDEOIL]

@@ -1,0 +1,5 @@
+raw/*.json
+logs/
+__pycache__/
+cache/
+data/oi/

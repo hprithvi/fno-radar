@@ -1,0 +1,337 @@
+# F&O universe grouped by sector (NSE, as of 26 Sep 2026; +3 from 30 Sep 2026).
+# weight   : rough relative importance of the sector in the F&O universe (0-1). Used in the exposure score.
+# keywords : lowercase phrases; a match in title/summary tags an item to the sector.
+# tickers  : SYMBOL: "Primary name|alias|alias" (aliases are used to detect tickers in text).
+# exchange : optional; defaults to NSE. MCX tickers are excluded from the NSE universe check.
+# Keep this file in sync with NSE fo_mktlots.csv; the NSE fetcher reports differences.
+
+sectors:
+  banks:
+    name: Banks
+    weight: 1.0
+    keywords: [bank, banks, banking, deposit, crr, slr, repo rate, risk weight, npa, priority sector, basel, liquidity coverage, provisioning, expected credit loss]
+    tickers:
+      SBIN: "State Bank of India|SBI"
+      BANKBARODA: "Bank of Baroda"
+      PNB: "Punjab National Bank|PNB"
+      CANBK: "Canara Bank"
+      UNIONBANK: "Union Bank of India"
+      BANKINDIA: "Bank of India"
+      INDIANB: "Indian Bank"
+      MAHABANK: "Bank of Maharashtra"
+      HDFCBANK: "HDFC Bank"
+      ICICIBANK: "ICICI Bank"
+      KOTAKBANK: "Kotak Mahindra Bank|Kotak Bank"
+      AXISBANK: "Axis Bank"
+      INDUSINDBK: "IndusInd Bank"
+      IDFCFIRSTB: "IDFC First Bank"
+      FEDERALBNK: "Federal Bank"
+      AUBANK: "AU Small Finance Bank|AU Bank"
+      BANDHANBNK: "Bandhan Bank"
+      RBLBANK: "RBL Bank"
+      YESBANK: "Yes Bank"
+      UJJIVANSFB: "Ujjivan Small Finance Bank|Ujjivan"
+
+  nbfc:
+    name: NBFCs & lenders
+    weight: 0.6
+    keywords: [nbfc, non-banking, housing finance, gold loan, microfinance, co-lending, digital lending, unsecured, consumer credit, credit card, scale based regulation, upper layer]
+    tickers:
+      BAJFINANCE: "Bajaj Finance"
+      BAJAJFINSV: "Bajaj Finserv"
+      BAJAJHLDNG: "Bajaj Holdings"
+      CHOLAFIN: "Cholamandalam Investment|Chola"
+      SHRIRAMFIN: "Shriram Finance"
+      MUTHOOTFIN: "Muthoot Finance"
+      MANAPPURAM: "Manappuram Finance"
+      LICHSGFIN: "LIC Housing Finance"
+      PNBHOUSING: "PNB Housing Finance"
+      LTF: "L&T Finance"
+      ABCAPITAL: "Aditya Birla Capital"
+      SBICARD: "SBI Cards|SBI Card"
+      JIOFIN: "Jio Financial Services|Jio Financial"
+      PFC: "Power Finance Corporation"
+      RECLTD: "REC Limited|REC Ltd"
+      IRFC: "Indian Railway Finance Corporation|IRFC"
+      IREDA: "Indian Renewable Energy Development Agency|IREDA"
+
+  insurance:
+    name: Insurance
+    weight: 0.35
+    keywords: [insurance, insurer, insurers, irdai, bima, expense of management, policyholder, reinsurance, surrender value, insurance distribution]
+    tickers:
+      LICI: "Life Insurance Corporation|LIC of India"
+      SBILIFE: "SBI Life"
+      HDFCLIFE: "HDFC Life"
+      ICICIPRULI: "ICICI Prudential Life|ICICI Pru Life"
+      ICICIGI: "ICICI Lombard"
+      MFSL: "Max Financial Services|Axis Max Life|Max Life"
+
+  capital_markets:
+    name: Capital markets
+    weight: 0.3
+    keywords: [securities market, derivatives, f&o, futures and options, index options, mutual fund, asset management, stock broker, stockbroker, depository, clearing corporation, stock exchange, demat, algo trading, algorithmic trading, expiry, lot size, market infrastructure, investment adviser, research analyst]
+    tickers:
+      BSE: "BSE Ltd|BSE Limited"
+      MCX: "Multi Commodity Exchange|MCX Ltd|MCX shares"
+      CDSL: "Central Depository Services|CDSL"
+      CAMS: "Computer Age Management Services|CAMS"
+      KFINTECH: "KFin Technologies|KFintech"
+      ANGELONE: "Angel One"
+      HDFCAMC: "HDFC Asset Management|HDFC AMC"
+      NAM-INDIA: "Nippon Life India Asset Management|Nippon AMC"
+      MOTILALOFS: "Motilal Oswal"
+      NUVAMA: "Nuvama Wealth|Nuvama"
+      360ONE: "360 ONE WAM|360 One"
+      ANANDRATHI: "Anand Rathi Wealth|Anand Rathi"
+
+  it:
+    name: IT services
+    weight: 0.8
+    keywords: [it services, information technology, software services, h-1b, h1b, outsourcing, offshoring, global capability centre, gcc, visa fee, digital personal data]
+    tickers:
+      TCS: "Tata Consultancy Services|TCS"
+      INFY: "Infosys"
+      HCLTECH: "HCL Technologies|HCLTech"
+      WIPRO: "Wipro"
+      TECHM: "Tech Mahindra"
+      LTIM: "LTIMindtree"
+      PERSISTENT: "Persistent Systems"
+      COFORGE: "Coforge"
+      MPHASIS: "Mphasis"
+      OFSS: "Oracle Financial Services"
+      KPITTECH: "KPIT Technologies|KPIT"
+      TATAELXSI: "Tata Elxsi"
+      SAGILITY: "Sagility"
+
+  internet:
+    name: Internet & fintech
+    weight: 0.35
+    keywords: [e-commerce, ecommerce, quick commerce, upi, payment aggregator, payment system, food delivery, online platform, digital platform, merchant discount rate, mdr, online gaming, marketplace]
+    tickers:
+      ETERNAL: "Eternal|Zomato|Blinkit"
+      SWIGGY: "Swiggy|Instamart"
+      NYKAA: "FSN E-Commerce|Nykaa"
+      NAUKRI: "Info Edge|Naukri"
+      PAYTM: "One 97 Communications|Paytm"
+      POLICYBZR: "PB Fintech|Policybazaar"
+
+  auto:
+    name: Auto & ancillaries
+    weight: 0.6
+    keywords: [automobile, automotive, vehicle, vehicles, electric vehicle, two-wheeler, passenger car, tractor, cafe norms, corporate average fuel efficiency, emission norms, bharat stage, pm e-drive, scrappage, abs mandate, tyre]
+    tickers:
+      MARUTI: "Maruti Suzuki"
+      M&M: "Mahindra & Mahindra|Mahindra and Mahindra"
+      TMPV: "Tata Motors Passenger Vehicles|Tata Motors"
+      BAJAJ-AUTO: "Bajaj Auto"
+      HEROMOTOCO: "Hero MotoCorp"
+      EICHERMOT: "Eicher Motors|Royal Enfield"
+      TVSMOTOR: "TVS Motor"
+      ASHOKLEY: "Ashok Leyland"
+      HYUNDAI: "Hyundai Motor India|Hyundai"
+      ATHERENERG: "Ather Energy"
+      BOSCHLTD: "Bosch Ltd|Bosch Limited"
+      MOTHERSON: "Samvardhana Motherson|Motherson"
+      BHARATFORG: "Bharat Forge"
+      SONACOMS: "Sona BLW|Sona Comstar"
+      UNOMINDA: "Uno Minda"
+      EXIDEIND: "Exide Industries"
+      TIINDIA: "Tube Investments"
+
+  pharma:
+    name: Pharma & hospitals
+    weight: 0.5
+    keywords: [pharmaceutical, pharma, drug, drugs, usfda, fda, active pharmaceutical ingredient, generic, nppa, drug price, clinical trial, hospital, hospitals, cghs, medical device, warning letter, import alert, recall]
+    tickers:
+      SUNPHARMA: "Sun Pharmaceutical|Sun Pharma"
+      CIPLA: "Cipla"
+      DRREDDY: "Dr. Reddy's|Dr Reddys|Dr. Reddy"
+      DIVISLAB: "Divi's Laboratories|Divis"
+      LUPIN: "Lupin"
+      AUROPHARMA: "Aurobindo Pharma|Aurobindo|Eugia"
+      ZYDUSLIFE: "Zydus Lifesciences|Zydus"
+      TORNTPHARM: "Torrent Pharmaceuticals|Torrent Pharma"
+      ALKEM: "Alkem Laboratories|Alkem"
+      MANKIND: "Mankind Pharma"
+      GLENMARK: "Glenmark"
+      BIOCON: "Biocon"
+      LAURUSLABS: "Laurus Labs"
+      GLAND: "Gland Pharma"
+      APOLLOHOSP: "Apollo Hospitals"
+      MAXHEALTH: "Max Healthcare"
+      FORTIS: "Fortis Healthcare"
+
+  fmcg:
+    name: FMCG
+    weight: 0.5
+    keywords: [fmcg, packaged food, food products, beverage, beverages, tobacco, cigarette, liquor, alcohol, edible oil, palm oil, monsoon, rural demand, sugar, dairy, fssai]
+    tickers:
+      HINDUNILVR: "Hindustan Unilever|HUL"
+      ITC: "ITC Ltd|ITC Limited"
+      NESTLEIND: "Nestle India"
+      BRITANNIA: "Britannia"
+      TATACONSUM: "Tata Consumer"
+      DABUR: "Dabur"
+      MARICO: "Marico"
+      GODREJCP: "Godrej Consumer"
+      COLPAL: "Colgate-Palmolive|Colgate"
+      VBL: "Varun Beverages"
+      UNITDSPR: "United Spirits"
+      PATANJALI: "Patanjali Foods"
+
+  discretionary:
+    name: Consumer discretionary & durables
+    weight: 0.5
+    keywords: [retail, jewellery, gold price, apparel, footwear, hotel, hotels, tourism, paint, paints, consumer durable, consumer durables, air conditioner, quality control order, star rating, cable, cables, wires, electronics manufacturing, pli scheme]
+    tickers:
+      TITAN: "Titan Company|Titan|Tanishq"
+      TRENT: "Trent|Zudio"
+      DMART: "Avenue Supermarts|DMart"
+      KALYANKJIL: "Kalyan Jewellers"
+      PAGEIND: "Page Industries"
+      JUBLFOOD: "Jubilant FoodWorks"
+      INDHOTEL: "Indian Hotels|Taj Hotels"
+      VMM: "Vishal Mega Mart"
+      ASIANPAINT: "Asian Paints"
+      PIDILITIND: "Pidilite"
+      HAVELLS: "Havells"
+      VOLTAS: "Voltas"
+      BLUESTARCO: "Blue Star"
+      CROMPTON: "Crompton Greaves Consumer|Crompton"
+      DIXON: "Dixon Technologies|Dixon"
+      AMBER: "Amber Enterprises"
+      KAYNES: "Kaynes Technology|Kaynes"
+      PGEL: "PG Electroplast"
+      POLYCAB: "Polycab"
+      KEI: "KEI Industries"
+
+  capgoods_defence:
+    name: Capital goods & defence
+    weight: 0.55
+    keywords: [defence, defense, defence acquisition council, acceptance of necessity, capital acquisition, capital goods, transformer, switchgear, shipbuilding, shipyard, warship, submarine, missile, aircraft, fighter, transmission line, heavy electrical, indigenisation]
+    tickers:
+      LT: "Larsen & Toubro|L&T"
+      SIEMENS: "Siemens Ltd|Siemens Limited"
+      ABB: "ABB India"
+      CGPOWER: "CG Power"
+      CUMMINSIND: "Cummins India"
+      BHEL: "Bharat Heavy Electricals|BHEL"
+      SUPREMEIND: "Supreme Industries"
+      ASTRAL: "Astral"
+      APLAPOLLO: "APL Apollo"
+      HAL: "Hindustan Aeronautics|HAL"
+      BEL: "Bharat Electronics|BEL"
+      BDL: "Bharat Dynamics"
+      MAZDOCK: "Mazagon Dock"
+      COCHINSHIP: "Cochin Shipyard"
+      SOLARINDS: "Solar Industries"
+      ENRIN: "Siemens Energy India|Siemens Energy"
+
+  infra_cement:
+    name: Infra, ports & cement
+    weight: 0.4
+    keywords: [cement, highway, highways, nhai, infrastructure, port, ports, airport, airports, railway, railways, construction, capital expenditure, capex, public works]
+    tickers:
+      RVNL: "Rail Vikas Nigam|RVNL"
+      NBCC: "NBCC"
+      GMRAIRPORT: "GMR Airports|GMR"
+      ADANIPORTS: "Adani Ports"
+      ADANIENT: "Adani Enterprises"
+      ULTRACEMCO: "UltraTech Cement|UltraTech"
+      SHREECEM: "Shree Cement"
+      AMBUJACEM: "Ambuja Cements"
+      DALBHARAT: "Dalmia Bharat"
+      GRASIM: "Grasim"
+
+  realty:
+    name: Real estate
+    weight: 0.25
+    keywords: [real estate, rera, stamp duty, property registration, residential housing, housing sales, home loan, affordable housing, developer]
+    tickers:
+      DLF: "DLF"
+      GODREJPROP: "Godrej Properties"
+      LODHA: "Lodha|Macrotech Developers"
+      OBEROIRLTY: "Oberoi Realty"
+      PRESTIGE: "Prestige Estates"
+      PHOENIXLTD: "Phoenix Mills"
+
+  metals:
+    name: Metals & mining
+    weight: 0.45
+    keywords: [steel, aluminium, aluminum, zinc, copper, iron ore, coal, mining, mineral, minerals, safeguard duty, royalty, mines and minerals, hot-rolled, flat products, smelter]
+    tickers:
+      TATASTEEL: "Tata Steel"
+      JSWSTEEL: "JSW Steel"
+      JINDALSTEL: "Jindal Steel|Jindal Steel & Power"
+      SAIL: "Steel Authority of India|SAIL"
+      HINDALCO: "Hindalco"
+      VEDL: "Vedanta"
+      NATIONALUM: "National Aluminium|NALCO"
+      NMDC: "NMDC"
+      HINDZINC: "Hindustan Zinc"
+      COALINDIA: "Coal India"
+
+  oil_gas:
+    name: Oil & gas
+    weight: 0.7
+    keywords: [crude oil, crude, petroleum, petrol, diesel, lpg, lng, natural gas, refinery, refining, windfall tax, special additional excise, apm gas, gas pricing, city gas, ppac, fuel price]
+    tickers:
+      RELIANCE: "Reliance Industries|Reliance"
+      ONGC: "Oil and Natural Gas Corporation|ONGC"
+      OIL: "Oil India"
+      IOC: "Indian Oil Corporation|Indian Oil|IOCL"
+      BPCL: "Bharat Petroleum|BPCL"
+      HINDPETRO: "Hindustan Petroleum|HPCL"
+      GAIL: "GAIL"
+      PETRONET: "Petronet LNG"
+      CASTROLIND: "Castrol India"
+
+  power:
+    name: Power & renewables
+    weight: 0.5
+    keywords: [power, electricity, cerc, renewable, renewables, solar, wind energy, almm, discom, discoms, market coupling, power exchange, grid, green energy, energy storage, battery storage, pumped storage, transmission charges, open access]
+    tickers:
+      NTPC: "NTPC"
+      POWERGRID: "Power Grid Corporation|Power Grid"
+      TATAPOWER: "Tata Power"
+      ADANIPOWER: "Adani Power"
+      ADANIGREEN: "Adani Green"
+      ADANIENSOL: "Adani Energy Solutions"
+      JSWENERGY: "JSW Energy"
+      NHPC: "NHPC"
+      IEX: "Indian Energy Exchange|IEX"
+      SUZLON: "Suzlon"
+      INOXWIND: "Inox Wind"
+      WAAREEENER: "Waaree Energies|Waaree"
+      PREMIERENE: "Premier Energies"
+
+  telecom:
+    name: Telecom
+    weight: 0.4
+    keywords: [telecom, telecommunication, spectrum, trai, adjusted gross revenue, agr dues, satcom, satellite communication, 5g, mobile tariff, telecom tower, right of way]
+    tickers:
+      BHARTIARTL: "Bharti Airtel|Airtel"
+      IDEA: "Vodafone Idea"
+      INDUSTOWER: "Indus Towers"
+
+  chem_transport:
+    name: Chemicals, agri & transport
+    weight: 0.25
+    keywords: [chemical, chemicals, agrochemical, pesticide, pesticides, fertiliser, fertilizer, aviation, airline, airlines, dgca, aviation turbine fuel, atf, logistics, freight, container, courier]
+    tickers:
+      SRF: "SRF Ltd|SRF Limited"
+      PIIND: "PI Industries"
+      UPL: "UPL"
+      INDIGO: "InterGlobe Aviation|IndiGo"
+      DELHIVERY: "Delhivery"
+      CONCOR: "Container Corporation|CONCOR"
+
+  commodities:
+    name: Commodities (MCX)
+    weight: 0.5
+    exchange: MCX
+    keywords: [gold price, gold prices, bullion, gold import, gold imports, import duty on gold, crude oil, crude prices, oil prices, brent, wti, opec, opec+, strait of hormuz, precious metals]
+    tickers:
+      GOLD: "MCX Gold|gold price|gold prices|bullion|gold futures|gold imports|import duty on gold"
+      CRUDEOIL: "MCX Crude|crude oil|Brent|WTI|crude prices|oil prices|OPEC"
