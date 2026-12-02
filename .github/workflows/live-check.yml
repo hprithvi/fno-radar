@@ -1,0 +1,25 @@
+# Runs only the live dependency tests, on demand, to see which sources GitHub's runners can reach.
+name: live-check
+on:
+  workflow_dispatch:
+  push:
+    branches: [streamlit-test]
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Live dependency tests
+        run: pytest -m live tests/live -q -rA
+        continue-on-error: true
+      - run: cat data/status/live_tests.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-tests
+          path: data/status/live_tests.json
