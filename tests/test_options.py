@@ -36,6 +36,14 @@ class IV(unittest.TestCase):
         self.assertIsNone(options.implied_vol(5, 100, 100, 0, 0.065, "C"))        # expired
 
 
+class DetailDates(unittest.TestCase):
+    def test_latest_dmy(self):
+        from fetchers.html_list import latest_dmy
+        text = "29/09/2025 initiation  01/12/2026 final findings  31/02/2026 bad  15/01/2027 future"
+        self.assertEqual(latest_dmy(text, today=date(2026, 12, 2)), "2026-12-01")
+        self.assertIsNone(latest_dmy("no dates here"))
+
+
 class Expiries(unittest.TestCase):
     def test_monthly_skips_weeklies(self):
         exps = ["2026-12-01", "2026-12-08", "2026-12-15", "2026-12-29", "2027-01-05", "2027-01-25", "2027-02-23"]

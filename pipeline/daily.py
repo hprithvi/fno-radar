@@ -69,6 +69,10 @@ def run_oi(today: date, sample: bool) -> tuple[dict, list[dict], str | None]:
             msg = f"latest data {latest}" + (f"; errors: {'; '.join(errors[:2])}" if errors else "")
         else:
             msg = "; ".join(errors[:2]) or "no bhavcopy downloaded"
+        if stale and ex == "mcx":
+            log.warning("MCX: %s", msg)
+            msg = ("MCX blocks automated downloads (HTTP 403). Save the day's bhavcopy CSV from mcxindia.com "
+                   "as data/oi/mcx/inbox/YYYY-MM-DD.csv and commit it")
         status.append(_rec(label, not stale, msg))
     newest = max(by_day, default=None)
     for day, rows in by_day.items():   # backfill days not yet in Parquet; always refresh the newest

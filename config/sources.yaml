@@ -74,9 +74,15 @@ sources:
     authority: 0.9
     default_sectors: []
     fallback_sectors: [chem_transport]
-    url: https://www.dgtr.gov.in/anti-dumping-cases
-    container: "table, .view-content, main"
+    # Moved under /en/ in late 2026. The list has no dates, so each case page is opened and the newest
+    # document date on it is used (detail_date).
+    url: https://www.dgtr.gov.in/en/anti-dumping-investigation-in-india
+    container: ".view-content, main"
+    include: ["anti-dumping", "anti dumping", "investigation"]
     min_title_len: 15
+    detail_date: true
+    detail_container: "table.adc-group-table"   # the case's document table (not the page's "last updated" stamp)
+    max_items: 30
 
   nse:
     name: NSE

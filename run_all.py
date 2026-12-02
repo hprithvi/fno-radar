@@ -40,6 +40,7 @@ def setup_logging():
 
 def fetch_live(sources: dict, only: list[str] | None, log) -> tuple[list[dict], list[dict]]:
     raw_all, status = [], []
+    (ROOT / "raw").mkdir(exist_ok=True)       # git-ignored, so absent on a fresh checkout (e.g. GitHub Actions)
     for sid, cfg in sources.items():
         if not cfg.get("enabled", True) or (only and sid not in only):
             continue
@@ -48,7 +49,10 @@ def fetch_live(sources: dict, only: list[str] | None, log) -> tuple[list[dict], 
         try:
             module = importlib.import_module(FETCHERS[cfg["type"]])
             items = module.fetch(sid, cfg)
-            (ROOT / "raw" / f"{sid}.json").write_text(json.dumps(items, indent=1, ensure_ascii=False), encoding="utf-8")
+            try:   # the raw copy is for debugging only; never fail a source over it
+                (ROOT / "raw" / f"{sid}.json").write_text(json.dumps(items, indent=1, ensure_ascii=False), encoding="utf-8")
+            except OSError as exc:
+                log.warning("%s: could not save raw copy: %s", sid, exc)
             raw_all.extend(items)
             status.append({"id": sid, "name": cfg["name"], "ok": True, "count": len(items),
                            "seconds": round(time.time() - t0, 1), "error": None})
@@ -67,6 +71,21 @@ def fetch_sample(sources: dict) -> tuple[list[dict], list[dict]]:
                "count": sum(1 for r in raw if r["source"] == sid), "seconds": 0,
                "error": None} for sid, cfg in sources.items()]
     return raw, status
+
+
+def keep_previous_events(payload: dict, log) -> dict:
+    """Every source failed (network down, or the run itself is broken): keep the last good events rather than
+    publishing an empty dashboard. The failing sources still show up as unavailable on the home page."""
+    prev_path = config.data_dir() / "items.json"
+    try:
+        prev = json.loads(prev_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return payload
+    if not prev.get("items"):
+        return payload
+    log.error("All sources failed; keeping the %d events from %s", len(prev["items"]), prev.get("as_of"))
+    return {**prev, "sources_status": payload["sources_status"], "generated_at": payload["generated_at"],
+            "events_from": prev.get("events_from") or prev.get("as_of")}
 
 
 def main():
@@ -90,6 +109,8 @@ def main():
     payload = build.assemble(scored, unassigned, status, "sample" if args.sample else "live", today, hidden)
     if args.note:
         payload["note"] = args.note
+    if not args.sample and not any(x["ok"] for x in status):
+        payload = keep_previous_events(payload, log)
     data_path = build.write(payload)
 
     if args.daily:

@@ -146,7 +146,12 @@ The daily job collects news for every company linked to an event scoring at leas
 ## Open interest and options (company page)
 
 - **Data:** NSE's daily F&O bhavcopy (UDiFF format) for stocks and indices, and MCX's bhavcopy for GOLD and
-  CRUDEOIL. MCX often refuses scripts; if so, save the day's CSV as `data/oi/mcx/inbox/YYYY-MM-DD.csv`.
+  CRUDEOIL.
+- **MCX is manual.** MCX blocks automated downloads (HTTP 403), so the home page shows MCX open interest as
+  unavailable until you add the file yourself:
+  1. On mcxindia.com go to Market Data → Bhavcopy, pick the date, and download the CSV.
+  2. Save it as `data/oi/mcx/inbox/YYYY-MM-DD.csv`, using the trading date.
+  3. Commit and push. The next daily run picks it up, or start one from the Actions tab.
 - **Open interest:** futures price and OI with daily change, the buildup label, the put-call ratio, call and
   put walls, and 20-day charts of price and OI.
 - **Expiries:** current month is the next monthly expiry (the last expiry of a calendar month, so weekly

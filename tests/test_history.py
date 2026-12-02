@@ -49,6 +49,18 @@ class History(unittest.TestCase):
         with self.assertRaises(ValueError):
             store.write("bogus", "2026-12-02", [{"a": 1}])
 
+    def test_keep_previous_events_when_all_sources_fail(self):
+        import logging
+        import run_all
+        (Path(self.tmp.name) / "items.json").write_text(json.dumps(
+            {"as_of": "2026-12-01", "items": [{"id": "a", "score": 80}], "sources_status": []}))
+        failed = {"as_of": "2026-12-02", "generated_at": "2026-12-02T19:30:00", "items": [],
+                  "sources_status": [{"id": "rbi", "ok": False}]}
+        out = run_all.keep_previous_events(failed, logging.getLogger("t"))
+        self.assertEqual(out["items"], [{"id": "a", "score": 80}])           # last good events kept
+        self.assertEqual(out["sources_status"], failed["sources_status"])    # but today's failures are shown
+        self.assertEqual(out["events_from"], "2026-12-01")
+
     def test_status_merge(self):
         live = Path(self.tmp.name) / "live.json"
         live.write_text(json.dumps({"results": [

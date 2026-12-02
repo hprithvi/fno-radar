@@ -5,11 +5,6 @@ on:
   schedule:
     - cron: "0 14 * * 1-5"      # 19:30 IST, Mon-Fri (GitHub may start scheduled runs a few minutes late)
   workflow_dispatch:
-  # Scheduled runs only happen on the default branch. Until this is merged to main, a push of code to the
-  # test branch runs the job instead (the bot's own data commits don't trigger workflows). Remove after merging.
-  push:
-    branches: [streamlit-test]
-    paths-ignore: ["data/**"]
 permissions:
   contents: write
 concurrency:

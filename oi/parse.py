@@ -15,9 +15,9 @@ ALIASES = {
     "settle": ["sttlmpric", "settlepr", "settlementprice"],
     "prev_close": ["prvsclsgpric", "previousclose", "prevclose", "previousclosingprice"],
     "underlying": ["undrlygpric", "underlyingvalue", "underlyingprice"],
-    "oi": ["opnintrst", "openint", "openinterest", "oi"],
-    "oi_chg": ["chnginopnintrst", "chginoi", "changeinoi", "changeinopeninterest"],
-    "volume": ["ttltradgvol", "contracts", "volume", "tradedcontracts", "volumeinlots"],
+    "oi": ["opnintrst", "openint", "openinterest", "openinterestlots", "oi"],
+    "oi_chg": ["chnginopnintrst", "chginoi", "changeinoi", "changeinopeninterest", "changeinoilots"],
+    "volume": ["ttltradgvol", "contracts", "volume", "tradedcontracts", "volumeinlots", "volumelots"],
 }
 FUT = {"STF", "IDF", "FUTSTK", "FUTIDX", "FUTCOM", "FUTENR", "FUTBLN"}
 OPT = {"STO", "IDO", "OPTSTK", "OPTIDX", "OPTFUT", "OPTCOM", "OPTBLN"}

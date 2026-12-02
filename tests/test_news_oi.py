@@ -88,6 +88,18 @@ class OI(unittest.TestCase):
         m = parse.aggregate(rows, only={"GOLD"})["GOLD"]
         self.assertEqual((m["fut_oi"], m["fut_price"], m["call_oi"]), (15000, 76500, 3000))
 
+    def test_parse_mcx_website_csv(self):
+        """The CSV downloaded by hand from mcxindia.com (dropped into data/oi/mcx/inbox/) parses too."""
+        text = ("\ufeffDate,Instrument Name,Symbol,Expiry Date,Option Type,Strike Price,Open,High,Low,Close,"
+                "Previous Close,Volume(Lots),Volume(In 000s),Value(Lacs),Open Interest(Lots)\n"
+                "02 Dec 2026,FUTCOM,GOLD,05FEB2027,-,0,76000,76900,75800,76500,76000,9000,9,6800,15000\n"
+                "02 Dec 2026,OPTFUT,GOLD,26JAN2027,CE,78000,390,410,380,400,380,500,0,20,3000\n"
+                "02 Dec 2026,OPTFUT,GOLD,26JAN2027,PE,74000,300,310,290,305,320,400,0,12,2400\n")
+        rows = list(csv.DictReader(io.StringIO(text)))
+        m = parse.aggregate(rows, only={"GOLD"})["GOLD"]
+        self.assertEqual((m["fut_oi"], m["fut_price"], m["call_oi"], m["put_oi"], m["fut_volume"]),
+                         (15000, 76500, 3000, 2400, 9000))
+
     def test_buildup_and_summary(self):
         self.assertEqual(parse.buildup(2, 100)["label"], "Long buildup")
         self.assertEqual(parse.buildup(-2, 100)["label"], "Short buildup")
