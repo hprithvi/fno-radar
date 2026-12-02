@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:01:39",
+ "generated_at": "2026-12-02T22:31:40",
  "as_of": "2026-12-02",
  "mode": "live",
  "buckets": [
@@ -30,7 +30,7 @@
    "name": "RBI",
    "ok": true,
    "count": 17,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "error": null
   },
   {
@@ -44,17 +44,17 @@
   {
    "id": "irdai",
    "name": "IRDAI",
-   "ok": false,
-   "count": 0,
-   "seconds": 75.2,
-   "error": "ConnectionError: HTTPSConnectionPool(host='irdai.gov.in', port=443): Max retries exceeded with url: /exposure-drafts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='irdai.gov.in', port=443): Read timed out. (re"
+   "ok": true,
+   "count": 60,
+   "seconds": 0.5,
+   "error": null
   },
   {
    "id": "cerc",
    "name": "CERC",
    "ok": true,
    "count": 60,
-   "seconds": 1.4,
+   "seconds": 1.3,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "TRAI",
    "ok": true,
    "count": 60,
-   "seconds": 3.9,
+   "seconds": 1.6,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "name": "DGTR",
    "ok": true,
    "count": 15,
-   "seconds": 5.8,
+   "seconds": 6.3,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "name": "NSE",
    "ok": true,
    "count": 3,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "error": null
   },
   {
@@ -1068,10 +1068,73 @@
     "MFSL"
    ],
    "item_ids": [
-    "98344e44c277"
+    "98344e44c277",
+    "96f9af0ea7c5",
+    "7aec9af72c5c",
+    "e4d76f17deb3",
+    "4cb30e72a64a",
+    "70195908a8ad",
+    "11c1c92ad494",
+    "c13553fc548b",
+    "dbd12c4ae04f",
+    "3c5a03c0c975",
+    "0877f44cbf9f",
+    "dc26e15d04b6",
+    "1e2cd811d2a2",
+    "6f2070a63eec",
+    "280a48efc985",
+    "00fe4e658203",
+    "4ac2673cb3d3",
+    "2f5568f4ae6f",
+    "e29e569d2b69",
+    "014e29c4e925",
+    "8bf082ca3ae5",
+    "05ad3a4901a5",
+    "caa18a2c7cf7",
+    "af7785497db7",
+    "fb488e7f6c43",
+    "cb53c6a0f6a3",
+    "df4f786e732d",
+    "b1963edfa517",
+    "419c0705b2df",
+    "2c5c5afd93ea",
+    "a6704fd61970",
+    "2c2db1b0c1e9",
+    "e8df9157576b",
+    "e26b8156d6a2",
+    "2acc5c2144f6",
+    "fde30dc3b0fa",
+    "3031e077839c",
+    "16afe0551253",
+    "8818e7f67483",
+    "2ec48d3dadca",
+    "7cd0ed154b34",
+    "b1d5ef5e7fed",
+    "9cc403bf4c41",
+    "59e31ec91964",
+    "b6c7d1e87436",
+    "97ce2ba641f1",
+    "4a4f2f43edaf",
+    "5b1e3579f70b",
+    "942783101c56",
+    "e42d5bc6f5ec",
+    "93603241c272",
+    "6b64e9c5b4c6",
+    "7e2d6c12110c",
+    "8cace558a09a",
+    "21adaef397df",
+    "f0f091aaa6b1",
+    "c5bee029c4d0",
+    "a38d98da5102",
+    "c3041e09a9ee",
+    "e8c535b5fd87"
    ],
    "top_ids": [
-    "98344e44c277"
+    "98344e44c277",
+    "96f9af0ea7c5",
+    "7aec9af72c5c",
+    "e4d76f17deb3",
+    "4cb30e72a64a"
    ]
   },
   {
@@ -1129,10 +1192,14 @@
     "SAGILITY"
    ],
    "item_ids": [
-    "e194db91cd06"
+    "e194db91cd06",
+    "dc26e15d04b6",
+    "1e2cd811d2a2"
    ],
    "top_ids": [
-    "e194db91cd06"
+    "e194db91cd06",
+    "dc26e15d04b6",
+    "1e2cd811d2a2"
    ]
   },
   {
@@ -7234,6 +7301,986 @@
     ]
    },
    "source_name": "USFDA (openFDA)"
+  },
+  {
+   "id": "96f9af0ea7c5",
+   "source": "irdai",
+   "title": "About us Mission Statement Duties and Responsibilities Composition of Authority Chairman and Members of Authority Profile of Top Management Appointment Notification of Members Minutes of Authority Meetings Insurance Advisory Committee List of Members Notifications IAC Consolidated Meeting Regulation",
+   "url": "https://irdai.gov.in/about-us1",
+   "date": null,
+   "summary": "About us Mission Statement Duties and Responsibilities Composition of Authority Chairman and Members of Authority Profile of Top Management Appointment Notification of Members Minutes of Authority Meetings Insurance Advisory Committee List of Members Notifications IAC Consolidated Meeting Regulations Organogram Directory of employees Address for communication List of Holidays Careers What We Do Career at IRDAI Opportunities Notifications/Vacancies Results Internship Rosters Organisational Matters Accounts and Audit functions Account statement rules Annual Accounts Tenders Vigilance Contact Det",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "7aec9af72c5c",
+   "source": "irdai",
+   "title": "Composition of Authority",
+   "url": "https://irdai.gov.in/board1",
+   "date": null,
+   "summary": "Composition of Authority Chairman and Members of Authority Profile of Top Management Appointment Notification of Members Minutes of Authority Meetings",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e4d76f17deb3",
+   "source": "irdai",
+   "title": "Appointment Notification of Members",
+   "url": "https://irdai.gov.in/appointment-notification-of-members",
+   "date": null,
+   "summary": "Appointment Notification of Members",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "4cb30e72a64a",
+   "source": "irdai",
+   "title": "Insurance Advisory Committee",
+   "url": "https://irdai.gov.in/insurance-advisory-committee",
+   "date": null,
+   "summary": "Insurance Advisory Committee List of Members Notifications IAC Consolidated Meeting Regulations",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "70195908a8ad",
+   "source": "irdai",
+   "title": "Careers What We Do Career at IRDAI Opportunities Notifications/Vacancies Results Internship",
+   "url": "https://irdai.gov.in/careers1",
+   "date": null,
+   "summary": "Careers What We Do Career at IRDAI Opportunities Notifications/Vacancies Results Internship",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "11c1c92ad494",
+   "source": "irdai",
+   "title": "Notifications/Vacancies",
+   "url": "https://irdai.gov.in/notifications/vacancies",
+   "date": null,
+   "summary": "Notifications/Vacancies",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "c13553fc548b",
+   "source": "irdai",
+   "title": "Vigilance Contact Details Guidelines Reports and Manuals IEM Appointments",
+   "url": "https://irdai.gov.in/vigilance1",
+   "date": null,
+   "summary": "Vigilance Contact Details Guidelines Reports and Manuals IEM Appointments",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "dbd12c4ae04f",
+   "source": "irdai",
+   "title": "Legal Acts Rules Regulations Consolidated & Gazette Notified Regulations Updated Regulations Notifications Circulars Guidelines Orders Notices Exposure Drafts RTI Programmes to advance understanding of RTI Information Under Section 4(1)(b) of RTI Act' 2005 Information Under Section 4(1)(d) of RTI Ac",
+   "url": "https://irdai.gov.in/legal",
+   "date": null,
+   "summary": "Legal Acts Rules Regulations Consolidated & Gazette Notified Regulations Updated Regulations Notifications Circulars Guidelines Orders Notices Exposure Drafts RTI Programmes to advance understanding of RTI Information Under Section 4(1)(b) of RTI Act' 2005 Information Under Section 4(1)(d) of RTI Act' 2005 RTI Act Orders CIC Orders Rules Tenders FAQs Antimoney laundering and CFT Other Communication",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "3c5a03c0c975",
+   "source": "irdai",
+   "title": "Regulations Consolidated & Gazette Notified Regulations Updated Regulations",
+   "url": "https://irdai.gov.in/regulations2",
+   "date": null,
+   "summary": "Regulations Consolidated & Gazette Notified Regulations Updated Regulations",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "0877f44cbf9f",
+   "source": "irdai",
+   "title": "Consolidated & Gazette Notified Regulations",
+   "url": "https://irdai.gov.in/consolidated-gazette-notified-regulations",
+   "date": null,
+   "summary": "Consolidated & Gazette Notified Regulations",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 59.2,
+   "components": {
+    "stage": 1.0,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": 0,
+    "expected_date": "2026-12-02",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
   },
   {
    "id": "38c403535d9f",
@@ -13969,6 +15016,217 @@
    "source_name": "CERC"
   },
   {
+   "id": "dc26e15d04b6",
+   "source": "irdai",
+   "title": "Function of department or division",
+   "url": "https://irdai.gov.in/function-of-department-or-division",
+   "date": null,
+   "summary": "Function of department or division IRDAI Accounts Actuarial Administration Agency Distribution Communication Board Secretariat Enforcement Finance and Accounts Health HR Information Technology Supervision Insurance Marketing Firm Intermediaries Investment Legal Life Non-Life Policyholders Protection and Grievance Redressal Re-insurance Insurance Inclusion and Development Surveyors Vigilance",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance",
+    "it"
+   ],
+   "impact_terms": [
+    "inclusion"
+   ],
+   "score": 51.5,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.56,
+    "impact": 0.3,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; impact terms: inclusion; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     },
+     {
+      "id": "it",
+      "name": "IT services",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "INFY",
+      "name": "Infosys",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HCLTECH",
+      "name": "HCL Technologies",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "WIPRO",
+      "name": "Wipro",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TECHM",
+      "name": "Tech Mahindra",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "LTIM",
+      "name": "LTIMindtree",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "PERSISTENT",
+      "name": "Persistent Systems",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "COFORGE",
+      "name": "Coforge",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MPHASIS",
+      "name": "Mphasis",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "OFSS",
+      "name": "Oracle Financial Services",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KPITTECH",
+      "name": "KPIT Technologies",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TATAELXSI",
+      "name": "Tata Elxsi",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SAGILITY",
+      "name": "Sagility",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
    "id": "34006a296c71",
    "source": "cerc",
    "title": "114. Procedure for levying compensation charges for permitting additional time to achieve milestones under the Central Electricity Regulatory Commission (Connectivity and General Network Access to the inter-State Transmission System) Regulations, 2022. (Last date of submission of comments and sugges",
@@ -16829,6 +18087,215 @@
    "source_name": "TRAI"
   },
   {
+   "id": "1e2cd811d2a2",
+   "source": "irdai",
+   "title": "Information Technology",
+   "url": "https://irdai.gov.in/about-information-technology",
+   "date": null,
+   "summary": "Information Technology",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance",
+    "it"
+   ],
+   "impact_terms": [],
+   "score": 44.5,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.56,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and exposure; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     },
+     {
+      "id": "it",
+      "name": "IT services",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "INFY",
+      "name": "Infosys",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HCLTECH",
+      "name": "HCL Technologies",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "WIPRO",
+      "name": "Wipro",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TECHM",
+      "name": "Tech Mahindra",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "LTIM",
+      "name": "LTIMindtree",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "PERSISTENT",
+      "name": "Persistent Systems",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "COFORGE",
+      "name": "Coforge",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MPHASIS",
+      "name": "Mphasis",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "OFSS",
+      "name": "Oracle Financial Services",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KPITTECH",
+      "name": "KPIT Technologies",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "TATAELXSI",
+      "name": "Tata Elxsi",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SAGILITY",
+      "name": "Sagility",
+      "sector": "it",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
    "id": "045a86d2baa5",
    "source": "trai",
    "title": "S. No 4 Subjct: Draft Telecom Consumers Complaint Redressal (Fourth Amendment) Regulation, 2026 Release Date 07/05/2026 Division Consumer Affairs Status Closed Download/Details: Draft Regulation Download(18.12 MB) Extension Letter Download(250.74 KB) Share Comments: Add/View Comments",
@@ -17205,6 +18672,106 @@
     ]
    },
    "source_name": "CERC"
+  },
+  {
+   "id": "6f2070a63eec",
+   "source": "irdai",
+   "title": "Insurance Inclusion and Development",
+   "url": "https://irdai.gov.in/about-sectoral-development",
+   "date": null,
+   "summary": "Insurance Inclusion and Development",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [
+    "inclusion"
+   ],
+   "score": 42.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.3,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; impact terms: inclusion; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
   },
   {
    "id": "ec57375ac128",
@@ -17674,6 +19241,594 @@
     ]
    },
    "source_name": "CERC"
+  },
+  {
+   "id": "280a48efc985",
+   "source": "irdai",
+   "title": "Minutes of Authority Meetings",
+   "url": "https://irdai.gov.in/minutes-of-authority-meeting-public-disclosures",
+   "date": null,
+   "summary": "Minutes of Authority Meetings",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "00fe4e658203",
+   "source": "irdai",
+   "title": "Consumer Affairs Evolution of Insurance Regulations Public Notices List of Registered Insurance Entities List of Life Insurers List of General Insurers List of Health Insurers List of Reinsurers List of Reinsurer branches List of Corporate Agents List Of Corporate Agents List of Telemarketer List of",
+   "url": "https://irdai.gov.in/consumer-affairs1",
+   "date": null,
+   "summary": "Consumer Affairs Evolution of Insurance Regulations Public Notices List of Registered Insurance Entities List of Life Insurers List of General Insurers List of Health Insurers List of Reinsurers List of Reinsurer branches List of Corporate Agents List Of Corporate Agents List of Telemarketer List of Brokers List of IMFs List of Surveyors Corporate Surveyors Director Partner Surveyors Individual Surveyors List of Insurance Repository List of TPAs List of Web Aggregators Grievance Redressal Consumer Affairs Booklet Grievance Redressal Mechanism Functions List of GROs Ombudsman Forms FAQs Insuran",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "4ac2673cb3d3",
+   "source": "irdai",
+   "title": "List of Registered Insurance Entities",
+   "url": "https://irdai.gov.in/list-of-licensed-insurance-entities",
+   "date": null,
+   "summary": "List of Registered Insurance Entities List of Life Insurers List of General Insurers List of Health Insurers List of Reinsurers List of Reinsurer branches List of Corporate Agents List Of Corporate Agents List of Telemarketer List of Brokers List of IMFs List of Surveyors Corporate Surveyors Director Partner Surveyors Individual Surveyors List of Insurance Repository List of TPAs List of Web Aggregators",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "2f5568f4ae6f",
+   "source": "irdai",
+   "title": "List of Surveyors Corporate Surveyors Director Partner Surveyors Individual Surveyors",
+   "url": "https://irdai.gov.in/list-of-surveyors",
+   "date": null,
+   "summary": "List of Surveyors Corporate Surveyors Director Partner Surveyors Individual Surveyors",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e29e569d2b69",
+   "source": "irdai",
+   "title": "Director Partner Surveyors",
+   "url": "https://irdai.gov.in/director-partner-surveyors1",
+   "date": null,
+   "summary": "Director Partner Surveyors",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "014e29c4e925",
+   "source": "irdai",
+   "title": "Individual Surveyors",
+   "url": "https://irdai.gov.in/individual-surveyors",
+   "date": null,
+   "summary": "Individual Surveyors",
+   "stage": "report",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 41.2,
+   "components": {
+    "stage": 0.4,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 90,
+    "expected_date": "2027-03-02",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for report stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
   },
   {
    "id": "1cbe12e498d8",
@@ -20166,6 +22321,3926 @@
     ]
    },
    "source_name": "CERC"
+  },
+  {
+   "id": "8bf082ca3ae5",
+   "source": "irdai",
+   "title": "Duties and Responsibilities",
+   "url": "https://irdai.gov.in/duties-and-responsibilities",
+   "date": null,
+   "summary": "Duties and Responsibilities",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "05ad3a4901a5",
+   "source": "irdai",
+   "title": "Chairman and Members of Authority",
+   "url": "https://irdai.gov.in/chairman-and-members-of-authority",
+   "date": null,
+   "summary": "Chairman and Members of Authority",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "caa18a2c7cf7",
+   "source": "irdai",
+   "title": "Profile of Top Management",
+   "url": "https://irdai.gov.in/profile-of-top-management",
+   "date": null,
+   "summary": "Profile of Top Management",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "af7785497db7",
+   "source": "irdai",
+   "title": "IAC Consolidated Meeting Regulations",
+   "url": "https://irdai.gov.in/iac_consolidated_meeting_regulations",
+   "date": null,
+   "summary": "IAC Consolidated Meeting Regulations",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "fb488e7f6c43",
+   "source": "irdai",
+   "title": "Directory of employees",
+   "url": "https://irdai.gov.in/directory-of-employees",
+   "date": null,
+   "summary": "Directory of employees",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "cb53c6a0f6a3",
+   "source": "irdai",
+   "title": "Address for communication",
+   "url": "https://irdai.gov.in/address-for-communication",
+   "date": null,
+   "summary": "Address for communication",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "df4f786e732d",
+   "source": "irdai",
+   "title": "Organisational Matters",
+   "url": "https://irdai.gov.in/organisational-matters1",
+   "date": null,
+   "summary": "Organisational Matters Accounts and Audit functions Account statement rules Annual Accounts Tenders",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "b1963edfa517",
+   "source": "irdai",
+   "title": "Accounts and Audit functions",
+   "url": "https://irdai.gov.in/accounts-and-audit-functions",
+   "date": null,
+   "summary": "Accounts and Audit functions",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "419c0705b2df",
+   "source": "irdai",
+   "title": "Account statement rules",
+   "url": "https://irdai.gov.in/account-statement-rules",
+   "date": null,
+   "summary": "Account statement rules",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "2c5c5afd93ea",
+   "source": "irdai",
+   "title": "Finance and Accounts",
+   "url": "https://irdai.gov.in/about-finance-and-accounts",
+   "date": null,
+   "summary": "Finance and Accounts",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "a6704fd61970",
+   "source": "irdai",
+   "title": "Insurance Marketing Firm",
+   "url": "https://irdai.gov.in/about-insurance-marketing-firm",
+   "date": null,
+   "summary": "Insurance Marketing Firm",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "2c2db1b0c1e9",
+   "source": "irdai",
+   "title": "Policyholders Protection and Grievance Redressal",
+   "url": "https://irdai.gov.in/about-consumer-affairs",
+   "date": null,
+   "summary": "Policyholders Protection and Grievance Redressal",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e8df9157576b",
+   "source": "irdai",
+   "title": "Former Chairmen/Members",
+   "url": "https://irdai.gov.in/former-chairmen/members",
+   "date": null,
+   "summary": "Former Chairmen/Members",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e26b8156d6a2",
+   "source": "irdai",
+   "title": "RTI Programmes to advance understanding of RTI Information Under Section 4(1)(b) of RTI Act' 2005 Information Under Section 4(1)(d) of RTI Act' 2005 RTI Act Orders CIC Orders Rules Tenders FAQs",
+   "url": "https://irdai.gov.in/rti",
+   "date": null,
+   "summary": "RTI Programmes to advance understanding of RTI Information Under Section 4(1)(b) of RTI Act' 2005 Information Under Section 4(1)(d) of RTI Act' 2005 RTI Act Orders CIC Orders Rules Tenders FAQs",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "2acc5c2144f6",
+   "source": "irdai",
+   "title": "Programmes to advance understanding of RTI",
+   "url": "https://irdai.gov.in/programmes-to-advance-understanding-of-rti",
+   "date": null,
+   "summary": "Programmes to advance understanding of RTI",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "fde30dc3b0fa",
+   "source": "irdai",
+   "title": "Information Under Section 4(1)(b) of RTI Act' 2005",
+   "url": "https://irdai.gov.in/information-under-section-4-1-b-of-rti-act-2005",
+   "date": null,
+   "summary": "Information Under Section 4(1)(b) of RTI Act' 2005",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "3031e077839c",
+   "source": "irdai",
+   "title": "Information Under Section 4(1)(d) of RTI Act' 2005",
+   "url": "https://irdai.gov.in/information-under-section-4-1-d-of-rti-act-2005",
+   "date": null,
+   "summary": "Information Under Section 4(1)(d) of RTI Act' 2005",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "16afe0551253",
+   "source": "irdai",
+   "title": "Antimoney laundering and CFT",
+   "url": "https://irdai.gov.in/antimoney-laundering",
+   "date": null,
+   "summary": "Antimoney laundering and CFT",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "8818e7f67483",
+   "source": "irdai",
+   "title": "Regulatory Actions Warnings and Penalties",
+   "url": "https://irdai.gov.in/enforcement",
+   "date": null,
+   "summary": "Regulatory Actions Warnings and Penalties",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "2ec48d3dadca",
+   "source": "irdai",
+   "title": "Warnings and Penalties",
+   "url": "https://irdai.gov.in/warnings-and-penalties",
+   "date": null,
+   "summary": "Warnings and Penalties",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "7cd0ed154b34",
+   "source": "irdai",
+   "title": "Evolution of Insurance",
+   "url": "https://irdai.gov.in/evolution-of-insurance",
+   "date": null,
+   "summary": "Evolution of Insurance",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "b1d5ef5e7fed",
+   "source": "irdai",
+   "title": "List of Life Insurers",
+   "url": "https://irdai.gov.in/list-of-life-insurers1",
+   "date": null,
+   "summary": "List of Life Insurers",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "9cc403bf4c41",
+   "source": "irdai",
+   "title": "List of General Insurers",
+   "url": "https://irdai.gov.in/list-of-general-insurers",
+   "date": null,
+   "summary": "List of General Insurers",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "59e31ec91964",
+   "source": "irdai",
+   "title": "List of Health Insurers",
+   "url": "https://irdai.gov.in/list-of-health-insurers",
+   "date": null,
+   "summary": "List of Health Insurers",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "b6c7d1e87436",
+   "source": "irdai",
+   "title": "List of Reinsurer branches",
+   "url": "https://irdai.gov.in/list-of-reinsurer-branches",
+   "date": null,
+   "summary": "List of Reinsurer branches",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "97ce2ba641f1",
+   "source": "irdai",
+   "title": "List of Corporate Agents",
+   "url": "https://irdai.gov.in/list-of-corporate-agents1",
+   "date": null,
+   "summary": "List of Corporate Agents List Of Corporate Agents List of Telemarketer",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "4a4f2f43edaf",
+   "source": "irdai",
+   "title": "List of Telemarketer",
+   "url": "https://irdai.gov.in/list-of-telemarketer1",
+   "date": null,
+   "summary": "List of Telemarketer",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "5b1e3579f70b",
+   "source": "irdai",
+   "title": "List of Insurance Repository",
+   "url": "https://irdai.gov.in/list-of-insurance-repository",
+   "date": null,
+   "summary": "List of Insurance Repository",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "942783101c56",
+   "source": "irdai",
+   "title": "List of Web Aggregators",
+   "url": "https://irdai.gov.in/list-of-web-aggregators",
+   "date": null,
+   "summary": "List of Web Aggregators",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e42d5bc6f5ec",
+   "source": "irdai",
+   "title": "Grievance Redressal Consumer Affairs Booklet Grievance Redressal Mechanism Functions List of GROs Ombudsman Forms FAQs",
+   "url": "https://irdai.gov.in/grievance-redressal",
+   "date": null,
+   "summary": "Grievance Redressal Consumer Affairs Booklet Grievance Redressal Mechanism Functions List of GROs Ombudsman Forms FAQs",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "93603241c272",
+   "source": "irdai",
+   "title": "Consumer Affairs Booklet",
+   "url": "https://irdai.gov.in/consumer-affairs-booklet1",
+   "date": null,
+   "summary": "Consumer Affairs Booklet",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "6b64e9c5b4c6",
+   "source": "irdai",
+   "title": "Grievance Redressal Mechanism",
+   "url": "https://irdai.gov.in/grievance-redressal-mechanism1",
+   "date": null,
+   "summary": "Grievance Redressal Mechanism Functions",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "7e2d6c12110c",
+   "source": "irdai",
+   "title": "Insurance Products Life Insurance Products Terms and Conditions List of Life Products Non-Life Insurance Products Health Insurance Products Standard Products Standard Products Life Standard Products General Insurance Standard Products Health Insurance",
+   "url": "https://irdai.gov.in/products-offered",
+   "date": null,
+   "summary": "Insurance Products Life Insurance Products Terms and Conditions List of Life Products Non-Life Insurance Products Health Insurance Products Standard Products Standard Products Life Standard Products General Insurance Standard Products Health Insurance",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "8cace558a09a",
+   "source": "irdai",
+   "title": "Life Insurance Products Terms and Conditions",
+   "url": "https://irdai.gov.in/life-insurance-products",
+   "date": null,
+   "summary": "Life Insurance Products Terms and Conditions",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "21adaef397df",
+   "source": "irdai",
+   "title": "List of Life Products",
+   "url": "https://irdai.gov.in/list-of-life-products",
+   "date": null,
+   "summary": "List of Life Products",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "f0f091aaa6b1",
+   "source": "irdai",
+   "title": "Non-Life Insurance Products",
+   "url": "https://irdai.gov.in/non-life-insurance-products",
+   "date": null,
+   "summary": "Non-Life Insurance Products",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "c5bee029c4d0",
+   "source": "irdai",
+   "title": "Health Insurance Products",
+   "url": "https://irdai.gov.in/health-insurance-products",
+   "date": null,
+   "summary": "Health Insurance Products",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "a38d98da5102",
+   "source": "irdai",
+   "title": "Standard Products Standard Products Life Standard Products General Insurance Standard Products Health Insurance",
+   "url": "https://irdai.gov.in/standard-products",
+   "date": null,
+   "summary": "Standard Products Standard Products Life Standard Products General Insurance Standard Products Health Insurance",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "c3041e09a9ee",
+   "source": "irdai",
+   "title": "Standard Products Life",
+   "url": "https://irdai.gov.in/standard-products-life",
+   "date": null,
+   "summary": "Standard Products Life",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
+  },
+  {
+   "id": "e8c535b5fd87",
+   "source": "irdai",
+   "title": "Standard Products General Insurance",
+   "url": "https://irdai.gov.in/standard-products-general-insurance",
+   "date": null,
+   "summary": "Standard Products General Insurance",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "insurance"
+   ],
+   "impact_terms": [],
+   "score": 38.2,
+   "components": {
+    "stage": 0.3,
+    "source": 0.8,
+    "exposure": 0.245,
+    "impact": 0.1,
+    "recency": 0.63
+   },
+   "age_days": 30,
+   "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
+   "horizon": {
+    "days": 30,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "insurance",
+      "name": "Insurance",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "LICI",
+      "name": "Life Insurance Corporation",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "SBILIFE",
+      "name": "SBI Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCLIFE",
+      "name": "HDFC Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIPRULI",
+      "name": "ICICI Prudential Life",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ICICIGI",
+      "name": "ICICI Lombard",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MFSL",
+      "name": "Max Financial Services",
+      "sector": "insurance",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "source_name": "IRDAI"
   },
   {
    "id": "303d50bc2812",
