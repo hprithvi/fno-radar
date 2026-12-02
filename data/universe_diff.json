@@ -1,0 +1,33 @@
+{
+ "as_of": "2026-12-02",
+ "missing_from_config": [
+  "ACUTAAS",
+  "APARINDS",
+  "COROMANDEL",
+  "CUB",
+  "DATAPATTNS",
+  "FORCEMOT",
+  "GODFRYPHLP",
+  "GVT&D",
+  "ICICILIFE",
+  "KARURVYSYA",
+  "LTM",
+  "NAVINFLUOR",
+  "NIFTYFPI",
+  "POWERINDIA",
+  "RADICO",
+  "SYRMA"
+ ],
+ "not_on_nse": [
+  "BAJAJHLDNG",
+  "CASTROLIND",
+  "DALBHARAT",
+  "EXIDEIND",
+  "GLAND",
+  "ICICIPRULI",
+  "IEX",
+  "IREDA",
+  "LTIM",
+  "NUVAMA"
+ ]
+}
