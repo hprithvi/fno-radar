@@ -1,10 +1,94 @@
 {
- "run_at": "2026-12-02T23:02:43",
+ "run_at": "2026-12-04T13:58:51",
  "results": [
+  {
+   "dataset": "Implied volatility",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_iv[RELIANCE]",
+   "message": null
+  },
   {
    "dataset": "MWPL utilisation",
    "ok": true,
    "test": "tests/live/test_live.py::test_mwpl",
+   "message": null
+  },
+  {
+   "dataset": "News",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_google_news",
+   "message": null
+  },
+  {
+   "dataset": "News (article text)",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_article_text",
+   "message": null
+  },
+  {
+   "dataset": "Open interest (NSE)",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_nse_bhavcopy",
+   "message": null
+  },
+  {
+   "dataset": "Option prices",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_option_chain[RELIANCE]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: CERC",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[cerc]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: DGTR",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[dgtr]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: IRDAI",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[irdai]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: NSE",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[nse]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: PIB (Government of India)",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[pib]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: RBI",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[rbi]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: SEBI",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[sebi]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: TRAI",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[trai]",
+   "message": null
+  },
+  {
+   "dataset": "Regulatory events: USFDA (openFDA)",
+   "ok": true,
+   "test": "tests/live/test_live.py::test_source[openfda]",
    "message": null
   }
  ]
