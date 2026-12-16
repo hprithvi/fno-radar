@@ -1,17 +1,17 @@
 {
- "run_at": "2026-12-15T16:41:39",
+ "run_at": "2026-12-16T12:24:13",
  "results": [
   {
    "dataset": "Implied volatility",
-   "ok": false,
-   "test": "tests/live/test_live.py::test_iv[NIFTY]",
-   "message": "Failed: No NSE F&O bhavcopy downloadable in the last 6 weekdays. 2026-12-15: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.c | 2026-12-14: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia."
+   "ok": true,
+   "test": "tests/live/test_live.py::test_iv[RELIANCE]",
+   "message": null
   },
   {
    "dataset": "MWPL utilisation",
-   "ok": false,
+   "ok": true,
    "test": "tests/live/test_live.py::test_mwpl",
-   "message": "Failed: No NSE MWPL (combineoi) file in the last 6 weekdays. 2026-12-15: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_15122026.zip | 2026-12-14: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/archives"
+   "message": null
   },
   {
    "dataset": "News",
@@ -27,15 +27,15 @@
   },
   {
    "dataset": "Open interest (NSE)",
-   "ok": false,
+   "ok": true,
    "test": "tests/live/test_live.py::test_nse_bhavcopy",
-   "message": "Failed: No NSE F&O bhavcopy downloadable in the last 6 weekdays. 2026-12-15: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.c | 2026-12-14: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia."
+   "message": null
   },
   {
    "dataset": "Option prices",
-   "ok": false,
-   "test": "tests/live/test_live.py::test_option_chain[NIFTY]",
-   "message": "Failed: No NSE F&O bhavcopy downloadable in the last 6 weekdays. 2026-12-15: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.c | 2026-12-14: HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia."
+   "ok": true,
+   "test": "tests/live/test_live.py::test_option_chain[RELIANCE]",
+   "message": null
   },
   {
    "dataset": "Regulatory events: CERC",
@@ -57,9 +57,9 @@
   },
   {
    "dataset": "Regulatory events: NSE",
-   "ok": false,
+   "ok": true,
    "test": "tests/live/test_live.py::test_source[nse]",
-   "message": "requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+   "message": null
   },
   {
    "dataset": "Regulatory events: PIB (Government of India)",
