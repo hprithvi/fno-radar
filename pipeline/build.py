@@ -5,7 +5,7 @@ import json
 import re
 from datetime import date, datetime
 
-from . import classify, config, direction, score
+from . import ban, classify, config, direction, score
 
 def dedupe(raw_items: list[dict]) -> list[dict]:
     """Drops repeats of the same document. Many regulator links are generic landing pages,
@@ -50,6 +50,7 @@ def process(raw_items: list[dict], sources_cfg: dict, today: date) -> tuple[list
         item.update(score.score(item, src_cfg, today))
         item["horizon"] = score.horizon(item, today)
         item["impact"] = direction.assess(item)
+        item["fo_ban"] = ban.is_fo_ban(item)
         item["source_name"] = raw.get("source_label") or src_cfg.get("name", raw["source"])
         item["impact_terms"] = [t for t, _ in item["impact_terms"]]
         for k in ("stage_hint", "sectors_hint", "impact_boost", "impact_override", "source_label", "lag_as", "lag_days"):
