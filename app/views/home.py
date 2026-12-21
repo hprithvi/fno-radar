@@ -1,6 +1,7 @@
 import streamlit as st
 
 from app import data, ui
+from pipeline.ban import is_fo_ban
 
 ui.css()
 p, status = data.payload(), data.status()
@@ -8,7 +9,11 @@ st.title("F&O Regulatory Radar")
 st.markdown(f'<div class="status-line">{ui.status_line(status, p)}</div>', unsafe_allow_html=True)
 st.write("")
 
-items = data.all_items()
+# F&O ban events (NSE ban list, ban-period news, MWPL notices) get their own section below and never
+# enter the scored list, whatever the filters.
+_all = data.all_items()
+items = [i for i in _all if not is_fo_ban(i)]
+ban_items = [i for i in _all if is_fo_ban(i)]
 secs = data.sector_names()
 qp = st.query_params
 
@@ -64,9 +69,11 @@ else:
     st.markdown('<table class="rt"><thead><tr><th class="num">Score</th><th>Event</th><th>Date</th><th>Horizon</th>'
                 f'<th>Direction</th></tr></thead><tbody>{"".join(body)}</tbody></table>', unsafe_allow_html=True)
 
-# ---------- F&O ban watch ----------
+# ---------- F&O ban (separate from the scored list; the filters above don't apply) ----------
 wl = data.mwpl()
-st.markdown('<h3 class="sec">F&O ban watch</h3>', unsafe_allow_html=True)
+st.markdown('<h3 class="sec">F&O ban</h3>', unsafe_allow_html=True)
+st.markdown('<div class="muted">Kept apart from the events above. The score, horizon, sector and direction '
+            'filters don\'t apply here.</div>', unsafe_allow_html=True)
 if not wl.get("date"):
     st.markdown('<div class="muted">MWPL data not available yet.</div>', unsafe_allow_html=True)
 else:
@@ -108,3 +115,21 @@ else:
                     '<th class="num">Above 80% exit</th><th class="num">Price, 1 day</th><th>OI buildup</th></tr></thead>'
                     f'<tbody>{body}</tbody></table>', unsafe_allow_html=True)
         st.caption("From NSE's end-of-day MWPL file, so new entrants show a day before NSE's ban list for that date.")
+
+st.markdown("**Ban notices and news**")
+if not ban_items:
+    st.markdown('<div class="muted">No ban-related notices or news in this run.</div>', unsafe_allow_html=True)
+else:
+    ban_items.sort(key=lambda i: (i.get("date") or "", i["score"]), reverse=True)
+    body = []
+    for i in ban_items:
+        tick = ", ".join(i.get("tickers", [])) or "—"
+        body.append(
+            f'<tr><td class="nw">{ui.nice_date(i.get("date"))}</td>'
+            f'<td>{ui.link(ui.href("event", id=i["id"]), i["title"])}'
+            f'<div class="muted">{ui.esc(i.get("source_name", ""))}</div></td>'
+            f'<td>{ui.esc(tick)}</td>'
+            f'<td>{ui.direction(i.get("impact", {}).get("overall", {}).get("direction"))}</td></tr>')
+    st.markdown('<table class="rt"><thead><tr><th>Date</th><th>Event</th><th>Stocks</th><th>Direction</th></tr></thead>'
+                f'<tbody>{"".join(body)}</tbody></table>', unsafe_allow_html=True)
+    st.caption("Newest first. NSE's ban list for the date, plus any regulator notice or news about bans or MWPL.")
