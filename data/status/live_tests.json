@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T00:09:09",
+ "run_at": "2026-12-22T03:28:40",
  "results": [
   {
    "dataset": "Implied volatility",
@@ -51,9 +51,9 @@
   },
   {
    "dataset": "Regulatory events: IRDAI",
-   "ok": true,
+   "ok": false,
    "test": "tests/live/test_live.py::test_source[irdai]",
-   "message": null
+   "message": "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='irdai.gov.in', port=443): Max retries exceeded with url: /exposure-drafts (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='irdai.gov.in', port=443): Read timed out. (read timeout=25)\"))"
   },
   {
    "dataset": "Regulatory events: NSE",
