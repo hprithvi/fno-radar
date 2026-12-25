@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T01:17:22",
+ "run_at": "2026-12-26T01:04:51",
  "results": [
   {
    "dataset": "Implied volatility",
@@ -51,9 +51,9 @@
   },
   {
    "dataset": "Regulatory events: IRDAI",
-   "ok": true,
+   "ok": false,
    "test": "tests/live/test_live.py::test_source[irdai]",
-   "message": null
+   "message": "requests.exceptions.RetryError: HTTPSConnectionPool(host='irdai.gov.in', port=443): Max retries exceeded with url: /exposure-drafts (Caused by ResponseError('too many 504 error responses'))"
   },
   {
    "dataset": "Regulatory events: NSE",
@@ -63,9 +63,9 @@
   },
   {
    "dataset": "Regulatory events: PIB (Government of India)",
-   "ok": true,
+   "ok": false,
    "test": "tests/live/test_live.py::test_source[pib]",
-   "message": null
+   "message": "xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 8, column 766"
   },
   {
    "dataset": "Regulatory events: RBI",
