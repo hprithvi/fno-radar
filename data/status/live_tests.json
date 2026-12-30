@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-30T02:34:22",
+ "run_at": "2026-12-31T04:57:01",
  "results": [
   {
    "dataset": "Implied volatility",
-   "ok": false,
-   "test": "tests/live/test_live.py::test_iv[NIFTY]",
-   "message": "AssertionError: NIFTY current ATM C IV = None"
+   "ok": true,
+   "test": "tests/live/test_live.py::test_iv[RELIANCE]",
+   "message": null
   },
   {
    "dataset": "MWPL utilisation",
