@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T04:57:01",
+ "run_at": "2027-01-01T02:18:01",
  "results": [
   {
    "dataset": "Implied volatility",
@@ -69,9 +69,9 @@
   },
   {
    "dataset": "Regulatory events: RBI",
-   "ok": true,
+   "ok": false,
    "test": "tests/live/test_live.py::test_source[rbi]",
-   "message": null
+   "message": "requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.rbi.org.in/pressreleases_rss.xml"
   },
   {
    "dataset": "Regulatory events: SEBI",
