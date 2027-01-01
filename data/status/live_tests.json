@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T02:18:01",
+ "run_at": "2027-01-02T02:39:55",
  "results": [
   {
    "dataset": "Implied volatility",
@@ -71,7 +71,7 @@
    "dataset": "Regulatory events: RBI",
    "ok": false,
    "test": "tests/live/test_live.py::test_source[rbi]",
-   "message": "requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.rbi.org.in/pressreleases_rss.xml"
+   "message": "xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 54"
   },
   {
    "dataset": "Regulatory events: SEBI",

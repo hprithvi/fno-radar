@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T02:18:21",
- "as_of": "2027-01-01",
+ "generated_at": "2027-01-02T02:40:15",
+ "as_of": "2027-01-02",
  "mode": "live",
  "buckets": [
   "Within 1 month",
@@ -22,7 +22,7 @@
    "name": "SEBI",
    "ok": true,
    "count": 30,
-   "seconds": 1.9,
+   "seconds": 0.9,
    "error": null
   },
   {
@@ -30,15 +30,15 @@
    "name": "RBI",
    "ok": false,
    "count": 0,
-   "seconds": 1.0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.rbi.org.in/pressreleases_rss.xml"
+   "seconds": 1.8,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 54"
   },
   {
    "id": "pib",
    "name": "PIB (Government of India)",
    "ok": true,
    "count": 20,
-   "seconds": 1.2,
+   "seconds": 1.4,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "name": "CERC",
    "ok": true,
    "count": 60,
-   "seconds": 1.4,
+   "seconds": 1.3,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "name": "TRAI",
    "ok": true,
    "count": 60,
-   "seconds": 2.4,
+   "seconds": 2.2,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "name": "DGTR",
    "ok": true,
    "count": 14,
-   "seconds": 7.4,
+   "seconds": 7.7,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "name": "NSE",
    "ok": true,
    "count": 1,
-   "seconds": 0.8,
+   "seconds": 0.5,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "name": "USFDA (openFDA)",
    "ok": true,
    "count": 21,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "error": null
   },
   {
@@ -990,13 +990,11 @@
    "item_ids": [
     "58d5956e2156",
     "39cfff444614",
-    "af3460d1d038",
     "31f82fb6e1c7"
    ],
    "top_ids": [
     "58d5956e2156",
     "39cfff444614",
-    "af3460d1d038",
     "31f82fb6e1c7"
    ]
   },
@@ -1136,6 +1134,7 @@
    ],
    "item_ids": [
     "abf84ab28908",
+    "a67a126f3e07",
     "cff4d47c7714",
     "dc1e502257cf",
     "eb00ed7eff5f",
@@ -1143,15 +1142,15 @@
     "f9ed84e6982c",
     "b2b69c0eb04c",
     "f7e7660194a3",
-    "894294ffd393",
-    "a0f97008ec0f",
-    "5337fb9ef341",
+    "e686a0c0ed92",
     "e233823455ad",
     "db5f61f58f12",
-    "af3460d1d038",
     "4be0d399afde",
     "1158cde33b2e",
     "3f72646e6be5",
+    "3cce5605c2ba",
+    "725534ac3b9e",
+    "9174de31af8d",
     "7548501c3836",
     "032d0eb0b543",
     "419f9cfac009",
@@ -1165,18 +1164,17 @@
     "300bbda8b902",
     "185a069555f7",
     "be7331d4d8bb",
+    "4f856b18c09f",
+    "77a15537df22",
     "51b11e023de1",
-    "d428a73362be",
-    "0e5e4ad1f91b",
-    "07087965e6ce",
     "9ff59ccb609b"
    ],
    "top_ids": [
     "abf84ab28908",
+    "a67a126f3e07",
     "cff4d47c7714",
     "dc1e502257cf",
-    "eb00ed7eff5f",
-    "7dbafc5d7bb7"
+    "eb00ed7eff5f"
    ]
   },
   {
@@ -1477,6 +1475,7 @@
     "ca10ea26a3c5",
     "e6bbfd6e4149",
     "a1da537caf0f",
+    "e6ded1407ec7",
     "ff60ab9f97d8",
     "5817b445cdcb"
    ],
@@ -1654,7 +1653,6 @@
     "bf2cc37a6202",
     "edda2521728c",
     "2371c2d0e8c3",
-    "c67d38d8eff8",
     "96eb1048e6a5"
    ],
    "top_ids": [
@@ -1695,7 +1693,7 @@
    "source": "nse",
    "title": "SAIL in F&O ban period (open interest above 95% of market-wide position limit)",
    "url": "https://www.nseindia.com/reports/fo-ban-list",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "summary": "No fresh positions allowed until open interest falls below 80% of MWPL.",
    "tickers": [
     "SAIL"
@@ -1721,7 +1719,7 @@
    "rationale": "Final stage from NSE; strongest drivers: stage and source; impact terms: ban, limit; names SAIL",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -1878,18 +1876,18 @@
    "impact_terms": [
     "repo"
    ],
-   "score": 72.7,
+   "score": 72.6,
    "components": {
     "stage": 1.0,
     "source": 0.7,
     "exposure": 1.0,
     "impact": 0.3,
-    "recency": 0.266
+    "recency": 0.262
    },
-   "age_days": 86,
+   "age_days": 87,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and exposure; impact terms: repo; names GOLD",
    "horizon": {
-    "days": -86,
+    "days": -87,
     "expected_date": "2026-10-07",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -2383,18 +2381,18 @@
     "anti-dumping",
     "duty"
    ],
-   "score": 71.9,
+   "score": 71.8,
    "components": {
     "stage": 1.0,
     "source": 0.7,
     "exposure": 0.45,
     "impact": 0.7,
-    "recency": 0.492
+    "recency": 0.485
    },
-   "age_days": 46,
+   "age_days": 47,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; impact terms: anti-dumping, duty; names JSWSTEEL, TATASTEEL",
    "horizon": {
-    "days": -46,
+    "days": -47,
     "expected_date": "2026-11-16",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -2464,12 +2462,12 @@
     "source": 0.7,
     "exposure": 0.45,
     "impact": 0.8,
-    "recency": 0.004
+    "recency": 0.003
    },
-   "age_days": 367,
+   "age_days": 368,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and impact; impact terms: safeguard, duty; names JINDALSTEL, JSWSTEEL, SAIL, TATASTEEL",
    "horizon": {
-    "days": 110,
+    "days": 109,
     "expected_date": "2027-04-21",
     "bucket": "3-6 months",
     "overdue": false,
@@ -2550,12 +2548,12 @@
     "source": 0.7,
     "exposure": 0.315,
     "impact": 0.7,
-    "recency": 0.373
+    "recency": 0.367
    },
-   "age_days": 64,
+   "age_days": 65,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; impact terms: anti-dumping, duty; sector-level (no ticker named)",
    "horizon": {
-    "days": 26,
+    "days": 25,
     "expected_date": "2027-01-27",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -2689,12 +2687,12 @@
     "source": 0.7,
     "exposure": 0.8,
     "impact": 0.6,
-    "recency": 0.137
+    "recency": 0.135
    },
-   "age_days": 129,
+   "age_days": 130,
    "rationale": "Draft stage from Manual entries; strongest drivers: stage and exposure; impact terms: cap, margin; names INFY, TCS, TECHM, WIPRO",
    "horizon": {
-    "days": 51,
+    "days": 50,
     "expected_date": "2027-02-21",
     "bucket": "1-3 months",
     "overdue": false,
@@ -2754,12 +2752,12 @@
    "source_name": "Outlook Business"
   },
   {
-   "id": "cff4d47c7714",
+   "id": "a67a126f3e07",
    "source": "sebi",
-   "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
-   "date": "2026-12-31",
-   "summary": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+   "title": "Removal of Additional Disclosure Framework",
+   "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+   "date": "2027-01-01",
+   "summary": "Removal of Additional Disclosure Framework",
    "stage": "final",
    "tickers": [],
    "sectors": [
@@ -2778,6 +2776,153 @@
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": -1,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": true,
+    "basis": "typical lag for final stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "cff4d47c7714",
+   "source": "sebi",
+   "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+   "date": "2026-12-31",
+   "summary": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+   "stage": "final",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 63.9,
+   "components": {
+    "stage": 1.0,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.97
+   },
+   "age_days": 2,
+   "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -2913,18 +3058,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
+   "score": 63.9,
    "components": {
     "stage": 1.0,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -1,
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -3060,18 +3205,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
+   "score": 63.9,
    "components": {
     "stage": 1.0,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -1,
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -3207,18 +3352,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
+   "score": 63.9,
    "components": {
     "stage": 1.0,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -1,
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -3354,18 +3499,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
+   "score": 63.9,
    "components": {
     "stage": 1.0,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -1,
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -3501,18 +3646,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
+   "score": 63.9,
    "components": {
     "stage": 1.0,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -1,
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -3648,153 +3793,6 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 64.0,
-   "components": {
-    "stage": 1.0,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.985
-   },
-   "age_days": 1,
-   "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
-   "horizon": {
-    "days": -1,
-    "expected_date": "2026-12-31",
-    "bucket": "Within 1 month",
-    "overdue": true,
-    "basis": "typical lag for final stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "894294ffd393",
-   "source": "sebi",
-   "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
-   "date": "2026-12-30",
-   "summary": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-   "stage": "final",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
    "score": 63.9,
    "components": {
     "stage": 1.0,
@@ -3807,301 +3805,7 @@
    "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": -2,
-    "expected_date": "2026-12-30",
-    "bucket": "Within 1 month",
-    "overdue": true,
-    "basis": "typical lag for final stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "a0f97008ec0f",
-   "source": "sebi",
-   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
-   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
-   "date": "2026-12-29",
-   "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
-   "stage": "final",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 63.7,
-   "components": {
-    "stage": 1.0,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.955
-   },
-   "age_days": 3,
-   "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
-   "horizon": {
-    "days": -3,
-    "expected_date": "2026-12-29",
-    "bucket": "Within 1 month",
-    "overdue": true,
-    "basis": "typical lag for final stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "5337fb9ef341",
-   "source": "sebi",
-   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
-   "date": "2026-12-29",
-   "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-   "stage": "final",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 63.7,
-   "components": {
-    "stage": 1.0,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.955
-   },
-   "age_days": 3,
-   "rationale": "Final stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
-   "horizon": {
-    "days": -3,
-    "expected_date": "2026-12-29",
+    "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
     "basis": "typical lag for final stage"
@@ -4242,18 +3946,18 @@
     "expense of management",
     "commission"
    ],
-   "score": 62.7,
+   "score": 62.6,
    "components": {
     "stage": 0.7,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.8,
-    "recency": 0.47
+    "recency": 0.463
    },
-   "age_days": 49,
+   "age_days": 50,
    "rationale": "Consultation stage from Manual entries; strongest drivers: stage and impact; impact terms: expense of management, commission; names POLICYBZR",
    "horizon": {
-    "days": -31,
+    "days": -32,
     "expected_date": "2026-12-01",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -4343,12 +4047,12 @@
    "source_name": "Outlook Money"
   },
   {
-   "id": "e233823455ad",
+   "id": "e686a0c0ed92",
    "source": "sebi",
-   "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
-   "date": "2026-12-31",
-   "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+   "title": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+   "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+   "date": "2027-01-01",
+   "summary": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
    "stage": "enforcement",
    "tickers": [],
    "sectors": [
@@ -4367,6 +4071,153 @@
    "rationale": "Enforcement stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": -1,
+    "expected_date": "2027-01-01",
+    "bucket": "Within 1 month",
+    "overdue": true,
+    "basis": "typical lag for enforcement stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "e233823455ad",
+   "source": "sebi",
+   "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+   "date": "2026-12-31",
+   "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+   "stage": "enforcement",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 62.4,
+   "components": {
+    "stage": 0.95,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.97
+   },
+   "age_days": 2,
+   "rationale": "Enforcement stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
+   "horizon": {
+    "days": -2,
     "expected_date": "2026-12-31",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -4514,12 +4365,12 @@
     "source": 0.7,
     "exposure": 0.7,
     "impact": 0.1,
-    "recency": 0.239
+    "recency": 0.235
    },
-   "age_days": 93,
+   "age_days": 94,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; names HYUNDAI, M&M, MARUTI, TMPV",
    "horizon": {
-    "days": 90,
+    "days": 89,
     "expected_date": "2027-04-01",
     "bucket": "1-3 months",
     "overdue": false,
@@ -4679,18 +4530,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 62.0,
+   "score": 61.9,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.35,
     "impact": 0.4,
-    "recency": 0.955
+    "recency": 0.94
    },
-   "age_days": 3,
+   "age_days": 4,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -4829,18 +4680,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 62.0,
+   "score": 61.9,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.35,
     "impact": 0.4,
-    "recency": 0.955
+    "recency": 0.94
    },
-   "age_days": 3,
+   "age_days": 4,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -5058,12 +4909,12 @@
    "source_name": "DGTR"
   },
   {
-   "id": "ff60ab9f97d8",
+   "id": "e6ded1407ec7",
    "source": "dgtr",
-   "title": "Anti-dumping investigation concerning imports of “Hot Rolled Flat Products of Alloy or Non-Alloy Steel” originating in or exported from China PR, Japan and Russia",
-   "url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-hot-rolled-flat-products-alloy-0",
-   "date": "2026-12-31",
-   "summary": "Anti-dumping investigation concerning imports of “Hot Rolled Flat Products of Alloy or Non-Alloy Steel” originating in or exported from China PR, Japan and Russia",
+   "title": "Anti-Dumping Investigation concerning imports of \"Cold rolled Flat Products of Stainless Steel 300 and 400 Series\" originating in or exported from China PR., Indonesia and Vietnam.",
+   "url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-cold-rolled-flat-products",
+   "date": "2027-01-01",
+   "summary": "Anti-Dumping Investigation concerning imports of \"Cold rolled Flat Products of Stainless Steel 300 and 400 Series\" originating in or exported from China PR., Indonesia and Vietnam.",
    "stage": "initiation",
    "tickers": [],
    "sectors": [
@@ -5084,6 +4935,139 @@
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
     "days": 122,
+    "expected_date": "2027-05-04",
+    "bucket": "3-6 months",
+    "overdue": false,
+    "basis": "typical lag for DGTR initiation"
+   },
+   "impact": {
+    "overall": {
+     "direction": "positive",
+     "reason": "Import duties protect domestic producers and support local prices.",
+     "confidence": "medium",
+     "rule": "trade_remedy"
+    },
+    "sectors": [
+     {
+      "id": "metals",
+      "name": "Metals & mining",
+      "direction": "positive",
+      "reason": "Domestic producers gain pricing power as cheaper imports become costlier."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "TATASTEEL",
+      "name": "Tata Steel",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "JSWSTEEL",
+      "name": "JSW Steel",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "JINDALSTEL",
+      "name": "Jindal Steel",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "SAIL",
+      "name": "Steel Authority of India",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "HINDALCO",
+      "name": "Hindalco",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "VEDL",
+      "name": "Vedanta",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "NATIONALUM",
+      "name": "National Aluminium",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "NMDC",
+      "name": "NMDC",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "HINDZINC",
+      "name": "Hindustan Zinc",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     },
+     {
+      "ticker": "COALINDIA",
+      "name": "Coal India",
+      "sector": "metals",
+      "basis": "sector-wide exposure",
+      "direction": "positive",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "DGTR"
+  },
+  {
+   "id": "ff60ab9f97d8",
+   "source": "dgtr",
+   "title": "Anti-dumping investigation concerning imports of “Hot Rolled Flat Products of Alloy or Non-Alloy Steel” originating in or exported from China PR, Japan and Russia",
+   "url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-hot-rolled-flat-products-alloy-0",
+   "date": "2026-12-31",
+   "summary": "Anti-dumping investigation concerning imports of “Hot Rolled Flat Products of Alloy or Non-Alloy Steel” originating in or exported from China PR, Japan and Russia",
+   "stage": "initiation",
+   "tickers": [],
+   "sectors": [
+    "metals"
+   ],
+   "impact_terms": [
+    "anti-dumping"
+   ],
+   "score": 61.5,
+   "components": {
+    "stage": 0.65,
+    "source": 0.9,
+    "exposure": 0.315,
+    "impact": 0.4,
+    "recency": 0.97
+   },
+   "age_days": 2,
+   "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
+   "horizon": {
+    "days": 121,
     "expected_date": "2027-05-03",
     "bucket": "3-6 months",
     "overdue": false,
@@ -5206,18 +5190,18 @@
    "impact_terms": [
     "acceptance of necessity"
    ],
-   "score": 61.5,
+   "score": 61.4,
    "components": {
     "stage": 0.85,
     "source": 0.7,
     "exposure": 0.42,
     "impact": 0.5,
-    "recency": 0.356
+    "recency": 0.351
    },
-   "age_days": 67,
+   "age_days": 68,
    "rationale": "Approval stage from Manual entries; strongest drivers: stage and source; impact terms: acceptance of necessity; sector-level (no ticker named)",
    "horizon": {
-    "days": 203,
+    "days": 202,
     "expected_date": "2027-07-23",
     "bucket": "6-12 months",
     "overdue": false,
@@ -5539,12 +5523,12 @@
     "source": 0.7,
     "exposure": 0.45,
     "impact": 0.7,
-    "recency": 0.463
+    "recency": 0.456
    },
-   "age_days": 50,
+   "age_days": 51,
    "rationale": "Initiation stage from Manual entries; strongest drivers: stage and source; impact terms: anti-dumping, duty; names HINDALCO, NATIONALUM",
    "horizon": {
-    "days": 73,
+    "days": 72,
     "expected_date": "2027-03-15",
     "bucket": "1-3 months",
     "overdue": false,
@@ -5610,12 +5594,12 @@
     "source": 0.7,
     "exposure": 0.5,
     "impact": 0.6,
-    "recency": 0.088
+    "recency": 0.086
    },
-   "age_days": 158,
+   "age_days": 159,
    "rationale": "Draft stage from Manual entries; strongest drivers: stage and source; impact terms: market coupling; names IEX",
    "horizon": {
-    "days": 22,
+    "days": 21,
     "expected_date": "2027-01-23",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -5669,12 +5653,12 @@
     "source": 0.7,
     "exposure": 0.7,
     "impact": 0.1,
-    "recency": 0.022
+    "recency": 0.021
    },
-   "age_days": 249,
+   "age_days": 250,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": 90,
+    "days": 89,
     "expected_date": "2027-04-01",
     "bucket": "1-3 months",
     "overdue": false,
@@ -5877,18 +5861,18 @@
    "impact_terms": [
     "ban"
    ],
-   "score": 60.0,
+   "score": 59.9,
    "components": {
     "stage": 1.0,
     "source": 0.7,
     "exposure": 0.28,
     "impact": 0.4,
-    "recency": 0.235
+    "recency": 0.231
    },
-   "age_days": 94,
+   "age_days": 95,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; impact terms: ban; sector-level (no ticker named)",
    "horizon": {
-    "days": -61,
+    "days": -62,
     "expected_date": "2026-11-01",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -6074,7 +6058,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6173,7 +6157,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6272,7 +6256,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6371,7 +6355,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6470,7 +6454,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6569,7 +6553,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6668,7 +6652,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6767,7 +6751,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6866,7 +6850,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -6965,7 +6949,7 @@
    "rationale": "Final stage from IRDAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 0,
-    "expected_date": "2027-01-01",
+    "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for final stage"
@@ -7054,18 +7038,18 @@
    "impact_terms": [
     "acceptance of necessity"
    ],
-   "score": 58.9,
+   "score": 58.8,
    "components": {
     "stage": 0.85,
     "source": 0.7,
     "exposure": 0.385,
     "impact": 0.5,
-    "recency": 0.167
+    "recency": 0.165
    },
-   "age_days": 116,
+   "age_days": 117,
    "rationale": "Approval stage from Manual entries; strongest drivers: stage and source; impact terms: acceptance of necessity; sector-level (no ticker named)",
    "horizon": {
-    "days": 154,
+    "days": 153,
     "expected_date": "2027-06-04",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7235,18 +7219,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.8,
+   "score": 58.7,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 122,
+    "days": 121,
     "expected_date": "2027-05-03",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7336,18 +7320,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.8,
+   "score": 58.7,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 122,
+    "days": 121,
     "expected_date": "2027-05-03",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7437,18 +7421,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.8,
+   "score": 58.7,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 122,
+    "days": 121,
     "expected_date": "2027-05-03",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7538,18 +7522,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.7,
+   "score": 58.5,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.97
+    "recency": 0.955
    },
-   "age_days": 2,
+   "age_days": 3,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 121,
+    "days": 120,
     "expected_date": "2027-05-02",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7639,18 +7623,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.5,
+   "score": 58.4,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.955
+    "recency": 0.94
    },
-   "age_days": 3,
+   "age_days": 4,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7740,18 +7724,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.4,
+   "score": 58.3,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.94
+    "recency": 0.926
    },
-   "age_days": 4,
+   "age_days": 5,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 119,
+    "days": 118,
     "expected_date": "2027-04-30",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7841,18 +7825,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.4,
+   "score": 58.3,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.94
+    "recency": 0.926
    },
-   "age_days": 4,
+   "age_days": 5,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 119,
+    "days": 118,
     "expected_date": "2027-04-30",
     "bucket": "3-6 months",
     "overdue": false,
@@ -7942,18 +7926,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.4,
+   "score": 58.3,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.94
+    "recency": 0.926
    },
-   "age_days": 4,
+   "age_days": 5,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 119,
+    "days": 118,
     "expected_date": "2027-04-30",
     "bucket": "3-6 months",
     "overdue": false,
@@ -8043,18 +8027,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 58.4,
+   "score": 58.3,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.94
+    "recency": 0.926
    },
-   "age_days": 4,
+   "age_days": 5,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 119,
+    "days": 118,
     "expected_date": "2027-04-30",
     "bucket": "3-6 months",
     "overdue": false,
@@ -8144,119 +8128,18 @@
    "impact_terms": [
     "anti-dumping"
    ],
-   "score": 57.8,
+   "score": 57.7,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.175,
     "impact": 0.4,
-    "recency": 0.884
+    "recency": 0.871
    },
-   "age_days": 8,
+   "age_days": 9,
    "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
    "horizon": {
-    "days": 115,
-    "expected_date": "2027-04-26",
-    "bucket": "3-6 months",
-    "overdue": false,
-    "basis": "typical lag for DGTR initiation"
-   },
-   "impact": {
-    "overall": {
-     "direction": "positive",
-     "reason": "Import duties protect domestic producers and support local prices.",
-     "confidence": "medium",
-     "rule": "trade_remedy"
-    },
-    "sectors": [
-     {
-      "id": "chem_transport",
-      "name": "Chemicals, agri & transport",
-      "direction": "positive",
-      "reason": "Domestic chemical makers gain pricing power against dumped imports."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "SRF",
-      "name": "SRF Ltd",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     },
-     {
-      "ticker": "PIIND",
-      "name": "PI Industries",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     },
-     {
-      "ticker": "UPL",
-      "name": "UPL",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     },
-     {
-      "ticker": "INDIGO",
-      "name": "InterGlobe Aviation",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     },
-     {
-      "ticker": "DELHIVERY",
-      "name": "Delhivery",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     },
-     {
-      "ticker": "CONCOR",
-      "name": "Container Corporation",
-      "sector": "chem_transport",
-      "basis": "sector-wide exposure",
-      "direction": "positive",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "DGTR"
-  },
-  {
-   "id": "c67d38d8eff8",
-   "source": "dgtr",
-   "title": "Anti-Dumping investigation concerning imports of Ceramic Tablewares and Kitchen wares, excluding knives and toilet items, originating in or exported from China PR",
-   "url": "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-ceramic-tablewares-and-kitchen",
-   "date": "2026-12-24",
-   "summary": "Anti-Dumping investigation concerning imports of Ceramic Tablewares and Kitchen wares, excluding knives and toilet items, originating in or exported from China PR",
-   "stage": "initiation",
-   "tickers": [],
-   "sectors": [
-    "chem_transport"
-   ],
-   "impact_terms": [
-    "anti-dumping"
-   ],
-   "score": 57.8,
-   "components": {
-    "stage": 0.65,
-    "source": 0.9,
-    "exposure": 0.175,
-    "impact": 0.4,
-    "recency": 0.884
-   },
-   "age_days": 8,
-   "rationale": "Initiation stage from DGTR; strongest drivers: stage and source; impact terms: anti-dumping; sector-level (no ticker named)",
-   "horizon": {
-    "days": 115,
+    "days": 114,
     "expected_date": "2027-04-26",
     "bucket": "3-6 months",
     "overdue": false,
@@ -8346,18 +8229,18 @@
    "impact_terms": [
     "recall"
    ],
-   "score": 57.6,
+   "score": 57.5,
    "components": {
     "stage": 0.95,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.409
+    "recency": 0.403
    },
-   "age_days": 58,
+   "age_days": 59,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -58,
+    "days": -59,
     "expected_date": "2026-11-04",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -8535,18 +8418,18 @@
    "impact_terms": [
     "recall"
    ],
-   "score": 57.2,
+   "score": 57.1,
    "components": {
     "stage": 0.95,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.367
+    "recency": 0.362
    },
-   "age_days": 65,
+   "age_days": 66,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -65,
+    "days": -66,
     "expected_date": "2026-10-28",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -8724,18 +8607,18 @@
    "impact_terms": [
     "recall"
    ],
-   "score": 57.2,
+   "score": 57.1,
    "components": {
     "stage": 0.95,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.367
+    "recency": 0.362
    },
-   "age_days": 65,
+   "age_days": 66,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -65,
+    "days": -66,
     "expected_date": "2026-10-28",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -8913,18 +8796,18 @@
    "impact_terms": [
     "recall"
    ],
-   "score": 56.2,
+   "score": 56.1,
    "components": {
     "stage": 0.95,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.266
+    "recency": 0.262
    },
-   "age_days": 86,
+   "age_days": 87,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -86,
+    "days": -87,
     "expected_date": "2026-10-07",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -9108,12 +8991,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.239
+    "recency": 0.235
    },
-   "age_days": 93,
+   "age_days": 94,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -93,
+    "days": -94,
     "expected_date": "2026-09-30",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -9297,12 +9180,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.2,
-    "recency": 0.214
+    "recency": 0.211
    },
-   "age_days": 100,
+   "age_days": 101,
    "rationale": "Enforcement stage from USFDA (openFDA); strongest drivers: stage and source; impact terms: recall; sector-level (no ticker named)",
    "horizon": {
-    "days": -100,
+    "days": -101,
     "expected_date": "2026-09-23",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -9480,18 +9363,18 @@
    "impact_terms": [
     "commission"
    ],
-   "score": 55.0,
+   "score": 54.9,
    "components": {
     "stage": 0.8,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.397
+    "recency": 0.391
    },
-   "age_days": 60,
+   "age_days": 61,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -9637,18 +9520,18 @@
    "impact_terms": [
     "commission"
    ],
-   "score": 55.0,
+   "score": 54.9,
    "components": {
     "stage": 0.8,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.397
+    "recency": 0.391
    },
-   "age_days": 60,
+   "age_days": 61,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -9794,18 +9677,18 @@
    "impact_terms": [
     "commission"
    ],
-   "score": 55.0,
+   "score": 54.9,
    "components": {
     "stage": 0.8,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.397
+    "recency": 0.391
    },
-   "age_days": 60,
+   "age_days": 61,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -9951,18 +9834,18 @@
    "impact_terms": [
     "commission"
    ],
-   "score": 55.0,
+   "score": 54.9,
    "components": {
     "stage": 0.8,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.397
+    "recency": 0.391
    },
-   "age_days": 60,
+   "age_days": 61,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -10108,18 +9991,18 @@
    "impact_terms": [
     "commission"
    ],
-   "score": 55.0,
+   "score": 54.9,
    "components": {
     "stage": 0.8,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.397
+    "recency": 0.391
    },
-   "age_days": 60,
+   "age_days": 61,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 120,
+    "days": 119,
     "expected_date": "2027-05-01",
     "bucket": "3-6 months",
     "overdue": false,
@@ -10272,12 +10155,12 @@
     "source": 0.7,
     "exposure": 0.4,
     "impact": 0.1,
-    "recency": 0.023
+    "recency": 0.022
    },
-   "age_days": 246,
+   "age_days": 247,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; names BHARTIARTL, IDEA",
    "horizon": {
-    "days": -246,
+    "days": -247,
     "expected_date": "2026-04-30",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -10343,18 +10226,18 @@
     "chem_transport"
    ],
    "impact_terms": [],
-   "score": 53.6,
+   "score": 53.5,
    "components": {
     "stage": 1.0,
     "source": 0.7,
     "exposure": 0.25,
     "impact": 0.1,
-    "recency": 0.258
+    "recency": 0.254
    },
-   "age_days": 88,
+   "age_days": 89,
    "rationale": "Final stage from Manual entries; strongest drivers: stage and source; names INDIGO",
    "horizon": {
-    "days": -87,
+    "days": -88,
     "expected_date": "2026-10-06",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -10402,18 +10285,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 53.5,
+   "score": 53.4,
    "components": {
     "stage": 0.65,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "Initiation stage from SEBI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": 119,
+    "days": 118,
     "expected_date": "2027-04-30",
     "bucket": "3-6 months",
     "overdue": false,
@@ -10561,7 +10444,7 @@
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 180,
-    "expected_date": "2027-06-30",
+    "expected_date": "2027-07-01",
     "bucket": "3-6 months",
     "overdue": false,
     "basis": "typical lag for CERC draft"
@@ -10716,7 +10599,7 @@
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
     "days": 180,
-    "expected_date": "2027-06-30",
+    "expected_date": "2027-07-01",
     "bucket": "3-6 months",
     "overdue": false,
     "basis": "typical lag for CERC draft"
@@ -10867,12 +10750,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11024,12 +10907,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11181,12 +11064,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11338,12 +11221,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11495,12 +11378,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11652,12 +11535,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11809,12 +11692,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -11966,12 +11849,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -12123,12 +12006,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -12280,12 +12163,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.189
+    "recency": 0.187
    },
-   "age_days": 108,
+   "age_days": 109,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": 72,
+    "days": 71,
     "expected_date": "2027-03-14",
     "bucket": "1-3 months",
     "overdue": false,
@@ -12417,320 +12300,6 @@
    "source_name": "CERC"
   },
   {
-   "id": "af3460d1d038",
-   "source": "sebi",
-   "title": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-post-office-accounts-with-ap-no-15943-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-o-_106591.html",
-   "date": "2026-12-29",
-   "summary": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
-   "stage": "news",
-   "tickers": [],
-   "sectors": [
-    "banks",
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 52.5,
-   "components": {
-    "stage": 0.3,
-    "source": 0.9,
-    "exposure": 0.7,
-    "impact": 0.1,
-    "recency": 0.955
-   },
-   "age_days": 3,
-   "rationale": "News stage from SEBI; strongest drivers: source and exposure; sector-level (no ticker named)",
-   "horizon": {
-    "days": 27,
-    "expected_date": "2027-01-28",
-    "bucket": "Within 1 month",
-    "overdue": false,
-    "basis": "typical lag for news stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "banks",
-      "name": "Banks",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     },
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "SBIN",
-      "name": "State Bank of India",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "BANKBARODA",
-      "name": "Bank of Baroda",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "PNB",
-      "name": "Punjab National Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CANBK",
-      "name": "Canara Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "UNIONBANK",
-      "name": "Union Bank of India",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "BANKINDIA",
-      "name": "Bank of India",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "INDIANB",
-      "name": "Indian Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MAHABANK",
-      "name": "Bank of Maharashtra",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCBANK",
-      "name": "HDFC Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ICICIBANK",
-      "name": "ICICI Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "AXISBANK",
-      "name": "Axis Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "INDUSINDBK",
-      "name": "IndusInd Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "IDFCFIRSTB",
-      "name": "IDFC First Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "FEDERALBNK",
-      "name": "Federal Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "AUBANK",
-      "name": "AU Small Finance Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "BANDHANBNK",
-      "name": "Bandhan Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "RBLBANK",
-      "name": "RBL Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "YESBANK",
-      "name": "Yes Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "UJJIVANSFB",
-      "name": "Ujjivan Small Finance Bank",
-      "sector": "banks",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
    "id": "8e04c646eb67",
    "source": "cerc",
    "title": "1. Public Notice extention (Last date extended of submission of comments and suggestions:- 29.06.2026)",
@@ -12751,12 +12320,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -12908,12 +12477,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -13065,12 +12634,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -13222,12 +12791,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -13379,12 +12948,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -13536,12 +13105,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.057
+    "recency": 0.056
    },
-   "age_days": 186,
+   "age_days": 187,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -6,
+    "days": -7,
     "expected_date": "2026-12-26",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -13700,7 +13269,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; impact terms: inclusion; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -13907,10 +13476,10 @@
     "impact": 0.3,
     "recency": 0.054
    },
-   "age_days": 189,
+   "age_days": 190,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -9,
+    "days": -10,
     "expected_date": "2026-12-23",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14064,10 +13633,10 @@
     "impact": 0.3,
     "recency": 0.054
    },
-   "age_days": 189,
+   "age_days": 190,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -9,
+    "days": -10,
     "expected_date": "2026-12-23",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14221,10 +13790,10 @@
     "impact": 0.3,
     "recency": 0.054
    },
-   "age_days": 189,
+   "age_days": 190,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -9,
+    "days": -10,
     "expected_date": "2026-12-23",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14378,10 +13947,10 @@
     "impact": 0.3,
     "recency": 0.054
    },
-   "age_days": 189,
+   "age_days": 190,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -9,
+    "days": -10,
     "expected_date": "2026-12-23",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14535,10 +14104,10 @@
     "impact": 0.3,
     "recency": 0.039
    },
-   "age_days": 210,
+   "age_days": 211,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -30,
+    "days": -31,
     "expected_date": "2026-12-02",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14692,10 +14261,10 @@
     "impact": 0.3,
     "recency": 0.039
    },
-   "age_days": 210,
+   "age_days": 211,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -30,
+    "days": -31,
     "expected_date": "2026-12-02",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -14849,10 +14418,10 @@
     "impact": 0.3,
     "recency": 0.039
    },
-   "age_days": 210,
+   "age_days": 211,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -30,
+    "days": -31,
     "expected_date": "2026-12-02",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -15004,12 +14573,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.023
+    "recency": 0.022
    },
-   "age_days": 246,
+   "age_days": 247,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -66,
+    "days": -67,
     "expected_date": "2026-10-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -15161,12 +14730,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.023
+    "recency": 0.022
    },
-   "age_days": 246,
+   "age_days": 247,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
-    "days": -66,
+    "days": -67,
     "expected_date": "2026-10-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -15314,18 +14883,18 @@
    "impact_terms": [
     "cap"
    ],
-   "score": 50.0,
+   "score": 49.9,
    "components": {
     "stage": 0.7,
     "source": 0.7,
     "exposure": 0.3,
     "impact": 0.3,
-    "recency": 0.296
+    "recency": 0.292
    },
-   "age_days": 79,
+   "age_days": 80,
    "rationale": "Consultation stage from Manual entries; strongest drivers: stage and source; impact terms: cap; names BSE",
    "horizon": {
-    "days": -16,
+    "days": -17,
     "expected_date": "2026-12-16",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -15361,6 +14930,67 @@
    "source_name": "Moneylife"
   },
   {
+   "id": "40f5a6ecd57b",
+   "source": "manual",
+   "title": "USFDA concludes inspection at Zydus Moraiya formulations plant with 5 Form 483 observations",
+   "url": "https://www.sahi.com/news/zydus-lifesciences-faces-5-us-fda-observations-at-moraiya-manufacturing-facility",
+   "date": "2026-10-13",
+   "summary": "Inspection completed October 13, 2026. Zydus said it is engaging with the regulator for remediation; outcome classification (VAI or OAI) pending.",
+   "tickers": [
+    "ZYDUSLIFE"
+   ],
+   "stage": "initiation",
+   "sectors": [
+    "pharma"
+   ],
+   "impact_terms": [],
+   "score": 48.4,
+   "components": {
+    "stage": 0.65,
+    "source": 0.7,
+    "exposure": 0.5,
+    "impact": 0.1,
+    "recency": 0.287
+   },
+   "age_days": 81,
+   "rationale": "Initiation stage from Manual entries; strongest drivers: stage and source; names ZYDUSLIFE",
+   "horizon": {
+    "days": 39,
+    "expected_date": "2027-02-10",
+    "bucket": "1-3 months",
+    "overdue": false,
+    "basis": "typical lag for initiation stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "negative",
+     "reason": "USFDA enforcement can halt US shipments from the plant and delay new product approvals.",
+     "confidence": "high",
+     "rule": "fda_negative"
+    },
+    "sectors": [
+     {
+      "id": "pharma",
+      "name": "Pharma & hospitals",
+      "direction": "negative",
+      "reason": "USFDA enforcement can halt US shipments from the plant and delay new product approvals."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "ZYDUSLIFE",
+      "name": "Zydus Lifesciences",
+      "sector": "pharma",
+      "basis": "named in the document",
+      "direction": "negative",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "Sahi"
+  },
+  {
    "id": "8ada8e9c2c1d",
    "source": "trai",
    "title": "S. No 1 Subjct: Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services Release Date 30/10/2026 Division Network, Spectrum and Licensing Status Closed Download/Details: Draft Consultation Paper Download(235.41 KB)",
@@ -15375,18 +15005,18 @@
    "impact_terms": [
     "spectrum"
    ],
-   "score": 48.4,
+   "score": 48.3,
    "components": {
     "stage": 0.7,
     "source": 0.6,
     "exposure": 0.28,
     "impact": 0.3,
-    "recency": 0.379
+    "recency": 0.373
    },
-   "age_days": 63,
+   "age_days": 64,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: spectrum; sector-level (no ticker named)",
    "horizon": {
-    "days": 87,
+    "days": 86,
     "expected_date": "2027-03-29",
     "bucket": "1-3 months",
     "overdue": false,
@@ -15438,67 +15068,6 @@
    "source_name": "TRAI"
   },
   {
-   "id": "40f5a6ecd57b",
-   "source": "manual",
-   "title": "USFDA concludes inspection at Zydus Moraiya formulations plant with 5 Form 483 observations",
-   "url": "https://www.sahi.com/news/zydus-lifesciences-faces-5-us-fda-observations-at-moraiya-manufacturing-facility",
-   "date": "2026-10-13",
-   "summary": "Inspection completed October 13, 2026. Zydus said it is engaging with the regulator for remediation; outcome classification (VAI or OAI) pending.",
-   "tickers": [
-    "ZYDUSLIFE"
-   ],
-   "stage": "initiation",
-   "sectors": [
-    "pharma"
-   ],
-   "impact_terms": [],
-   "score": 48.4,
-   "components": {
-    "stage": 0.65,
-    "source": 0.7,
-    "exposure": 0.5,
-    "impact": 0.1,
-    "recency": 0.292
-   },
-   "age_days": 80,
-   "rationale": "Initiation stage from Manual entries; strongest drivers: stage and source; names ZYDUSLIFE",
-   "horizon": {
-    "days": 40,
-    "expected_date": "2027-02-10",
-    "bucket": "1-3 months",
-    "overdue": false,
-    "basis": "typical lag for initiation stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "negative",
-     "reason": "USFDA enforcement can halt US shipments from the plant and delay new product approvals.",
-     "confidence": "high",
-     "rule": "fda_negative"
-    },
-    "sectors": [
-     {
-      "id": "pharma",
-      "name": "Pharma & hospitals",
-      "direction": "negative",
-      "reason": "USFDA enforcement can halt US shipments from the plant and delay new product approvals."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "ZYDUSLIFE",
-      "name": "Zydus Lifesciences",
-      "sector": "pharma",
-      "basis": "named in the document",
-      "direction": "negative",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "Sahi"
-  },
-  {
    "id": "31f82fb6e1c7",
    "source": "manual",
    "title": "RBI MPC meets December 2-4; SBI Research expects a 50 bps rate hike",
@@ -15524,12 +15093,12 @@
     "source": 0.7,
     "exposure": 1.0,
     "impact": 0.1,
-    "recency": 0.335
+    "recency": 0.33
    },
-   "age_days": 71,
+   "age_days": 72,
    "rationale": "News stage from Manual entries; strongest drivers: exposure and source; names GOLD, SBIN",
    "horizon": {
-    "days": -28,
+    "days": -29,
     "expected_date": "2026-12-04",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -15874,12 +15443,12 @@
     "source": 0.6,
     "exposure": 0.42,
     "impact": 0.3,
-    "recency": 0.023
+    "recency": 0.022
    },
-   "age_days": 246,
+   "age_days": 247,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: spectrum; sector-level (no ticker named)",
    "horizon": {
-    "days": -96,
+    "days": -97,
     "expected_date": "2026-09-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16095,10 +15664,10 @@
     "impact": 0.3,
     "recency": 0.001
    },
-   "age_days": 442,
+   "age_days": 443,
    "rationale": "Draft stage from TRAI; strongest drivers: stage and source; impact terms: tariff; sector-level (no ticker named)",
    "horizon": {
-    "days": -352,
+    "days": -353,
     "expected_date": "2026-01-14",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16172,10 +15741,10 @@
     "impact": 0.1,
     "recency": 0.009
    },
-   "age_days": 303,
+   "age_days": 304,
    "rationale": "Approval stage from Manual entries; strongest drivers: stage and source; names BSE",
    "horizon": {
-    "days": -33,
+    "days": -34,
     "expected_date": "2026-11-29",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16231,10 +15800,10 @@
     "impact": 0.1,
     "recency": 0.031
    },
-   "age_days": 225,
+   "age_days": 226,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -45,
+    "days": -46,
     "expected_date": "2026-11-17",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16386,10 +15955,10 @@
     "impact": 0.1,
     "recency": 0.031
    },
-   "age_days": 225,
+   "age_days": 226,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -45,
+    "days": -46,
     "expected_date": "2026-11-17",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16541,10 +16110,10 @@
     "impact": 0.1,
     "recency": 0.031
    },
-   "age_days": 225,
+   "age_days": 226,
    "rationale": "Draft stage from CERC; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -45,
+    "days": -46,
     "expected_date": "2026-11-17",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16697,12 +16266,12 @@
     "source": 0.7,
     "exposure": 0.3,
     "impact": 0.1,
-    "recency": 0.335
+    "recency": 0.33
    },
-   "age_days": 71,
+   "age_days": 72,
    "rationale": "Consultation stage from Manual entries; strongest drivers: stage and source; names BSE, CDSL",
    "horizon": {
-    "days": -8,
+    "days": -9,
     "expected_date": "2026-12-24",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -16765,18 +16334,18 @@
    "impact_terms": [
     "duty"
    ],
-   "score": 46.1,
+   "score": 46.0,
    "components": {
     "stage": 0.4,
     "source": 0.7,
     "exposure": 0.5,
     "impact": 0.3,
-    "recency": 0.409
+    "recency": 0.403
    },
-   "age_days": 58,
+   "age_days": 59,
    "rationale": "Report stage from Manual entries; strongest drivers: source and stage; impact terms: duty; names GOLD, KALYANKJIL, TITAN",
    "horizon": {
-    "days": 32,
+    "days": 31,
     "expected_date": "2027-02-02",
     "bucket": "1-3 months",
     "overdue": false,
@@ -16855,10 +16424,10 @@
     "impact": 0.1,
     "recency": 0.001
    },
-   "age_days": 466,
+   "age_days": 467,
    "rationale": "Draft stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -376,
+    "days": -377,
     "expected_date": "2025-12-21",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17098,10 +16667,10 @@
     "impact": 0.3,
     "recency": 0.016
    },
-   "age_days": 268,
+   "age_days": 269,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: spectrum; sector-level (no ticker named)",
    "horizon": {
-    "days": -118,
+    "days": -119,
     "expected_date": "2026-09-05",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17172,12 +16741,12 @@
     "source": 0.6,
     "exposure": 0.35,
     "impact": 0.1,
-    "recency": 0.274
+    "recency": 0.27
    },
-   "age_days": 84,
+   "age_days": 85,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": 66,
+    "days": 65,
     "expected_date": "2027-03-08",
     "bucket": "1-3 months",
     "overdue": false,
@@ -17409,7 +16978,7 @@
    "impact_terms": [
     "tariff"
    ],
-   "score": 44.7,
+   "score": 44.6,
    "components": {
     "stage": 0.7,
     "source": 0.6,
@@ -17417,10 +16986,10 @@
     "impact": 0.3,
     "recency": 0.005
    },
-   "age_days": 343,
+   "age_days": 344,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: tariff; sector-level (no ticker named)",
    "horizon": {
-    "days": -193,
+    "days": -194,
     "expected_date": "2026-06-22",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17494,10 +17063,10 @@
     "impact": 0.3,
     "recency": 0.002
    },
-   "age_days": 417,
+   "age_days": 418,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: spectrum; sector-level (no ticker named)",
    "horizon": {
-    "days": -267,
+    "days": -268,
     "expected_date": "2026-04-09",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17571,10 +17140,10 @@
     "impact": 0.3,
     "recency": 0.001
    },
-   "age_days": 458,
+   "age_days": 459,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; impact terms: spectrum; sector-level (no ticker named)",
    "horizon": {
-    "days": -308,
+    "days": -309,
     "expected_date": "2026-02-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17651,7 +17220,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and exposure; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -17848,7 +17417,7 @@
     "telecom"
    ],
    "impact_terms": [],
-   "score": 43.9,
+   "score": 43.8,
    "components": {
     "stage": 0.8,
     "source": 0.6,
@@ -17856,10 +17425,10 @@
     "impact": 0.1,
     "recency": 0.025
    },
-   "age_days": 239,
+   "age_days": 240,
    "rationale": "Draft stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -149,
+    "days": -150,
     "expected_date": "2026-08-05",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -17931,10 +17500,10 @@
     "impact": 0.1,
     "recency": 0.016
    },
-   "age_days": 269,
+   "age_days": 270,
    "rationale": "Draft stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -179,
+    "days": -180,
     "expected_date": "2026-07-06",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -18006,10 +17575,10 @@
     "impact": 0.1,
     "recency": 0.001
    },
-   "age_days": 442,
+   "age_days": 443,
    "rationale": "Draft stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -352,
+    "days": -353,
     "expected_date": "2026-01-14",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -18061,12 +17630,12 @@
    "source_name": "TRAI"
   },
   {
-   "id": "7548501c3836",
+   "id": "3cce5605c2ba",
    "source": "sebi",
-   "title": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
-   "date": "2026-12-31",
-   "summary": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+   "title": "Conviction by the Special Court in the prosecution cases",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+   "date": "2027-01-01",
+   "summary": "Conviction by the Special Court in the prosecution cases",
    "stage": "news",
    "tickers": [],
    "sectors": [
@@ -18085,6 +17654,447 @@
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
     "days": 29,
+    "expected_date": "2027-01-31",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "725534ac3b9e",
+   "source": "sebi",
+   "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+   "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+   "date": "2027-01-01",
+   "summary": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 43.0,
+   "components": {
+    "stage": 0.3,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.985
+   },
+   "age_days": 1,
+   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
+   "horizon": {
+    "days": 29,
+    "expected_date": "2027-01-31",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "9174de31af8d",
+   "source": "sebi",
+   "title": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+   "date": "2026-12-31",
+   "summary": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 42.9,
+   "components": {
+    "stage": 0.3,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.97
+   },
+   "age_days": 2,
+   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
+   "horizon": {
+    "days": 28,
+    "expected_date": "2027-01-30",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "7548501c3836",
+   "source": "sebi",
+   "title": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+   "date": "2026-12-31",
+   "summary": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 42.9,
+   "components": {
+    "stage": 0.3,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.97
+   },
+   "age_days": 2,
+   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
+   "horizon": {
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18220,18 +18230,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18367,18 +18377,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18514,18 +18524,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18661,18 +18671,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18808,18 +18818,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -18955,18 +18965,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19102,18 +19112,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19249,18 +19259,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19396,18 +19406,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19543,18 +19553,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19690,18 +19700,18 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -19837,460 +19847,19 @@
     "capital_markets"
    ],
    "impact_terms": [],
-   "score": 43.0,
+   "score": 42.9,
    "components": {
     "stage": 0.3,
     "source": 0.9,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.985
+    "recency": 0.97
    },
-   "age_days": 1,
+   "age_days": 2,
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
-    "days": 29,
+    "days": 28,
     "expected_date": "2027-01-30",
-    "bucket": "Within 1 month",
-    "overdue": false,
-    "basis": "typical lag for news stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "51b11e023de1",
-   "source": "sebi",
-   "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
-   "date": "2026-12-30",
-   "summary": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "stage": "news",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 42.9,
-   "components": {
-    "stage": 0.3,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.97
-   },
-   "age_days": 2,
-   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
-   "horizon": {
-    "days": 28,
-    "expected_date": "2027-01-29",
-    "bucket": "Within 1 month",
-    "overdue": false,
-    "basis": "typical lag for news stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "d428a73362be",
-   "source": "sebi",
-   "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
-   "date": "2026-12-30",
-   "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-   "stage": "news",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 42.9,
-   "components": {
-    "stage": 0.3,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.97
-   },
-   "age_days": 2,
-   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
-   "horizon": {
-    "days": 28,
-    "expected_date": "2027-01-29",
-    "bucket": "Within 1 month",
-    "overdue": false,
-    "basis": "typical lag for news stage"
-   },
-   "impact": {
-    "overall": {
-     "direction": "neutral",
-     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
-     "confidence": "low",
-     "rule": null
-    },
-    "sectors": [
-     {
-      "id": "capital_markets",
-      "name": "Capital markets",
-      "direction": "neutral",
-      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
-     }
-    ],
-    "companies": [
-     {
-      "ticker": "BSE",
-      "name": "BSE Ltd",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MCX",
-      "name": "Multi Commodity Exchange",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CDSL",
-      "name": "Central Depository Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "CAMS",
-      "name": "Computer Age Management Services",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "KFINTECH",
-      "name": "KFin Technologies",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANGELONE",
-      "name": "Angel One",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "HDFCAMC",
-      "name": "HDFC Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NAM-INDIA",
-      "name": "Nippon Life India Asset Management",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "MOTILALOFS",
-      "name": "Motilal Oswal",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "NUVAMA",
-      "name": "Nuvama Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "360ONE",
-      "name": "360 ONE WAM",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     },
-     {
-      "ticker": "ANANDRATHI",
-      "name": "Anand Rathi Wealth",
-      "sector": "capital_markets",
-      "basis": "sector-wide exposure",
-      "direction": "neutral",
-      "reason": null
-     }
-    ]
-   },
-   "fo_ban": false,
-   "source_name": "SEBI"
-  },
-  {
-   "id": "0e5e4ad1f91b",
-   "source": "sebi",
-   "title": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
-   "date": "2026-12-30",
-   "summary": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
-   "stage": "news",
-   "tickers": [],
-   "sectors": [
-    "capital_markets"
-   ],
-   "impact_terms": [],
-   "score": 42.9,
-   "components": {
-    "stage": 0.3,
-    "source": 0.9,
-    "exposure": 0.21,
-    "impact": 0.1,
-    "recency": 0.97
-   },
-   "age_days": 2,
-   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
-   "horizon": {
-    "days": 28,
-    "expected_date": "2027-01-29",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -20428,18 +19997,18 @@
     "oil_gas"
    ],
    "impact_terms": [],
-   "score": 42.9,
+   "score": 42.8,
    "components": {
     "stage": 0.3,
     "source": 0.7,
     "exposure": 0.7,
     "impact": 0.1,
-    "recency": 0.391
+    "recency": 0.385
    },
-   "age_days": 61,
+   "age_days": 62,
    "rationale": "News stage from Manual entries; strongest drivers: source and exposure; names CRUDEOIL",
    "horizon": {
-    "days": -33,
+    "days": -34,
     "expected_date": "2026-11-29",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -20553,12 +20122,12 @@
    "source_name": "Reuters (via GV Wire)"
   },
   {
-   "id": "07087965e6ce",
+   "id": "4f856b18c09f",
    "source": "sebi",
-   "title": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
-   "date": "2026-12-29",
-   "summary": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+   "title": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+   "date": "2026-12-30",
+   "summary": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
    "stage": "news",
    "tickers": [],
    "sectors": [
@@ -20577,7 +20146,301 @@
    "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
    "horizon": {
     "days": 27,
-    "expected_date": "2027-01-28",
+    "expected_date": "2027-01-29",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "77a15537df22",
+   "source": "sebi",
+   "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+   "date": "2026-12-30",
+   "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 42.7,
+   "components": {
+    "stage": 0.3,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.955
+   },
+   "age_days": 3,
+   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
+   "horizon": {
+    "days": 27,
+    "expected_date": "2027-01-29",
+    "bucket": "Within 1 month",
+    "overdue": false,
+    "basis": "typical lag for news stage"
+   },
+   "impact": {
+    "overall": {
+     "direction": "neutral",
+     "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs.",
+     "confidence": "low",
+     "rule": null
+    },
+    "sectors": [
+     {
+      "id": "capital_markets",
+      "name": "Capital markets",
+      "direction": "neutral",
+      "reason": "No directional wording recognised. Read the source document; add a rule in config/direction.yaml if this pattern recurs."
+     }
+    ],
+    "companies": [
+     {
+      "ticker": "BSE",
+      "name": "BSE Ltd",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MCX",
+      "name": "Multi Commodity Exchange",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CDSL",
+      "name": "Central Depository Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "CAMS",
+      "name": "Computer Age Management Services",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "KFINTECH",
+      "name": "KFin Technologies",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANGELONE",
+      "name": "Angel One",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "HDFCAMC",
+      "name": "HDFC Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NAM-INDIA",
+      "name": "Nippon Life India Asset Management",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "NUVAMA",
+      "name": "Nuvama Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "360ONE",
+      "name": "360 ONE WAM",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     },
+     {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth",
+      "sector": "capital_markets",
+      "basis": "sector-wide exposure",
+      "direction": "neutral",
+      "reason": null
+     }
+    ]
+   },
+   "fo_ban": false,
+   "source_name": "SEBI"
+  },
+  {
+   "id": "51b11e023de1",
+   "source": "sebi",
+   "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+   "date": "2026-12-30",
+   "summary": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+   "stage": "news",
+   "tickers": [],
+   "sectors": [
+    "capital_markets"
+   ],
+   "impact_terms": [],
+   "score": 42.7,
+   "components": {
+    "stage": 0.3,
+    "source": 0.9,
+    "exposure": 0.21,
+    "impact": 0.1,
+    "recency": 0.955
+   },
+   "age_days": 3,
+   "rationale": "News stage from SEBI; strongest drivers: source and recency; sector-level (no ticker named)",
+   "horizon": {
+    "days": 27,
+    "expected_date": "2027-01-29",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -20726,7 +20589,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; impact terms: commission; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -20883,7 +20746,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; impact terms: inclusion; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -20977,12 +20840,12 @@
     "source": 0.6,
     "exposure": 0.35,
     "impact": 0.1,
-    "recency": 0.016
+    "recency": 0.015
    },
-   "age_days": 270,
+   "age_days": 271,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -120,
+    "days": -121,
     "expected_date": "2026-09-03",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -21217,18 +21080,18 @@
     "nbfc"
    ],
    "impact_terms": [],
-   "score": 42.2,
+   "score": 42.1,
    "components": {
     "stage": 0.3,
     "source": 0.7,
     "exposure": 0.6,
     "impact": 0.1,
-    "recency": 0.516
+    "recency": 0.508
    },
-   "age_days": 43,
+   "age_days": 44,
    "rationale": "News stage from Manual entries; strongest drivers: source and exposure; names GOLD, MANAPPURAM, MUTHOOTFIN",
    "horizon": {
-    "days": -13,
+    "days": -14,
     "expected_date": "2026-12-19",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -21304,12 +21167,12 @@
     "source": 0.6,
     "exposure": 0.28,
     "impact": 0.1,
-    "recency": 0.101
+    "recency": 0.099
    },
-   "age_days": 149,
+   "age_days": 150,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": 1,
+    "days": 0,
     "expected_date": "2027-01-02",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -21385,7 +21248,7 @@
    "rationale": "Report stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -21540,7 +21403,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -21639,7 +21502,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -21738,7 +21601,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -21837,7 +21700,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -21936,7 +21799,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -22035,7 +21898,7 @@
    "rationale": "Report stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 90,
-    "expected_date": "2027-04-01",
+    "expected_date": "2027-04-02",
     "bucket": "1-3 months",
     "overdue": false,
     "basis": "typical lag for report stage"
@@ -22128,12 +21991,12 @@
     "source": 0.6,
     "exposure": 0.28,
     "impact": 0.1,
-    "recency": 0.022
+    "recency": 0.021
    },
-   "age_days": 249,
+   "age_days": 250,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -99,
+    "days": -100,
     "expected_date": "2026-09-24",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -22205,10 +22068,10 @@
     "impact": 0.1,
     "recency": 0.011
    },
-   "age_days": 294,
+   "age_days": 295,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -144,
+    "days": -145,
     "expected_date": "2026-08-10",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -22280,10 +22143,10 @@
     "impact": 0.1,
     "recency": 0.009
    },
-   "age_days": 308,
+   "age_days": 309,
    "rationale": "Consultation stage from TRAI; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": -158,
+    "days": -159,
     "expected_date": "2026-07-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -22357,12 +22220,12 @@
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.3,
-    "recency": 0.292
+    "recency": 0.287
    },
-   "age_days": 80,
+   "age_days": 81,
    "rationale": "News stage from Manual entries; strongest drivers: source and stage; impact terms: mdr; names PAYTM",
    "horizon": {
-    "days": -50,
+    "days": -51,
     "expected_date": "2026-11-12",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -22411,18 +22274,18 @@
     "infra_cement"
    ],
    "impact_terms": [],
-   "score": 38.7,
+   "score": 38.6,
    "components": {
     "stage": 0.4,
     "source": 0.7,
     "exposure": 0.35,
     "impact": 0.1,
-    "recency": 0.367
+    "recency": 0.362
    },
-   "age_days": 65,
+   "age_days": 66,
    "rationale": "Report stage from Manual entries; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
-    "days": 25,
+    "days": 24,
     "expected_date": "2027-01-26",
     "bucket": "Within 1 month",
     "overdue": false,
@@ -22656,7 +22519,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -22811,7 +22674,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -22966,7 +22829,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23121,7 +22984,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23276,7 +23139,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23431,7 +23294,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23586,7 +23449,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23741,7 +23604,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -23896,7 +23759,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24051,7 +23914,7 @@
    "rationale": "News stage from CERC; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24206,7 +24069,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24305,7 +24168,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24404,7 +24267,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24503,7 +24366,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24602,7 +24465,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24701,7 +24564,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24800,7 +24663,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24899,7 +24762,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -24998,7 +24861,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25097,7 +24960,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25196,7 +25059,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25295,7 +25158,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25394,7 +25257,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25493,7 +25356,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25592,7 +25455,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25691,7 +25554,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25790,7 +25653,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25889,7 +25752,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -25988,7 +25851,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26087,7 +25950,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26186,7 +26049,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26285,7 +26148,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26384,7 +26247,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26483,7 +26346,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26582,7 +26445,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26681,7 +26544,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26780,7 +26643,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26879,7 +26742,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -26978,7 +26841,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27077,7 +26940,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27176,7 +27039,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27275,7 +27138,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27374,7 +27237,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27473,7 +27336,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27572,7 +27435,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27671,7 +27534,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27770,7 +27633,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27869,7 +27732,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -27968,7 +27831,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -28067,7 +27930,7 @@
    "rationale": "News stage from IRDAI; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
     "days": 30,
-    "expected_date": "2027-01-31",
+    "expected_date": "2027-02-01",
     "bucket": "Within 1 month",
     "overdue": false,
     "basis": "typical lag for news stage"
@@ -28155,18 +28018,18 @@
     "fmcg"
    ],
    "impact_terms": [],
-   "score": 38.1,
+   "score": 38.0,
    "components": {
     "stage": 0.4,
     "source": 0.7,
     "exposure": 0.42,
     "impact": 0.1,
-    "recency": 0.167
+    "recency": 0.165
    },
-   "age_days": 116,
+   "age_days": 117,
    "rationale": "Report stage from Manual entries; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
-    "days": -26,
+    "days": -27,
     "expected_date": "2026-12-06",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -28450,12 +28313,12 @@
     "source": 0.7,
     "exposure": 0.21,
     "impact": 0.1,
-    "recency": 0.214
+    "recency": 0.211
    },
-   "age_days": 100,
+   "age_days": 101,
    "rationale": "Discussion stage from Manual entries; strongest drivers: stage and source; sector-level (no ticker named)",
    "horizon": {
-    "days": 265,
+    "days": 264,
     "expected_date": "2027-09-23",
     "bucket": "6-12 months",
     "overdue": false,
@@ -28597,12 +28460,12 @@
     "source": 0.7,
     "exposure": 0.175,
     "impact": 0.1,
-    "recency": 0.231
+    "recency": 0.228
    },
-   "age_days": 95,
+   "age_days": 96,
    "rationale": "Report stage from Manual entries; strongest drivers: source and stage; sector-level (no ticker named)",
    "horizon": {
-    "days": -5,
+    "days": -6,
     "expected_date": "2026-12-27",
     "bucket": "Within 1 month",
     "overdue": true,
@@ -28681,7 +28544,7 @@
  "unassigned": [],
  "hidden": [],
  "universe_diff": {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "missing_from_config": [
    "ACUTAAS",
    "APARINDS",
